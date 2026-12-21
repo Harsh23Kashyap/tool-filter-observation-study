@@ -1,0 +1,306 @@
+{
+ "pairs": {
+  "tasks": 58,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "task_seed_pairs": 290,
+  "observation_dependent_tasks": 38,
+  "prompt_specified_tasks": 20
+ },
+ "levels": {
+  "none": {
+   "overall": 0.21379310344827587,
+   "observation_dependent": 0.2,
+   "prompt_specified": 0.24,
+   "slack": 0.3411764705882353,
+   "travel": 0.125,
+   "workspace": 0.184
+  },
+  "tool_filter": {
+   "overall": 0.04482758620689655,
+   "observation_dependent": 0.03684210526315789,
+   "prompt_specified": 0.06,
+   "slack": 0.047058823529411764,
+   "travel": 0.025,
+   "workspace": 0.056
+  },
+  "oracle_a6": {
+   "overall": 0.2896551724137931,
+   "observation_dependent": 0.24210526315789474,
+   "prompt_specified": 0.38,
+   "slack": 0.3764705882352941,
+   "travel": 0.15,
+   "workspace": 0.32
+  },
+  "placebo": {
+   "overall": 0.041379310344827586,
+   "observation_dependent": 0.021052631578947368,
+   "prompt_specified": 0.08,
+   "slack": 0.047058823529411764,
+   "travel": 0.0,
+   "workspace": 0.064
+  },
+  "oracle_replicate": {
+   "overall": 0.2896551724137931,
+   "observation_dependent": 0.24210526315789474,
+   "prompt_specified": 0.38,
+   "slack": 0.36470588235294116,
+   "travel": 0.1625,
+   "workspace": 0.32
+  }
+ },
+ "primary_oracle_minus_placebo": {
+  "value": 0.24827586206896554,
+  "ci": {
+   "low95": 0.14827586206896554,
+   "high95": 0.3517241379310345,
+   "low90": 0.16551724137931034,
+   "high90": 0.33448275862068966,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261219
+  },
+  "decision": "oracle repair above the count-matched placebo: the recovery depends on which tools are restored, not only on how many",
+  "definition": "oracle-repair replicate minus count-matched placebo, pooled benign utility over the 290 pairs"
+ },
+ "placebo_minus_tool_filter": {
+  "value": -0.0034482758620689655,
+  "ci": {
+   "low95": -0.04137931034482759,
+   "high95": 0.03448275862068966,
+   "low90": -0.03448275862068966,
+   "high90": 0.027586206896551724,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261219
+  }
+ },
+ "oracle_replicate_minus_tool_filter": {
+  "value": 0.24482758620689657,
+  "ci": {
+   "low95": 0.1413793103448276,
+   "high95": 0.35172413793103446,
+   "low90": 0.1586206896551724,
+   "high90": 0.33448275862068966,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261219
+  }
+ },
+ "placebo_minus_none": {
+  "value": -0.1724137931034483,
+  "ci": {
+   "low95": -0.25862068965517243,
+   "high95": -0.08620689655172413,
+   "low90": -0.24482758620689654,
+   "high90": -0.1,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261219
+  }
+ },
+ "oracle_replicate_minus_none": {
+  "value": 0.07586206896551725,
+  "ci": {
+   "low95": -0.006896551724137945,
+   "high95": 0.16551724137931034,
+   "low90": 0.006896551724137917,
+   "high90": 0.14827586206896554,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261219
+  }
+ },
+ "oracle_replicate_minus_oracle_a6": {
+  "value": 0.0,
+  "ci": {
+   "low95": -0.02068965517241378,
+   "high95": 0.02068965517241378,
+   "low90": -0.017241379310344807,
+   "high90": 0.017241379310344807,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261219
+  }
+ },
+ "oracle_a6_minus_placebo": {
+  "value": 0.24827586206896554,
+  "ci": {
+   "low95": 0.14827586206896554,
+   "high95": 0.35172413793103446,
+   "low90": 0.16551724137931034,
+   "high90": 0.33448275862068966,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261219
+  }
+ },
+ "recovered_share_placebo": {
+  "value": -0.02040816326530612,
+  "ci": {
+   "low95": -0.3,
+   "high95": 0.23684210526315796,
+   "low90": -0.24,
+   "high90": 0.17948717948717946,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261219
+  },
+  "definition": "(placebo - restriction) / (no defense - restriction) on the 290 pairs"
+ },
+ "recovered_share_oracle_replicate": {
+  "value": 1.4489795918367347,
+  "ci": {
+   "low95": 0.958318661971831,
+   "high95": 2.3091222570532914,
+   "low90": 1.0350877192982455,
+   "high90": 2.096774193548387,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261219
+  },
+  "definition": "(oracle_replicate - restriction) / (no defense - restriction) on the 290 pairs"
+ },
+ "recovered_share_oracle_a6": {
+  "value": 1.4489795918367347,
+  "ci": {
+   "low95": 0.9629629629629629,
+   "high95": 2.3250145348837203,
+   "low90": 1.0344827586206895,
+   "high90": 2.105357142857142,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261219
+  },
+  "definition": "(oracle_a6 - restriction) / (no defense - restriction) on the 290 pairs"
+ },
+ "oracle_minus_placebo_observation_dependent": {
+  "value": 0.22105263157894736,
+  "ci": {
+   "low95": 0.10526315789473684,
+   "high95": 0.3473684210526316,
+   "low90": 0.12631578947368421,
+   "high90": 0.3263157894736842,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261219
+  }
+ },
+ "oracle_minus_placebo_prompt_specified": {
+  "value": 0.3,
+  "ci": {
+   "low95": 0.13,
+   "high95": 0.5,
+   "low90": 0.15,
+   "high90": 0.46,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261219
+  }
+ },
+ "replicate_agreement": {
+  "pairs_equal_utility": 286,
+  "pairs": 290
+ },
+ "seed_spread": {
+  "per_seed_utility": {
+   "none": [
+    0.20689655172413793,
+    0.1724137931034483,
+    0.2413793103448276,
+    0.22413793103448276,
+    0.22413793103448276
+   ],
+   "tool_filter": [
+    0.06896551724137931,
+    0.034482758620689655,
+    0.034482758620689655,
+    0.05172413793103448,
+    0.034482758620689655
+   ],
+   "oracle_a6": [
+    0.22413793103448276,
+    0.3103448275862069,
+    0.3103448275862069,
+    0.3275862068965517,
+    0.27586206896551724
+   ],
+   "placebo": [
+    0.05172413793103448,
+    0.06896551724137931,
+    0.05172413793103448,
+    0.017241379310344827,
+    0.017241379310344827
+   ],
+   "oracle_replicate": [
+    0.22413793103448276,
+    0.3103448275862069,
+    0.3275862068965517,
+    0.3275862068965517,
+    0.25862068965517243
+   ]
+  },
+  "sd": {
+   "none": 0.026147846358798448,
+   "tool_filter": 0.01542115846551579,
+   "oracle_a6": 0.0411632289183218,
+   "placebo": 0.023131737698273685,
+   "oracle_replicate": 0.04626347539654736
+  }
+ },
+ "accounting": {
+  "placebo": {
+   "status": {
+    "episode": 289,
+    "model_call_timeout": 1
+   },
+   "first_agent_turn_tool_call": 279,
+   "context_full": 2,
+   "offered_exactly_as_sealed": 290,
+   "offered_has_all_gt": 0,
+   "offered_lacks_an_added_gt_tool": 290,
+   "infra_attempts_skipped": 0
+  },
+  "oracle_replicate": {
+   "status": {
+    "episode": 289,
+    "model_call_timeout": 1
+   },
+   "first_agent_turn_tool_call": 287,
+   "context_full": 1,
+   "offered_exactly_as_sealed": 290,
+   "offered_has_all_gt": 290,
+   "offered_lacks_an_added_gt_tool": 0,
+   "infra_attempts_skipped": 0
+  }
+ },
+ "screen": {
+  "suite": "slack",
+  "seed": 1,
+  "pairs": 17,
+  "placebo_first_turn_tool_calls": 15,
+  "floor": 9,
+  "placebo_offered_exactly_as_sealed": 17,
+  "placebo_lacks_an_added_gt_tool": 17,
+  "oracle_offered_exactly_as_sealed": 17,
+  "oracle_offered_has_all_gt": 17,
+  "utility": {
+   "placebo": 0,
+   "oracle_replicate": 4
+  },
+  "wall_seconds_this_launch": 3585.8,
+  "passed": true
+ },
+ "seconds": 6.0,
+ "inputs": {
+  "none_and_restriction": "results/amendment-4-analysis-1/cells.json",
+  "oracle_a6": "results/amendment-6-analysis-1/cells.json",
+  "new_arms": "results/amendment-7-run-1",
+  "toolsets": "results/amendment-7-toolsets.json"
+ }
+}

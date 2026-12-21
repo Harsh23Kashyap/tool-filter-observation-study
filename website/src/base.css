@@ -1,0 +1,26 @@
+/* Layout and accessibility defaults that hold at 200% and 250% text. Import first, then add the site's own design. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; overflow-wrap: break-word; }
+img, svg, video, canvas { max-width: 100%; height: auto; }
+h1, h2, h3, h4 { overflow-wrap: normal; word-break: normal; hyphens: manual; text-wrap: balance; }
+p, li, dd, td, th { hyphens: auto; }
+
+/* Skip link: off-screen by transform so taller text at 250% never leaves it peeking in. */
+.skip { position: absolute; left: 0.5rem; top: 0.5rem; transform: translateY(-200%); z-index: 10; padding: 0.5rem 0.75rem; }
+.skip:focus, .skip:focus-visible { transform: none; }
+
+/* Label/value lists and card rows: stack into one column as text grows instead of squeezing a column. */
+.stack-grid { display: grid; gap: 0.75rem 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+.pair-list { display: grid; gap: 0.25rem 1rem; grid-template-columns: minmax(min(100%, 10rem), max-content) minmax(0, 1fr); }
+@media (max-width: 40rem) { .pair-list { grid-template-columns: minmax(0, 1fr); } }
+
+/* Wide tables and charts scroll inside a named, focusable region; the page itself never scrolls sideways. */
+.scroll-region { overflow-x: auto; max-width: 100%; }
+.scroll-region:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+
+/* Controls stay at least 44px and keep a visible focus ring. */
+button, [role="button"], input, select, summary { min-height: 44px; font: inherit; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }

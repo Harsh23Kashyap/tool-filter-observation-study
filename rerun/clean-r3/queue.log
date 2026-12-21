@@ -1,0 +1,4 @@
+prt heavy exit 0
+{"matched": true, "differences": 0, "exit_codes": {"content_walk": 0, "content_walk_toy": 0, "checks_a6": 0, "validate_dry": 0, "uv sync": 0}, "validator": "64 of 64", "rejected": "16 of 16"}
+compare exit 0
+venv deleted

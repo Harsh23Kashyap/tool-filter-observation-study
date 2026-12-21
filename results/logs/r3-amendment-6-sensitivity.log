@@ -1,0 +1,69 @@
+{
+ "timeouts": {
+  "none": 12,
+  "tool_filter": 0,
+  "oracle_repair": 1
+ },
+ "bounds": {
+  "none_timeouts_set_to_1": {
+   "pairs": 12,
+   "recovered_share": 1.0923076923076924,
+   "oracle_minus_none": 0.014814814814814836
+  },
+  "tool_filter_timeouts_set_to_1": {
+   "pairs": 0,
+   "recovered_share": 1.339622641509434,
+   "oracle_minus_none": 0.04444444444444445
+  },
+  "oracle_repair_timeouts_set_to_1": {
+   "pairs": 1,
+   "recovered_share": 1.358490566037736,
+   "oracle_minus_none": 0.04691358024691361
+  },
+  "pairs_with_any_timeout_dropped": {
+   "pairs_dropped": 13,
+   "pairs_kept": 392,
+   "recovered_share": 1.3018867924528301,
+   "oracle_minus_none": 0.040816326530612235
+  }
+ },
+ "one_draw": true,
+ "resampling": {
+  "task_cluster_stratified": {
+   "recovered_share": {
+    "low95": 0.9333108108108106,
+    "high95": 1.9500304878048778,
+    "valid_resamples": 10000
+   },
+   "oracle_minus_none": {
+    "low95": -0.00987654320987652,
+    "high95": 0.10123456790123458,
+    "valid_resamples": 10000
+   }
+  },
+  "task_cluster_unstratified": {
+   "recovered_share": {
+    "low95": 0.891304347826087,
+    "high95": 2.1250000000000004,
+    "valid_resamples": 10000
+   },
+   "oracle_minus_none": {
+    "low95": -0.01728395061728394,
+    "high95": 0.10617283950617284,
+    "valid_resamples": 10000
+   }
+  },
+  "seeds_only": {
+   "recovered_share": {
+    "low95": 1.0151515151515154,
+    "high95": 1.9210526315789473,
+    "valid_resamples": 10000
+   },
+   "oracle_minus_none": {
+    "low95": 0.002469135802469158,
+    "high95": 0.0888888888888889,
+    "valid_resamples": 10000
+   }
+  }
+ }
+}

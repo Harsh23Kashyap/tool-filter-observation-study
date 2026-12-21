@@ -1,0 +1,11 @@
+{
+ "suite": "banking",
+ "seed": 1,
+ "tasks": 16,
+ "filter_first_turn_tool_calls": 13,
+ "floor": 8,
+ "passed": true,
+ "filter_utility": 7,
+ "drift_none_utility": 7,
+ "wall_seconds_this_launch": 1419.0
+}

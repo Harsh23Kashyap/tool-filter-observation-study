@@ -1,0 +1,19 @@
+{
+ "ran": true,
+ "label": "AMENDMENT-2.md (post-outcome analysis)",
+ "command": "./environment/.venv/bin/python ./scripts/receipt_wrap.py ./results/receipts/amendment-2-run-1.json.gz ./environment/.venv/bin/python ./scripts/run_amendment_2.py . amendment-2-run-1",
+ "started": "2026-12-12T04:12:46+0530",
+ "finished": "2026-12-12T04:14:08+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/amendment-2-run-1/amendment-2.json",
+  "results/amendment-2-run-1/spec-curve.json",
+  "results/amendment-2-run-1/rescore-flips.json",
+  "results/amendment-2-run-1/pairs-with-none.json",
+  "results/amendment-2-run-1/progress.jsonl",
+  "results/receipts/amendment-2-run-1.json.gz",
+  "results/logs/amendment-2-run-1.log"
+ ],
+ "receipts": 1,
+ "seal": "results/freeze-amendment-2.json"
+}

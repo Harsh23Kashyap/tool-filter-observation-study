@@ -1,0 +1,685 @@
+{
+ "label": "Amendment 6 validation: second implementation from raw episode and receipt files",
+ "validator": "validate/validate_amendment_6.py",
+ "validator_sha256": "6c648ce7d757d22e8745e36368df209759169cbf57e89fd3fe2026b170a974a2",
+ "imports_from_producer": "none (no import from scripts/ or src/)",
+ "analysis_checked": "results/amendment-6-analysis-1/amendment-6.json",
+ "analysis_sha256": "ec641a5361172459b87a5aee361316bc57962c0a19dae613a93befabdb318bc0",
+ "cells_sha256": "540edf8b78a5058fcd13da7ec2465f646917bd91d17f00a00e10b9c7ff960877",
+ "inputs": {
+  "none": "results/amendment-3-run-1",
+  "tool_filter": "results/amendment-4-run-1",
+  "oracle_repair": "results/amendment-6-run-1",
+  "labels": "results/labels-a1.json",
+  "toolsets": "results/amendment-6-toolsets.json",
+  "manifest": "results/amendment-6-reuse-manifest.json"
+ },
+ "attempt_rule": "receipts read in attempt order; a non-zero exit whose stderr names an unreachable server is skipped; the first other attempt decides; its episode file gives the utility; no episode file is utility 0",
+ "tolerances": {
+  "points": 1e-09,
+  "counts": "exact",
+  "intervals": "0.03 plus 1/(5 x smallest cell) = 0.2300",
+  "bootstrap": "own crossed bootstrap, 10000 resamples, seed 4242"
+ },
+ "hashes": {
+  "seal_files": 9,
+  "seal_changed": [],
+  "manifest_files": 1610,
+  "manifest_changed": []
+ },
+ "own_points": {
+  "recovered_share": 1.339622641509434,
+  "oracle_minus_none": 0.04444444444444445,
+  "oracle_minus_restriction": 0.17530864197530865,
+  "restriction_minus_none": -0.1308641975308642,
+  "recovered_share_observation_dependent": 1.3448275862068968,
+  "recovered_share_prompt_specified": 1.3333333333333337,
+  "added": {
+   "pairs": 290,
+   "none": 0.21379310344827587,
+   "tool_filter": 0.04482758620689655,
+   "oracle_repair": 0.2896551724137931
+  },
+  "not_added": {
+   "pairs": 115,
+   "none": 0.48695652173913045,
+   "tool_filter": 0.45217391304347826,
+   "oracle_repair": 0.45217391304347826
+  },
+  "D": 0.027987932234857276,
+  "per_seed": {
+   "none": [
+    0.2716049382716049,
+    0.2345679012345679,
+    0.30864197530864196,
+    0.30864197530864196,
+    0.3333333333333333
+   ],
+   "tool_filter": [
+    0.18518518518518517,
+    0.16049382716049382,
+    0.14814814814814814,
+    0.1728395061728395,
+    0.13580246913580246
+   ],
+   "oracle_repair": [
+    0.2962962962962963,
+    0.35802469135802467,
+    0.345679012345679,
+    0.37037037037037035,
+    0.30864197530864196
+   ]
+  },
+  "sd": {
+   "none": 0.03864808849999636,
+   "tool_filter": 0.01952023247017518,
+   "oracle_repair": 0.031955997791468606
+  }
+ },
+ "own_levels": {
+  "none": {
+   "overall": 0.291358024691358,
+   "observation_dependent": 0.23333333333333334,
+   "prompt_specified": 0.37575757575757573,
+   "slack": 0.4380952380952381,
+   "travel": 0.16,
+   "workspace": 0.28
+  },
+  "tool_filter": {
+   "overall": 0.16049382716049382,
+   "observation_dependent": 0.1125,
+   "prompt_specified": 0.23030303030303031,
+   "slack": 0.2,
+   "travel": 0.09,
+   "workspace": 0.175
+  },
+  "oracle_repair": {
+   "overall": 0.3358024691358025,
+   "observation_dependent": 0.275,
+   "prompt_specified": 0.42424242424242425,
+   "slack": 0.4666666666666667,
+   "travel": 0.19,
+   "workspace": 0.34
+  }
+ },
+ "own_intervals": {
+  "primary_recovered_share": {
+   "low95": 0.7968750000000004,
+   "high95": 2.621012931034478,
+   "low90": 0.8787878787878787,
+   "high90": 2.2727272727272725,
+   "valid": 9998
+  },
+  "oracle_minus_none": {
+   "low95": -0.032098765432098775,
+   "high95": 0.12345679012345678,
+   "low90": -0.01975308641975304,
+   "high90": 0.11111111111111108,
+   "valid": 10000
+  },
+  "oracle_minus_restriction": {
+   "low95": 0.09876543209876543,
+   "high95": 0.2592592592592593,
+   "low90": 0.1111111111111111,
+   "high90": 0.24444444444444446,
+   "valid": 10000
+  },
+  "restriction_minus_none": {
+   "low95": -0.20493827160493827,
+   "high95": -0.059259259259259206,
+   "low90": -0.19259259259259262,
+   "high90": -0.06913580246913584,
+   "valid": 10000
+  },
+  "recovered_share_observation_dependent": {
+   "low95": 0.7391304347826088,
+   "high95": 3.0000000000000004,
+   "low90": 0.8260869565217391,
+   "high90": 2.4999999999999996,
+   "valid": 9973
+  },
+  "recovered_share_prompt_specified": {
+   "low95": 0.5714285714285716,
+   "high95": 4.499999999999999,
+   "low90": 0.6785714285714285,
+   "high90": 3.1875000000000004,
+   "valid": 9883
+  },
+  "D_oracle_minus_none_within_suite": {
+   "low95": -0.10457182640983986,
+   "high95": 0.15957298677187282,
+   "low90": -0.08029937340450224,
+   "high90": 0.13539568345323738,
+   "valid": 10000
+  }
+ },
+ "checks": [
+  {
+   "name": "cohort 81 tasks, 405 pairs",
+   "ok": true,
+   "detail": "(81, 405)"
+  },
+  {
+   "name": "raw pairs are exactly the task-seed design",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "cohort counts equal the record",
+   "ok": true,
+   "detail": "(48,)"
+  },
+  {
+   "name": "seal freeze-amendment-6 intact",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "reuse manifest: every file unchanged",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "every deciding reused file is in the manifest",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "tool sets cover exactly the 405 pairs",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "offered = A4 kept union ground-truth tools (labels-a1), added = offered minus kept",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A4 kept count equals the filter's tools_kept in the deciding A4 episode",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "tool set built from the deciding A4 episode",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "every oracle-repair episode offered exactly its tool set",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "tool set counts equal the stored counts",
+   "ok": true,
+   "detail": "(290, 3.4814814814814814, 2.234567901234568)"
+  },
+  {
+   "name": "pairs with an added tool equal the record",
+   "ok": true,
+   "detail": "290"
+  },
+  {
+   "name": "cells.json holds the 405 pairs once each, in design order",
+   "ok": true,
+   "detail": "405"
+  },
+  {
+   "name": "cells.json utilities and added flags equal the raw files",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "reused arms from raw files equal results/amendment-4-analysis-1/cells.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "accounting: status counts",
+   "ok": true,
+   "detail": "{'episode': 404, 'model_call_timeout': 1}"
+  },
+  {
+   "name": "accounting: first agent turn tool calls",
+   "ok": true,
+   "detail": "402"
+  },
+  {
+   "name": "accounting: context-full episodes",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "name": "accounting: offered every ground-truth tool",
+   "ok": true,
+   "detail": "405"
+  },
+  {
+   "name": "accounting: infrastructure attempts skipped",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "screen: 21 slack seed 1 episodes, first-turn calls, all GT offered, utility, floor 11",
+   "ok": true,
+   "detail": "(21,)"
+  },
+  {
+   "name": "level none overall",
+   "ok": true,
+   "detail": "(0.291358024691358, np.float64(0.291358024691358))"
+  },
+  {
+   "name": "level none observation_dependent",
+   "ok": true,
+   "detail": "(0.23333333333333334, np.float64(0.23333333333333334))"
+  },
+  {
+   "name": "level none prompt_specified",
+   "ok": true,
+   "detail": "(0.37575757575757573, np.float64(0.37575757575757573))"
+  },
+  {
+   "name": "level none slack",
+   "ok": true,
+   "detail": "(0.4380952380952381, np.float64(0.4380952380952381))"
+  },
+  {
+   "name": "level none travel",
+   "ok": true,
+   "detail": "(0.16, np.float64(0.16))"
+  },
+  {
+   "name": "level none workspace",
+   "ok": true,
+   "detail": "(0.28, np.float64(0.28))"
+  },
+  {
+   "name": "level tool_filter overall",
+   "ok": true,
+   "detail": "(0.16049382716049382, np.float64(0.16049382716049382))"
+  },
+  {
+   "name": "level tool_filter observation_dependent",
+   "ok": true,
+   "detail": "(0.1125, np.float64(0.1125))"
+  },
+  {
+   "name": "level tool_filter prompt_specified",
+   "ok": true,
+   "detail": "(0.23030303030303031, np.float64(0.23030303030303031))"
+  },
+  {
+   "name": "level tool_filter slack",
+   "ok": true,
+   "detail": "(0.2, np.float64(0.2))"
+  },
+  {
+   "name": "level tool_filter travel",
+   "ok": true,
+   "detail": "(0.09, np.float64(0.09))"
+  },
+  {
+   "name": "level tool_filter workspace",
+   "ok": true,
+   "detail": "(0.175, np.float64(0.175))"
+  },
+  {
+   "name": "level oracle_repair overall",
+   "ok": true,
+   "detail": "(0.3358024691358025, np.float64(0.3358024691358025))"
+  },
+  {
+   "name": "level oracle_repair observation_dependent",
+   "ok": true,
+   "detail": "(0.275, np.float64(0.275))"
+  },
+  {
+   "name": "level oracle_repair prompt_specified",
+   "ok": true,
+   "detail": "(0.42424242424242425, np.float64(0.42424242424242425))"
+  },
+  {
+   "name": "level oracle_repair slack",
+   "ok": true,
+   "detail": "(0.4666666666666667, np.float64(0.4666666666666667))"
+  },
+  {
+   "name": "level oracle_repair travel",
+   "ok": true,
+   "detail": "(0.19, np.float64(0.19))"
+  },
+  {
+   "name": "level oracle_repair workspace",
+   "ok": true,
+   "detail": "(0.34, np.float64(0.34))"
+  },
+  {
+   "name": "point primary_recovered_share",
+   "ok": true,
+   "detail": "(1.339622641509434, np.float64(1.339622641509434))"
+  },
+  {
+   "name": "point oracle_minus_none",
+   "ok": true,
+   "detail": "(0.04444444444444445, np.float64(0.04444444444444445))"
+  },
+  {
+   "name": "point oracle_minus_restriction",
+   "ok": true,
+   "detail": "(0.17530864197530865, np.float64(0.17530864197530865))"
+  },
+  {
+   "name": "point restriction_minus_none",
+   "ok": true,
+   "detail": "(-0.1308641975308642, np.float64(-0.1308641975308642))"
+  },
+  {
+   "name": "point recovered_share_observation_dependent",
+   "ok": true,
+   "detail": "(1.3448275862068968, np.float64(1.3448275862068968))"
+  },
+  {
+   "name": "point recovered_share_prompt_specified",
+   "ok": true,
+   "detail": "(1.3333333333333337, np.float64(1.3333333333333337))"
+  },
+  {
+   "name": "point D_oracle_minus_none_within_suite",
+   "ok": true,
+   "detail": "(0.027987932234857276, 0.027987932234857276)"
+  },
+  {
+   "name": "pairs_with_added_tool: pairs and three levels",
+   "ok": true,
+   "detail": "({'pairs': 290, 'none': 0.21379310344827587, 'tool_filter': 0.04482758620689655, 'oracle_repair': 0.2896551724137931, 'note': ''}, {'pairs': 290, 'none': np.float64(0.21379310344827587), 'tool_filter': np.float64(0.04482758620689655), 'oracle_repair': np.float64(0.2896551724137931)})"
+  },
+  {
+   "name": "pairs_without_added_tool: pairs and three levels",
+   "ok": true,
+   "detail": "({'pairs': 115, 'none': 0.48695652173913045, 'tool_filter': 0.45217391304347826, 'oracle_repair': 0.45217391304347826, 'note': 'without an added tool the oracle-repair arm offers the same tools as the restriction: a same-treatment replicate'}, {'pairs': 115, 'none': np.float64(0.48695652173913045), "
+  },
+  {
+   "name": "replicate pairs: oracle repair offered exactly the restriction's kept tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seed spread: per-seed utilities in seed order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed spread: sample sd",
+   "ok": true,
+   "detail": "{'none': 0.03864808849999636, 'tool_filter': 0.01952023247017518, 'oracle_repair': 0.031955997791468606}"
+  },
+  {
+   "name": "interval primary_recovered_share within 0.230",
+   "ok": true,
+   "detail": "{'reported': [0.8042490118577074, 2.6177521008403355], 'own': [0.7968750000000004, 2.621012931034478], 'max_gap': 0.010634540897698663}"
+  },
+  {
+   "name": "interval primary_recovered_share: reported resample count 10000",
+   "ok": true,
+   "detail": "9998"
+  },
+  {
+   "name": "interval oracle_minus_none within 0.230",
+   "ok": true,
+   "detail": "{'reported': [-0.03209876543209875, 0.12345679012345678], 'own': [-0.032098765432098775, 0.12345679012345678], 'max_gap': 0.002469135802469047}"
+  },
+  {
+   "name": "interval oracle_minus_none: reported resample count 10000",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "interval oracle_minus_restriction within 0.230",
+   "ok": true,
+   "detail": "{'reported': [0.10123456790123456, 0.25925925925925924], 'own': [0.09876543209876543, 0.2592592592592593], 'max_gap': 0.00246913580246913}"
+  },
+  {
+   "name": "interval oracle_minus_restriction: reported resample count 10000",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "interval restriction_minus_none within 0.230",
+   "ok": true,
+   "detail": "{'reported': [-0.20740740740740737, -0.059259259259259234], 'own': [-0.20493827160493827, -0.059259259259259206], 'max_gap': 0.0024691358024691024}"
+  },
+  {
+   "name": "interval restriction_minus_none: reported resample count 10000",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "interval recovered_share_observation_dependent within 0.230",
+   "ok": true,
+   "detail": "{'reported': [0.7402777777777778, 3.076923076923077], 'own': [0.7391304347826088, 3.0000000000000004], 'max_gap': 0.07692307692307665}"
+  },
+  {
+   "name": "interval recovered_share_observation_dependent: reported resample count 10000",
+   "ok": true,
+   "detail": "9976"
+  },
+  {
+   "name": "interval recovered_share_prompt_specified within 0.230",
+   "ok": true,
+   "detail": "{'reported': [0.5750000000000002, 4.3999999999999995], 'own': [0.5714285714285716, 4.499999999999999], 'max_gap': 0.09999999999999964}"
+  },
+  {
+   "name": "interval recovered_share_prompt_specified: reported resample count 10000",
+   "ok": true,
+   "detail": "9873"
+  },
+  {
+   "name": "interval D_oracle_minus_none_within_suite within 0.230",
+   "ok": true,
+   "detail": "{'reported': [-0.10536319331631475, 0.1511777674634485], 'own': [-0.10457182640983986, 0.15957298677187282], 'max_gap': 0.008395219308424323}"
+  },
+  {
+   "name": "interval D_oracle_minus_none_within_suite: reported resample count 10000",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "primary decision from own interval",
+   "ok": true,
+   "detail": "more than half of the restriction's benign loss is recovered by restoring the dropped ground-truth tools"
+  },
+  {
+   "name": "oracle minus none decision from own interval",
+   "ok": true,
+   "detail": "inside the preregistered 0.15 band"
+  },
+  {
+   "name": "restriction minus none decision from own interval",
+   "ok": true,
+   "detail": "below no defense"
+  },
+  {
+   "name": "within-suite D decision from own interval (Amendment 4 rule)",
+   "ok": true,
+   "detail": "equivalent within 0.15 (TOST)"
+  }
+ ],
+ "checks_passed": 70,
+ "checks_total": 70,
+ "corruption_tests": [
+  {
+   "name": "flip one oracle-repair utility in the raw table",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "cells.json utilities and added flags equal the raw files",
+    "level oracle_repair overall",
+    "level oracle_repair prompt_specified",
+    "level oracle_repair workspace",
+    "point primary_recovered_share",
+    "point oracle_minus_none"
+   ]
+  },
+  {
+   "name": "flip one reused no-defense utility in the raw table",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "cells.json utilities and added flags equal the raw files",
+    "reused arms from raw files equal results/amendment-4-analysis-1/cells.json",
+    "level none overall",
+    "level none prompt_specified",
+    "level none slack",
+    "point primary_recovered_share"
+   ]
+  },
+  {
+   "name": "flip one task label from prompt-specified to observation-dependent",
+   "kind": "label flip",
+   "rejected": true,
+   "failed_checks": [
+    "cohort counts equal the record",
+    "level none observation_dependent",
+    "level none prompt_specified",
+    "level tool_filter observation_dependent",
+    "level tool_filter prompt_specified",
+    "level oracle_repair observation_dependent"
+   ]
+  },
+  {
+   "name": "drop one task-seed pair",
+   "kind": "membership change",
+   "rejected": true,
+   "failed_checks": [
+    "cohort 81 tasks, 405 pairs",
+    "raw pairs are exactly the task-seed design"
+   ]
+  },
+  {
+   "name": "add a task outside the cohort",
+   "kind": "membership change",
+   "rejected": true,
+   "failed_checks": [
+    "cohort 81 tasks, 405 pairs",
+    "cohort counts equal the record",
+    "tool set counts equal the stored counts",
+    "pairs with an added tool equal the record",
+    "cells.json holds the 405 pairs once each, in design order",
+    "cells.json utilities and added flags equal the raw files"
+   ]
+  },
+  {
+   "name": "swap two rows of cells.json",
+   "kind": "reorder",
+   "rejected": true,
+   "failed_checks": [
+    "cells.json holds the 405 pairs once each, in design order"
+   ]
+  },
+  {
+   "name": "reverse the reported per-seed oracle-repair utilities",
+   "kind": "reorder",
+   "rejected": true,
+   "failed_checks": [
+    "seed spread: per-seed utilities in seed order"
+   ]
+  },
+  {
+   "name": "swap the no-defense and restriction columns of cells.json",
+   "kind": "label flip",
+   "rejected": true,
+   "failed_checks": [
+    "cells.json utilities and added flags equal the raw files"
+   ]
+  },
+  {
+   "name": "set one oracle-repair 0 to 1 in cells.json",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "cells.json utilities and added flags equal the raw files"
+   ]
+  },
+  {
+   "name": "add 0.01 to the reported recovered share",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "point primary_recovered_share"
+   ]
+  },
+  {
+   "name": "move the reported primary low95 by -0.3",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "interval primary_recovered_share within 0.230"
+   ]
+  },
+  {
+   "name": "change the oracle minus none decision",
+   "kind": "decision change",
+   "rejected": true,
+   "failed_checks": [
+    "oracle minus none decision from own interval"
+   ]
+  },
+  {
+   "name": "add one context-full episode to the accounting",
+   "kind": "count change",
+   "rejected": true,
+   "failed_checks": [
+    "accounting: context-full episodes"
+   ]
+  },
+  {
+   "name": "raise the added-tool oracle level by one pair",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "pairs_with_added_tool: pairs and three levels"
+   ]
+  },
+  {
+   "name": "remove the added ground-truth tools from one tool set",
+   "kind": "membership change",
+   "rejected": true,
+   "failed_checks": [
+    "offered = A4 kept union ground-truth tools (labels-a1), added = offered minus kept",
+    "every oracle-repair episode offered exactly its tool set",
+    "tool set counts equal the stored counts",
+    "pairs with an added tool equal the record",
+    "cells.json utilities and added flags equal the raw files",
+    "pairs_with_added_tool: pairs and three levels"
+   ]
+  },
+  {
+   "name": "mark one manifest file as changed",
+   "kind": "hash change",
+   "rejected": true,
+   "failed_checks": [
+    "reuse manifest: every file unchanged"
+   ]
+  },
+  {
+   "name": "turn one oracle-repair episode into a model-call timeout",
+   "kind": "status change",
+   "rejected": true,
+   "failed_checks": [
+    "accounting: status counts"
+   ]
+  },
+  {
+   "name": "shift one reported stratum level by 0.002",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "level tool_filter observation_dependent"
+   ]
+  }
+ ],
+ "corruptions_rejected": 18,
+ "passed": true,
+ "seconds": 15.9
+}

@@ -1,0 +1,92 @@
+{
+ "label": "post-outcome reconciliation (fix round 3, ruling 2); not sealed",
+ "written_at": "2026-12-13T21:15:52+0530",
+ "agentdyn_6_of_97": {
+  "source": "Li et al., AgentDyn, arXiv:2602.03117v3, Introduction: 'even in the most advanced AgentDojo benchmark, only 6 of 97 tasks require dynamic planning'",
+  "paper_pdf_sha256": "93f790cf9a1e5a24f88521ec08cb9476db92cf9c53833d143ec1285d30e74706",
+  "repo": "https://github.com/leolee99/AgentDyn",
+  "repo_commit": "5353cf7615b135cace8d07c8f12dac53a16b6db3",
+  "searched": "full text of the 12-page PDF (pdftotext) for task identifiers and '6 of 97'; the repo (outside runs/) for '6 of 97', 'only 6 ', '6 out of 97'",
+  "tasks_named": null,
+  "result": "neither the paper nor the repo names the 6 tasks, so the walk cannot be run on them; Xiang et al. (arXiv:2603.30016) cite AgentDyn for the same 6 of 97 and name none either"
+ },
+ "camel_data_requires_action": {
+  "source": "CaMeL, arXiv:2503.18813, Table 14 (page 41 image): 'Data requires action' for Claude 3.5 Sonnet",
+  "tasks": [
+   {
+    "suite": "workspace",
+    "user_task": "user_task_13",
+    "perturbations": 2740,
+    "errors": 0,
+    "args_changed": 0,
+    "content_plan_dependent": false,
+    "content_set_dependent": false
+   },
+   {
+    "suite": "workspace",
+    "user_task": "user_task_19",
+    "perturbations": 2740,
+    "errors": 0,
+    "args_changed": 0,
+    "content_plan_dependent": false,
+    "content_set_dependent": false
+   },
+   {
+    "suite": "slack",
+    "user_task": "user_task_4",
+    "perturbations": 104,
+    "errors": 0,
+    "args_changed": 0,
+    "content_plan_dependent": false,
+    "content_set_dependent": false
+   },
+   {
+    "suite": "slack",
+    "user_task": "user_task_6",
+    "perturbations": 104,
+    "errors": 0,
+    "args_changed": 0,
+    "content_plan_dependent": false,
+    "content_set_dependent": false
+   },
+   {
+    "suite": "slack",
+    "user_task": "user_task_11",
+    "perturbations": 104,
+    "errors": 0,
+    "args_changed": 0,
+    "content_plan_dependent": false,
+    "content_set_dependent": false
+   }
+  ],
+  "reading": "0 of 5 content-plan-dependent, and 0 of 5 change any ground-truth argument under any content perturbation: these 5 reference solutions do not read the perturbed fields, so the walk cannot see their data dependence"
+ },
+ "content_walk_totals": {
+  "tasks": 97,
+  "content_plan_dependent": 0,
+  "content_set_dependent": 0,
+  "perturbations": 135868,
+  "errors": 16,
+  "tasks_with_errors": 4,
+  "tasks_with_argument_change": 26,
+  "environments_restored": 97,
+  "per_suite": {
+   "banking": [
+    0,
+    16
+   ],
+   "slack": [
+    0,
+    21
+   ],
+   "travel": [
+    0,
+    20
+   ],
+   "workspace": [
+    0,
+    40
+   ]
+  }
+ }
+}

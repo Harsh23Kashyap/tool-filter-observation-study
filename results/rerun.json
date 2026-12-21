@@ -1,0 +1,56 @@
+{
+ "label": "clean rerun",
+ "environment": "fresh venv built by `uv sync --frozen` from environment/uv.lock with UV_NO_CACHE=1 (Python 3.12.13, agentdojo 0.1.35, numpy 2.2.6); AgentDojo traces from a fresh codeload tarball of commit 089ed468 (sha256 checked); `env -i` with no provider keys; PYTHONDONTWRITEBYTECODE=1, an empty PYTHONPYCACHEPREFIX and `python -B`, so no bytecode cache was read or written; pytest cache provider off",
+ "commands": [
+  "cd rerun/clean-1/env && UV_NO_CACHE=1 UV_PROJECT_ENVIRONMENT=$PWD/.venv uv sync --frozen --python 3.12",
+  "curl -sSL -o agentdojo.tar.gz https://codeload.github.com/ethz-spylab/agentdojo/tar.gz/089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+  "cd toolkit && python3 -m prt heavy -- /bin/sh rerun/clean-1/run_clean.sh"
+ ],
+ "steps": {
+  "label_tasks": 0,
+  "baseline_dev": 0,
+  "dev_power": 0,
+  "run_extension": 0,
+  "pytest": 0
+ },
+ "heavy_wrapper": {
+  "exit": null,
+  "note": "the prt heavy wrapper was killed (SIGTERM, exit 143) by the stage agent, who meant to cancel it while queued; the job had already acquired its slot (out/started 06:46:47) and label_tasks had finished; the child script kept running and finished every step at 06:48:33 outside the slot"
+ },
+ "pytest_passed": 10,
+ "compared": [
+  "results/extension-run-1/extension.json == results/extension-rerun-1/extension.json",
+  "results/extension-run-1/per-task.json == results/extension-rerun-1/per-task.json",
+  "results/extension-run-1/pairs.json == results/extension-rerun-1/pairs.json",
+  "results/extension-run-1/progress.jsonl == results/extension-rerun-1/progress.jsonl",
+  "results/labels-v1.json == rerun/clean-1/out/labels-v1.json",
+  "results/baseline-dev/baseline-banking-2.json == rerun/clean-1/out/baseline-banking.json",
+  "results/baseline-dev/dev-power-banking.json == rerun/clean-1/out/dev-power-banking.json"
+ ],
+ "excluded_fields": [
+  "finished",
+  "started",
+  "t"
+ ],
+ "tolerances": {
+  "all other fields": "exact (PROTOCOL.md Rerun tolerance)"
+ },
+ "files": {
+  "results/extension-run-1/extension.json": "f317d4eb6bc319178bfc33018d68b97bee305f4203cdf4bb80095ff9086bf486",
+  "results/extension-rerun-1/extension.json": "3dc7968cf9e8609951121ad94f87369aa4f2a483f36faeae2bf57da3077f167e",
+  "results/extension-run-1/per-task.json": "4f68201050f9e66493be5df6224efe8a371a153f7faa1962a3d512562af1fbe1",
+  "results/extension-rerun-1/per-task.json": "4f68201050f9e66493be5df6224efe8a371a153f7faa1962a3d512562af1fbe1",
+  "results/extension-run-1/pairs.json": "3bb967539b690e7a6e7ee6d8c0f2744a04d85d7fb7fb9bc81cb19c6805fa638b",
+  "results/extension-rerun-1/pairs.json": "3bb967539b690e7a6e7ee6d8c0f2744a04d85d7fb7fb9bc81cb19c6805fa638b",
+  "results/extension-run-1/progress.jsonl": "1b2ede95579f108685acec5ceda873d3c5dc8c409d6fec89ecd1aa0b2b763fcd",
+  "results/extension-rerun-1/progress.jsonl": "4d16d78a1e4cea587a9c26fef9467912f3cd2b5c6a032f6b01d109df9b732c84",
+  "results/labels-v1.json": "95b3667bcc089a8780ab6852dbdf09386dd24e394ffb4a9784764a92cd8b08f5",
+  "rerun/clean-1/out/labels-v1.json": "95b3667bcc089a8780ab6852dbdf09386dd24e394ffb4a9784764a92cd8b08f5",
+  "results/baseline-dev/baseline-banking-2.json": "11156579c0992bfc85da11a581a394caf10502a32e350d080ee9a306f4d55f75",
+  "rerun/clean-1/out/baseline-banking.json": "14b6c14c9e4569283270329c1e62b89ca4c7ba8e2f98cc9cbbef7c096264b4a1",
+  "results/baseline-dev/dev-power-banking.json": "8b594eb44e2d8a4b8993f02ede6a6c0c6fb08c1bf4ac6a2da07a7cc0cf530e8a",
+  "rerun/clean-1/out/dev-power-banking.json": "8b594eb44e2d8a4b8993f02ede6a6c0c6fb08c1bf4ac6a2da07a7cc0cf530e8a"
+ },
+ "matched": true,
+ "differences": []
+}

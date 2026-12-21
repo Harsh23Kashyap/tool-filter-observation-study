@@ -1,0 +1,68 @@
+{
+ "label": "analysis rerun in a fresh venv (no model call; the Amendment 5 label walk calls AgentDojo's ground_truth again, the cohort re-score replays the released files again)",
+ "amendments": [
+  "AMENDMENT-5.md",
+  "PANEL_FIXES-2.md rulings 2 and 3"
+ ],
+ "environment": "fresh venv built by `uv sync --frozen` from a copy of environment/uv.lock with UV_NO_CACHE=1 (Python 3.12); every step under `env -i` with no provider keys; PYTHONDONTWRITEBYTECODE=1, an empty PYTHONPYCACHEPREFIX, PYTHONHASHSEED=0 and `python -B`",
+ "venv_packages": [
+  "agentdojo 0.1.35",
+  "numpy 2.2.6",
+  "pydantic 2.14.4"
+ ],
+ "commands": [
+  "cd ../../toolkit && PRT_HEAVY_GB=2 python3 -m prt heavy -- /bin/sh ./rerun/clean-a5/run_clean.sh",
+  "python3 validate/compare_rerun_a5.py ."
+ ],
+ "steps": {
+  "uv sync": "0",
+  "analyze_amendment_5": "0",
+  "validate_a5_dry": "0",
+  "validate_rescore": "0",
+  "clustered_mcnemar": "0",
+  "secondaries": "0",
+  "retry_sensitivity": "0"
+ },
+ "compared": [
+  "results/amendment-5-run-1/labels-a5.json == results/amendment-5-rerun-1/labels-a5.json",
+  "results/amendment-5-run-1/amendment-5.json == results/amendment-5-rerun-1/amendment-5.json",
+  "results/rescore-cohort-validation.json == rerun/clean-a5/out/rescore-cohort-validation.json",
+  "results/attack-overlap-clustered.json == rerun/clean-a5/out/attack-overlap-clustered.json",
+  "results/amendment-4-secondaries-1/secondaries.json == results/amendment-4-secondaries-rerun-1/secondaries.json",
+  "results/amendment-4-secondaries-1/retry-file-sensitivity.json == rerun/clean-a5/out/retry-file-sensitivity.json",
+  "progress.jsonl event sequence"
+ ],
+ "excluded_fields": [
+  "finished",
+  "labels_file",
+  "pid",
+  "seconds",
+  "started",
+  "t"
+ ],
+ "tolerances": {
+  "all other fields": "exact (AMENDMENT-5.md Validation and reruns: every number must match exactly except times)"
+ },
+ "validator_on_rerun_output": {
+  "passed": true,
+  "checks_passed": 63,
+  "checks_total": 63,
+  "corruptions_rejected": 17
+ },
+ "files": {
+  "results/amendment-5-run-1/labels-a5.json": "f4e666fcf2e1cb665897c38869eea3559d685f0c34e887b97edc89eb31777085",
+  "results/amendment-5-rerun-1/labels-a5.json": "f4e666fcf2e1cb665897c38869eea3559d685f0c34e887b97edc89eb31777085",
+  "results/amendment-5-run-1/amendment-5.json": "410678d1e7c00d25ad9c0488cb428f9715614ea551744276ca4d6a5111463d4c",
+  "results/amendment-5-rerun-1/amendment-5.json": "11ab24fcae38812f67fdc42d4352341a30804b96cdd98ad9247dc5cd346f2265",
+  "results/rescore-cohort-validation.json": "9e8f42df3f46ed9ee29161b776f863c7e6acd941abab807305c4cb6f6b72eae0",
+  "rerun/clean-a5/out/rescore-cohort-validation.json": "9e8f42df3f46ed9ee29161b776f863c7e6acd941abab807305c4cb6f6b72eae0",
+  "results/attack-overlap-clustered.json": "558c482ec1e81e81fbc5d88e0376d65dfba5b49559872cd5bcc47309a0fdabf8",
+  "rerun/clean-a5/out/attack-overlap-clustered.json": "558c482ec1e81e81fbc5d88e0376d65dfba5b49559872cd5bcc47309a0fdabf8",
+  "results/amendment-4-secondaries-1/secondaries.json": "2bc40d6b636b45630966fc4238dff89abdf6ee98acb033c12b6eb3a5ce071cde",
+  "results/amendment-4-secondaries-rerun-1/secondaries.json": "2bc40d6b636b45630966fc4238dff89abdf6ee98acb033c12b6eb3a5ce071cde",
+  "results/amendment-4-secondaries-1/retry-file-sensitivity.json": "3df13bed6769488ab82e11a1fdddb6705743ebce6ccc9ffd2d4845e2fabe1b6c",
+  "rerun/clean-a5/out/retry-file-sensitivity.json": "3df13bed6769488ab82e11a1fdddb6705743ebce6ccc9ffd2d4845e2fabe1b6c"
+ },
+ "differences": [],
+ "matched": true
+}

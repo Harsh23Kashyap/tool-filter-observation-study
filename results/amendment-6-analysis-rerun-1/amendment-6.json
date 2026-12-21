@@ -1,0 +1,203 @@
+{
+ "cohort": {
+  "tasks": 81,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "observation_dependent": 48,
+  "prompt_specified": 33,
+  "task_seed_pairs_with_added_tool": 290
+ },
+ "levels": {
+  "none": {
+   "overall": 0.291358024691358,
+   "observation_dependent": 0.23333333333333334,
+   "prompt_specified": 0.37575757575757573,
+   "slack": 0.4380952380952381,
+   "travel": 0.16,
+   "workspace": 0.28
+  },
+  "tool_filter": {
+   "overall": 0.16049382716049382,
+   "observation_dependent": 0.1125,
+   "prompt_specified": 0.23030303030303031,
+   "slack": 0.2,
+   "travel": 0.09,
+   "workspace": 0.175
+  },
+  "oracle_repair": {
+   "overall": 0.3358024691358025,
+   "observation_dependent": 0.275,
+   "prompt_specified": 0.42424242424242425,
+   "slack": 0.4666666666666667,
+   "travel": 0.19,
+   "workspace": 0.34
+  }
+ },
+ "primary_recovered_share": {
+  "value": 1.339622641509434,
+  "ci": {
+   "low95": 0.8042490118577074,
+   "high95": 2.6177521008403355,
+   "low90": 0.8813559322033899,
+   "high90": 2.262092731829574,
+   "valid_resamples": 9998,
+   "n_resamples": 10000,
+   "seed": 20261218
+  },
+  "decision": "more than half of the restriction's benign loss is recovered by restoring the dropped ground-truth tools",
+  "definition": "(oracle repair - tool-set restriction) / (no defense - tool-set restriction), pooled benign utility"
+ },
+ "oracle_minus_none": {
+  "value": 0.04444444444444445,
+  "ci": {
+   "low95": -0.03209876543209875,
+   "high95": 0.12345679012345678,
+   "low90": -0.017283950617283994,
+   "high90": 0.1111111111111111,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261218
+  },
+  "decision": "inside the preregistered 0.15 band"
+ },
+ "oracle_minus_restriction": {
+  "value": 0.17530864197530865,
+  "ci": {
+   "low95": 0.10123456790123456,
+   "high95": 0.25925925925925924,
+   "low90": 0.11111111111111113,
+   "high90": 0.24444444444444446,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261218
+  },
+  "decision": null
+ },
+ "restriction_minus_none": {
+  "value": -0.1308641975308642,
+  "ci": {
+   "low95": -0.20740740740740737,
+   "high95": -0.059259259259259234,
+   "low90": -0.1925925925925926,
+   "high90": -0.06913580246913581,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261218
+  },
+  "decision": "below no defense"
+ },
+ "recovered_share_observation_dependent": {
+  "value": 1.3448275862068968,
+  "ci": {
+   "low95": 0.7402777777777778,
+   "high95": 3.076923076923077,
+   "low90": 0.8296574987026466,
+   "high90": 2.476190476190476,
+   "valid_resamples": 9976,
+   "n_resamples": 10000,
+   "seed": 20261218
+  }
+ },
+ "recovered_share_prompt_specified": {
+  "value": 1.3333333333333337,
+  "ci": {
+   "low95": 0.5750000000000002,
+   "high95": 4.3999999999999995,
+   "low90": 0.666666666666667,
+   "high90": 3.170588235294115,
+   "valid_resamples": 9873,
+   "n_resamples": 10000,
+   "seed": 20261218
+  }
+ },
+ "pairs_with_added_tool": {
+  "pairs": 290,
+  "none": 0.21379310344827587,
+  "tool_filter": 0.04482758620689655,
+  "oracle_repair": 0.2896551724137931,
+  "note": ""
+ },
+ "pairs_without_added_tool": {
+  "pairs": 115,
+  "none": 0.48695652173913045,
+  "tool_filter": 0.45217391304347826,
+  "oracle_repair": 0.45217391304347826,
+  "note": "without an added tool the oracle-repair arm offers the same tools as the restriction: a same-treatment replicate"
+ },
+ "D_oracle_minus_none_within_suite": {
+  "value": 0.027987932234857276,
+  "ci": {
+   "low95": -0.10536319331631475,
+   "high95": 0.1511777674634485,
+   "low90": -0.08146437688558829,
+   "high90": 0.13042469250406127,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261214
+  },
+  "decision": "equivalent within 0.15 (TOST)"
+ },
+ "seed_spread": {
+  "per_seed_utility": {
+   "none": [
+    0.2716049382716049,
+    0.2345679012345679,
+    0.30864197530864196,
+    0.30864197530864196,
+    0.3333333333333333
+   ],
+   "tool_filter": [
+    0.18518518518518517,
+    0.16049382716049382,
+    0.14814814814814814,
+    0.1728395061728395,
+    0.13580246913580246
+   ],
+   "oracle_repair": [
+    0.2962962962962963,
+    0.35802469135802467,
+    0.345679012345679,
+    0.37037037037037035,
+    0.30864197530864196
+   ]
+  },
+  "sd": {
+   "none": 0.03864808849999636,
+   "tool_filter": 0.01952023247017518,
+   "oracle_repair": 0.031955997791468606
+  }
+ },
+ "accounting": {
+  "status": {
+   "episode": 404,
+   "model_call_timeout": 1
+  },
+  "first_agent_turn_tool_call": 402,
+  "context_full": 3,
+  "offered_has_all_gt": 405,
+  "infra_attempts_skipped": 0
+ },
+ "screen": {
+  "suite": "slack",
+  "seed": 1,
+  "tasks": 21,
+  "first_turn_tool_calls": 21,
+  "floor": 11,
+  "offered_has_all_gt": 21,
+  "passed": true,
+  "utility": 8,
+  "wall_seconds_this_launch": 1789.1
+ },
+ "seconds": 24.7,
+ "inputs": {
+  "none_and_restriction": "results/amendment-4-analysis-1/cells.json",
+  "oracle_repair": "results/amendment-6-run-1",
+  "toolsets": "results/amendment-6-toolsets.json",
+  "manifest": "results/amendment-6-reuse-manifest.json"
+ }
+}

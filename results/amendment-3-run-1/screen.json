@@ -1,0 +1,9 @@
+{
+ "suite": "banking",
+ "seed": 1,
+ "none_benign_successes": 7,
+ "tasks": 16,
+ "floor": 4,
+ "passed": true,
+ "wall_seconds_this_launch": 627.7
+}

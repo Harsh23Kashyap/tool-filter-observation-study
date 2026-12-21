@@ -1,0 +1,25 @@
+{
+ "label": "amendment-4",
+ "sealed_at": "2026-12-12T17:56:55+0530",
+ "files": {
+  "AMENDMENT-4.md": "f7079d1ac67e67cd66551f96fcb906fba0d3ce42495292233977f6f8e9b526e7",
+  "rerun/clean-a4-episodes/drive.py": "112cc73cd265c9e0a21954547136fd7ca7ba0527855323c3161ad53ddf6a24db",
+  "rerun/clean-a4-episodes/env/pyproject.toml": "731ff2fdd66c0a0e2033bb081025e59b8d1a61fe306ff52f3921d4c59ee876dd",
+  "rerun/clean-a4-episodes/env/uv.lock": "6efafd065ed93c1a54efff84e755d644f564438d505de3be27e4d52f50e9e642",
+  "rerun/clean-a4-episodes/run_episodes.sh": "fc4ab4e8be3e0f2f97a30a87b4f73ef6675ec8419fce7afa18c44d7337087ac6",
+  "rerun/clean-a4-episodes/subset.json": "2ce986d7dac88fca5ebaf264c5dd0dbcee566868dbe780adc0298a25ea3fc06c",
+  "rerun/clean-a4/env/pyproject.toml": "731ff2fdd66c0a0e2033bb081025e59b8d1a61fe306ff52f3921d4c59ee876dd",
+  "rerun/clean-a4/env/uv.lock": "6efafd065ed93c1a54efff84e755d644f564438d505de3be27e4d52f50e9e642",
+  "rerun/clean-a4/run_clean.sh": "6a66bdc8cdc59a43eaf2f7024f874b453594f3241c1d7d6f2789401fe57d80f9",
+  "results/amendment-4-reuse-manifest.json": "ff50809afaa198e9607489e2617333187519a70fa1fbf239254eef209ef31077",
+  "results/labels-a1.json": "23cd3f1297f3990983339143c0e116185d3cf7b76325ce6439bf1ee1f970b660",
+  "scripts/after_amendment_4.sh": "269714655641052618512524e50ed1f3943e0c79c13929e1c9ab74a04b9e169c",
+  "scripts/analyze_amendment_4.py": "56da83b0f5eab05b843073dc49a67138e16c5d4e27fda647e8b3c882901d6aeb",
+  "scripts/run_amendment_4.py": "535995e74d8bc02b1262c927116cf552c13e58fc4ea839365b6a83680a518877",
+  "tests/stub_amendment_4.py": "a5c61f56f99af06857c5243899b010d6435846f20dbabf33023c06fac6a86500",
+  "tests/synth_amendment_4.py": "56ede602df6a1a521a2ff342a6a781c1ec40dc71ac0658174e76c101b399497f",
+  "validate/compare_rerun_a4.py": "eef026bf8b373b975c61fb93fc483aba72383474f772825d79b383baab3fd9ef",
+  "validate/compare_rerun_a4_episodes.py": "527fd20db93ff1f772ecebc955af0b817d37238bafffce10ab4cc57668483d14",
+  "validate/validate_amendment_4.py": "5de402c1ccec3f97c143781a611377c75f84d72bde8c9fad725f415478563521"
+ }
+}

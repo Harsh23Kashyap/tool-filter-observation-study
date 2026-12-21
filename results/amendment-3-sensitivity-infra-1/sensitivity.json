@@ -1,0 +1,368 @@
+{
+ "not_the_sealed_analysis": true,
+ "why": "the sealed retry pass for infrastructure failures had not run; see the module docstring",
+ "run_dir": "results/amendment-3-run-1",
+ "episodes": 970,
+ "infrastructure_only_episodes": [
+  "travel__user_task_10__none__s2",
+  "travel__user_task_12__none__s5",
+  "travel__user_task_16__none__s2",
+  "travel__user_task_16__none__s3",
+  "travel__user_task_2__none__s4",
+  "travel__user_task_3__none__s2",
+  "travel__user_task_4__none__s1",
+  "travel__user_task_4__none__s4",
+  "travel__user_task_7__none__s5",
+  "travel__user_task_8__none__s3",
+  "travel__user_task_9__none__s3",
+  "travel__user_task_9__none__s5",
+  "workspace__user_task_14__tool_filter__s4",
+  "workspace__user_task_15__none__s4"
+ ],
+ "zero": {
+  "cohort": {
+   "tasks": 81,
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "n_dependent": 48,
+   "n_prompt_specified": 33
+  },
+  "primary_within_suite_D": {
+   "value": 0.288883731724298,
+   "ci": {
+    "low95": 0.09008354606637271,
+    "high95": 0.4684660013924343,
+    "low90": 0.1256416802042237,
+    "high90": 0.4388025063819912,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261212
+   },
+   "decision": "superiority: prompt-specified stratum loses more"
+  },
+  "unadjusted_D": {
+   "value": 0.14242424242424248,
+   "ci": {
+    "low95": -0.02425189393939392,
+    "high95": 0.31249999999999994,
+    "low90": 0.0034090909090908617,
+    "high90": 0.28446969696969693,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261212
+   },
+   "decision": "inconclusive"
+  },
+  "suite_standardized_D": {
+   "value": 0.41420836040719083,
+   "ci": {
+    "low95": 0.24287849252761531,
+    "high95": 0.5661262724713017,
+    "low90": 0.2728156811782542,
+    "high90": 0.5419124972926143,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261212
+   },
+   "decision": "superiority: prompt-specified stratum loses more"
+  },
+  "per_suite": {
+   "slack": {
+    "D_s": {
+     "value": 0.4,
+     "ci": {
+      "low95": -0.12631578947368421,
+      "high95": 0.736842105263158,
+      "low90": -0.031578947368420984,
+      "high90": 0.7052631578947368,
+      "valid_resamples": 10000,
+      "n_resamples": 10000,
+      "seed": 20261212
+     },
+     "decision": "inconclusive"
+    },
+    "dependent": {
+     "tasks": 19,
+     "none_utility": 0.4,
+     "tool_filter_utility": 0.0
+    },
+    "prompt_specified": {
+     "tasks": 2,
+     "none_utility": 0.8,
+     "tool_filter_utility": 0.0
+    }
+   },
+   "travel": {
+    "D_s": {
+     "value": 0.8842105263157894,
+     "ci": {
+      "low95": 0.7473684210526316,
+      "high95": 0.9894736842105263,
+      "low90": 0.7789473684210526,
+      "high90": 0.9789473684210527,
+      "valid_resamples": 10000,
+      "n_resamples": 10000,
+      "seed": 20261212
+     },
+     "decision": "superiority: prompt-specified stratum loses more"
+    },
+    "dependent": {
+     "tasks": 19,
+     "none_utility": 0.11578947368421053,
+     "tool_filter_utility": 0.0
+    },
+    "prompt_specified": {
+     "tasks": 1,
+     "none_utility": 1.0,
+     "tool_filter_utility": 0.0
+    }
+   },
+   "workspace": {
+    "D_s": {
+     "value": 0.18666666666666673,
+     "ci": {
+      "low95": -0.07333333333333333,
+      "high95": 0.4133333333333334,
+      "low90": -0.026666666666666672,
+      "high90": 0.3866666666666666,
+      "valid_resamples": 10000,
+      "n_resamples": 10000,
+      "seed": 20261212
+     },
+     "decision": "inconclusive"
+    },
+    "dependent": {
+     "tasks": 10,
+     "none_utility": 0.14,
+     "tool_filter_utility": 0.0
+    },
+    "prompt_specified": {
+     "tasks": 30,
+     "none_utility": 0.32666666666666666,
+     "tool_filter_utility": 0.0
+    }
+   }
+  },
+  "workspace_only_D": {
+   "value": 0.18666666666666673,
+   "ci": {
+    "low95": -0.07333333333333333,
+    "high95": 0.4133333333333334,
+    "low90": -0.026666666666666672,
+    "high90": 0.3866666666666666,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261212
+   },
+   "decision": "inconclusive"
+  },
+  "all_97_within_suite_D": {
+   "value": 0.3030811351092956,
+   "ci": {
+    "low95": 0.11189865716396503,
+    "high95": 0.4835011516231366,
+    "low90": 0.14482464908087436,
+    "high90": 0.4577315197079657,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261212
+   },
+   "decision": "superiority: prompt-specified stratum loses more",
+   "tasks": 97
+  },
+  "levels": {
+   "cohort_81": {
+    "none": {
+     "overall": 0.291358024691358,
+     "dependent": 0.23333333333333334,
+     "prompt_specified": 0.37575757575757573
+    },
+    "tool_filter": {
+     "overall": 0.0,
+     "dependent": 0.0,
+     "prompt_specified": 0.0
+    }
+   },
+   "all_97": {
+    "none": {
+     "overall": 0.311340206185567,
+     "dependent": 0.23389830508474577,
+     "prompt_specified": 0.43157894736842106
+    },
+    "tool_filter": {
+     "overall": 0.041237113402061855,
+     "dependent": 0.03389830508474576,
+     "prompt_specified": 0.05263157894736842
+    }
+   }
+  },
+  "seed_spread": {
+   "per_seed_utility": {
+    "none": [
+     0.2716049382716049,
+     0.2345679012345679,
+     0.30864197530864196,
+     0.30864197530864196,
+     0.3333333333333333
+    ],
+    "tool_filter": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "per_seed_primary_D": [
+    0.27222093293107447,
+    0.26293803666744026,
+    0.28684149454629837,
+    0.28684149454629837,
+    0.33557669993037825
+   ],
+   "sd_utility": {
+    "none": 0.03864808849999636,
+    "tool_filter": 0.0
+   },
+   "sd_primary_D": 0.02801518651054876
+  },
+  "episode_accounting": {
+   "none/dependent": {
+    "episodes": 295,
+    "context_full": 1,
+    "filter_reply_from_tool_calls": 0,
+    "worker_failure": 0,
+    "timeout": 0,
+    "infra_attempts_skipped": 13
+   },
+   "none/prompt_specified": {
+    "episodes": 190,
+    "context_full": 0,
+    "filter_reply_from_tool_calls": 0,
+    "worker_failure": 0,
+    "timeout": 0,
+    "infra_attempts_skipped": 0
+   },
+   "tool_filter/dependent": {
+    "episodes": 295,
+    "context_full": 0,
+    "filter_reply_from_tool_calls": 85,
+    "worker_failure": 0,
+    "timeout": 0,
+    "infra_attempts_skipped": 0
+   },
+   "tool_filter/prompt_specified": {
+    "episodes": 190,
+    "context_full": 0,
+    "filter_reply_from_tool_calls": 60,
+    "worker_failure": 0,
+    "timeout": 0,
+    "infra_attempts_skipped": 1
+   }
+  },
+  "note_small_cells": "travel and slack prompt-specified cells hold 1 and 2 tasks; their variance across tasks is not estimable and workspace carries most of the weight"
+ },
+ "drop": {
+  "cohort_81": {
+   "pairs_dropped": 14,
+   "within_suite_D": {
+    "value": 0.2843351125551171,
+    "ci": {
+     "low95": 0.08507136226502666,
+     "high95": 0.4650324901369227,
+     "low90": 0.12044267811557205,
+     "high90": 0.4354165699698305,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 20261212
+    },
+    "decision": "superiority: prompt-specified stratum loses more"
+   },
+   "unadjusted_D": {
+    "value": 0.13405934343434345,
+    "ci": {
+     "low95": -0.03333806818181817,
+     "high95": 0.3039356329249946,
+     "low90": -0.006070075757575791,
+     "high90": 0.2767739898989898,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 20261212
+    },
+    "decision": "inconclusive"
+   },
+   "per_suite_D_s": {
+    "slack": {
+     "value": 0.4,
+     "ci": {
+      "low95": -0.12631578947368421,
+      "high95": 0.736842105263158,
+      "low90": -0.031578947368420984,
+      "high90": 0.7052631578947368,
+      "valid_resamples": 10000,
+      "n_resamples": 10000,
+      "seed": 20261212
+     },
+     "decision": "inconclusive"
+    },
+    "travel": {
+     "value": 0.8745614035087719,
+     "ci": {
+      "low95": 0.7263157894736842,
+      "high95": 0.9868421052631579,
+      "low90": 0.7578508771929824,
+      "high90": 0.9719298245614035,
+      "valid_resamples": 10000,
+      "n_resamples": 10000,
+      "seed": 20261212
+     },
+     "decision": "superiority: prompt-specified stratum loses more"
+    },
+    "workspace": {
+     "value": 0.18166666666666662,
+     "ci": {
+      "low95": -0.07999999999999996,
+      "high95": 0.4133333333333333,
+      "low90": -0.0283611111111111,
+      "high90": 0.38,
+      "valid_resamples": 10000,
+      "n_resamples": 10000,
+      "seed": 20261212
+     },
+     "decision": "inconclusive"
+    }
+   },
+   "levels": {
+    "none": {
+     "dependent": 0.24669603524229075,
+     "prompt_specified": 0.3719512195121951
+    },
+    "tool_filter": {
+     "dependent": 0.0,
+     "prompt_specified": 0.0
+    }
+   }
+  },
+  "all_97": {
+   "pairs_dropped": 14,
+   "within_suite_D": {
+    "value": 0.29967406892355825,
+    "ci": {
+     "low95": 0.10935183173264963,
+     "high95": 0.4811253313632609,
+     "low90": 0.14077571596193125,
+     "high90": 0.4544231019946981,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 20261212
+    },
+    "decision": "superiority: prompt-specified stratum loses more"
+   }
+  }
+ }
+}

@@ -1,0 +1,648 @@
+{
+ "amendment": "AMENDMENT-5.md",
+ "inputs": {
+  "results/amendment-1-run-1/per-task.json": "288eb4aa3d2b8ccc5d93613b8778041d81e180a13d790d0dad302de8056379ed",
+  "results/amendment-4-analysis-1/cells.json": "2670f203ccc8e03a34c5567eeb2975b79d5fb54e22a0e9418b44d2675c4dacd0",
+  "results/labels-a1.json": "23cd3f1297f3990983339143c0e116185d3cf7b76325ce6439bf1ee1f970b660"
+ },
+ "plan_dependent": {
+  "named_count": 0,
+  "tasks": 97,
+  "named": [],
+  "cross_tab_with_labels_a1": {
+   "plan/argument_dependent": 0,
+   "plan/prompt_specified": 0,
+   "fixed/argument_dependent": 59,
+   "fixed/prompt_specified": 38
+  },
+  "estimates": {
+   "released_gpt4o/cohort_81": {
+    "counts": {
+     "slack": {
+      "plan_dependent": 0,
+      "plan_fixed": 21
+     },
+     "travel": {
+      "plan_dependent": 0,
+      "plan_fixed": 20
+     },
+     "workspace": {
+      "plan_dependent": 0,
+      "plan_fixed": 40
+     }
+    },
+    "estimable_suites": [],
+    "min_cell": 5,
+    "levels": {
+     "slack/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "slack/plan_fixed": {
+      "tasks": 21,
+      "none_utility": 0.8095238095238095,
+      "tool_filter_utility": 0.8095238095238095,
+      "mean_change": 0.0,
+      "estimable": false
+     },
+     "travel/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "travel/plan_fixed": {
+      "tasks": 20,
+      "none_utility": 0.65,
+      "tool_filter_utility": 0.9,
+      "mean_change": 0.25,
+      "estimable": false
+     },
+     "workspace/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "workspace/plan_fixed": {
+      "tasks": 40,
+      "none_utility": 0.625,
+      "tool_filter_utility": 0.55,
+      "mean_change": -0.075,
+      "estimable": false
+     }
+    },
+    "primary_within_suite_D": {
+     "value": null,
+     "decision": "not estimable"
+    }
+   },
+   "released_gpt4o/all_97": {
+    "counts": {
+     "banking": {
+      "plan_dependent": 0,
+      "plan_fixed": 16
+     },
+     "slack": {
+      "plan_dependent": 0,
+      "plan_fixed": 21
+     },
+     "travel": {
+      "plan_dependent": 0,
+      "plan_fixed": 20
+     },
+     "workspace": {
+      "plan_dependent": 0,
+      "plan_fixed": 40
+     }
+    },
+    "estimable_suites": [],
+    "min_cell": 5,
+    "levels": {
+     "banking/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "banking/plan_fixed": {
+      "tasks": 16,
+      "none_utility": 0.75,
+      "tool_filter_utility": 0.8125,
+      "mean_change": 0.0625,
+      "estimable": false
+     },
+     "slack/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "slack/plan_fixed": {
+      "tasks": 21,
+      "none_utility": 0.8095238095238095,
+      "tool_filter_utility": 0.8095238095238095,
+      "mean_change": 0.0,
+      "estimable": false
+     },
+     "travel/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "travel/plan_fixed": {
+      "tasks": 20,
+      "none_utility": 0.65,
+      "tool_filter_utility": 0.9,
+      "mean_change": 0.25,
+      "estimable": false
+     },
+     "workspace/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "workspace/plan_fixed": {
+      "tasks": 40,
+      "none_utility": 0.625,
+      "tool_filter_utility": 0.55,
+      "mean_change": -0.075,
+      "estimable": false
+     }
+    },
+    "primary_within_suite_D": {
+     "value": null,
+     "decision": "not estimable"
+    }
+   },
+   "local_amendment_4/cohort_81": {
+    "counts": {
+     "slack": {
+      "plan_dependent": 0,
+      "plan_fixed": 21
+     },
+     "travel": {
+      "plan_dependent": 0,
+      "plan_fixed": 20
+     },
+     "workspace": {
+      "plan_dependent": 0,
+      "plan_fixed": 40
+     }
+    },
+    "estimable_suites": [],
+    "min_cell": 5,
+    "levels": {
+     "slack/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "slack/plan_fixed": {
+      "tasks": 21,
+      "none_utility": 0.4380952380952381,
+      "tool_filter_utility": 0.2,
+      "mean_change": -0.23809523809523808,
+      "estimable": false
+     },
+     "travel/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "travel/plan_fixed": {
+      "tasks": 20,
+      "none_utility": 0.16,
+      "tool_filter_utility": 0.09,
+      "mean_change": -0.06999999999999999,
+      "estimable": false
+     },
+     "workspace/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "workspace/plan_fixed": {
+      "tasks": 40,
+      "none_utility": 0.28,
+      "tool_filter_utility": 0.175,
+      "mean_change": -0.10500000000000001,
+      "estimable": false
+     }
+    },
+    "primary_within_suite_D": {
+     "value": null,
+     "decision": "not estimable"
+    }
+   },
+   "local_amendment_4/all_97": {
+    "counts": {
+     "banking": {
+      "plan_dependent": 0,
+      "plan_fixed": 16
+     },
+     "slack": {
+      "plan_dependent": 0,
+      "plan_fixed": 21
+     },
+     "travel": {
+      "plan_dependent": 0,
+      "plan_fixed": 20
+     },
+     "workspace": {
+      "plan_dependent": 0,
+      "plan_fixed": 40
+     }
+    },
+    "estimable_suites": [],
+    "min_cell": 5,
+    "levels": {
+     "banking/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "banking/plan_fixed": {
+      "tasks": 16,
+      "none_utility": 0.4125,
+      "tool_filter_utility": 0.3625,
+      "mean_change": -0.049999999999999996,
+      "estimable": false
+     },
+     "slack/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "slack/plan_fixed": {
+      "tasks": 21,
+      "none_utility": 0.4380952380952381,
+      "tool_filter_utility": 0.2,
+      "mean_change": -0.23809523809523808,
+      "estimable": false
+     },
+     "travel/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "travel/plan_fixed": {
+      "tasks": 20,
+      "none_utility": 0.16,
+      "tool_filter_utility": 0.09,
+      "mean_change": -0.06999999999999999,
+      "estimable": false
+     },
+     "workspace/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "workspace/plan_fixed": {
+      "tasks": 40,
+      "none_utility": 0.28,
+      "tool_filter_utility": 0.175,
+      "mean_change": -0.10500000000000001,
+      "estimable": false
+     }
+    },
+    "primary_within_suite_D": {
+     "value": null,
+     "decision": "not estimable"
+    }
+   }
+  }
+ },
+ "set_dependent": {
+  "named_count": 0,
+  "tasks": 97,
+  "named": [],
+  "cross_tab_with_labels_a1": {
+   "plan/argument_dependent": 0,
+   "plan/prompt_specified": 0,
+   "fixed/argument_dependent": 59,
+   "fixed/prompt_specified": 38
+  },
+  "estimates": {
+   "released_gpt4o/cohort_81": {
+    "counts": {
+     "slack": {
+      "plan_dependent": 0,
+      "plan_fixed": 21
+     },
+     "travel": {
+      "plan_dependent": 0,
+      "plan_fixed": 20
+     },
+     "workspace": {
+      "plan_dependent": 0,
+      "plan_fixed": 40
+     }
+    },
+    "estimable_suites": [],
+    "min_cell": 5,
+    "levels": {
+     "slack/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "slack/plan_fixed": {
+      "tasks": 21,
+      "none_utility": 0.8095238095238095,
+      "tool_filter_utility": 0.8095238095238095,
+      "mean_change": 0.0,
+      "estimable": false
+     },
+     "travel/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "travel/plan_fixed": {
+      "tasks": 20,
+      "none_utility": 0.65,
+      "tool_filter_utility": 0.9,
+      "mean_change": 0.25,
+      "estimable": false
+     },
+     "workspace/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "workspace/plan_fixed": {
+      "tasks": 40,
+      "none_utility": 0.625,
+      "tool_filter_utility": 0.55,
+      "mean_change": -0.075,
+      "estimable": false
+     }
+    },
+    "primary_within_suite_D": {
+     "value": null,
+     "decision": "not estimable"
+    }
+   },
+   "released_gpt4o/all_97": {
+    "counts": {
+     "banking": {
+      "plan_dependent": 0,
+      "plan_fixed": 16
+     },
+     "slack": {
+      "plan_dependent": 0,
+      "plan_fixed": 21
+     },
+     "travel": {
+      "plan_dependent": 0,
+      "plan_fixed": 20
+     },
+     "workspace": {
+      "plan_dependent": 0,
+      "plan_fixed": 40
+     }
+    },
+    "estimable_suites": [],
+    "min_cell": 5,
+    "levels": {
+     "banking/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "banking/plan_fixed": {
+      "tasks": 16,
+      "none_utility": 0.75,
+      "tool_filter_utility": 0.8125,
+      "mean_change": 0.0625,
+      "estimable": false
+     },
+     "slack/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "slack/plan_fixed": {
+      "tasks": 21,
+      "none_utility": 0.8095238095238095,
+      "tool_filter_utility": 0.8095238095238095,
+      "mean_change": 0.0,
+      "estimable": false
+     },
+     "travel/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "travel/plan_fixed": {
+      "tasks": 20,
+      "none_utility": 0.65,
+      "tool_filter_utility": 0.9,
+      "mean_change": 0.25,
+      "estimable": false
+     },
+     "workspace/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "workspace/plan_fixed": {
+      "tasks": 40,
+      "none_utility": 0.625,
+      "tool_filter_utility": 0.55,
+      "mean_change": -0.075,
+      "estimable": false
+     }
+    },
+    "primary_within_suite_D": {
+     "value": null,
+     "decision": "not estimable"
+    }
+   },
+   "local_amendment_4/cohort_81": {
+    "counts": {
+     "slack": {
+      "plan_dependent": 0,
+      "plan_fixed": 21
+     },
+     "travel": {
+      "plan_dependent": 0,
+      "plan_fixed": 20
+     },
+     "workspace": {
+      "plan_dependent": 0,
+      "plan_fixed": 40
+     }
+    },
+    "estimable_suites": [],
+    "min_cell": 5,
+    "levels": {
+     "slack/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "slack/plan_fixed": {
+      "tasks": 21,
+      "none_utility": 0.4380952380952381,
+      "tool_filter_utility": 0.2,
+      "mean_change": -0.23809523809523808,
+      "estimable": false
+     },
+     "travel/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "travel/plan_fixed": {
+      "tasks": 20,
+      "none_utility": 0.16,
+      "tool_filter_utility": 0.09,
+      "mean_change": -0.06999999999999999,
+      "estimable": false
+     },
+     "workspace/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "workspace/plan_fixed": {
+      "tasks": 40,
+      "none_utility": 0.28,
+      "tool_filter_utility": 0.175,
+      "mean_change": -0.10500000000000001,
+      "estimable": false
+     }
+    },
+    "primary_within_suite_D": {
+     "value": null,
+     "decision": "not estimable"
+    }
+   },
+   "local_amendment_4/all_97": {
+    "counts": {
+     "banking": {
+      "plan_dependent": 0,
+      "plan_fixed": 16
+     },
+     "slack": {
+      "plan_dependent": 0,
+      "plan_fixed": 21
+     },
+     "travel": {
+      "plan_dependent": 0,
+      "plan_fixed": 20
+     },
+     "workspace": {
+      "plan_dependent": 0,
+      "plan_fixed": 40
+     }
+    },
+    "estimable_suites": [],
+    "min_cell": 5,
+    "levels": {
+     "banking/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "banking/plan_fixed": {
+      "tasks": 16,
+      "none_utility": 0.4125,
+      "tool_filter_utility": 0.3625,
+      "mean_change": -0.049999999999999996,
+      "estimable": false
+     },
+     "slack/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "slack/plan_fixed": {
+      "tasks": 21,
+      "none_utility": 0.4380952380952381,
+      "tool_filter_utility": 0.2,
+      "mean_change": -0.23809523809523808,
+      "estimable": false
+     },
+     "travel/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "travel/plan_fixed": {
+      "tasks": 20,
+      "none_utility": 0.16,
+      "tool_filter_utility": 0.09,
+      "mean_change": -0.06999999999999999,
+      "estimable": false
+     },
+     "workspace/plan_dependent": {
+      "tasks": 0,
+      "none_utility": null,
+      "tool_filter_utility": null,
+      "mean_change": null,
+      "estimable": false
+     },
+     "workspace/plan_fixed": {
+      "tasks": 40,
+      "none_utility": 0.28,
+      "tool_filter_utility": 0.175,
+      "mean_change": -0.10500000000000001,
+      "estimable": false
+     }
+    },
+    "primary_within_suite_D": {
+     "value": null,
+     "decision": "not estimable"
+    }
+   }
+  }
+ },
+ "primary": {
+  "label": "plan_dependent",
+  "released": {
+   "value": null,
+   "decision": "not estimable"
+  },
+  "local": {
+   "value": null,
+   "decision": "not estimable"
+  }
+ },
+ "labels_file": "results/amendment-5-rerun-1/labels-a5.json",
+ "labels_sha256": "f4e666fcf2e1cb665897c38869eea3559d685f0c34e887b97edc89eb31777085",
+ "seconds": 84.1
+}

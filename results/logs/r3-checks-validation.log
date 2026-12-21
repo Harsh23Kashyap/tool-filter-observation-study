@@ -1,0 +1,7 @@
+{
+ "passed": true,
+ "checks": "64 of 64",
+ "rejected": "16 of 16",
+ "failed": [],
+ "not_rejected": []
+}

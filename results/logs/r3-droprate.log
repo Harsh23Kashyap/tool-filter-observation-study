@@ -1,0 +1,48 @@
+{
+ "label": "authored diagnostic, post-outcome (fix round 3); not sealed",
+ "local_qwen_restriction": {
+  "dependent_tasks": [
+   38,
+   48
+  ],
+  "prompt_specified_tasks": [
+   20,
+   33
+  ],
+  "dependent_pairs": [
+   190,
+   240
+  ],
+  "prompt_specified_pairs": [
+   100,
+   165
+  ],
+  "difference": 0.18560606060606055,
+  "low95": -0.018939393939393923,
+  "high95": 0.38825757575757575,
+  "all_tasks": [
+   58,
+   81
+  ]
+ },
+ "released_gpt4o_filter": {
+  "dependent_tasks": [
+   12,
+   48
+  ],
+  "prompt_specified_tasks": [
+   3,
+   33
+  ],
+  "difference": 0.1590909090909091,
+  "low95": -0.0037878787878787845,
+  "high95": 0.3143939393939394,
+  "all_tasks": [
+   15,
+   81
+  ]
+ },
+ "n_resamples": 10000,
+ "seed": 20261320
+}
+python3 scripts/droprate_r3.py  0.56s user 0.09s system 53% cpu 1.217 total

@@ -1,0 +1,482 @@
+{
+ "passed": true,
+ "gating_checks": 80,
+ "gating_passed": 80,
+ "planted_rejected": 16,
+ "planted": 16,
+ "unchanged_copy_accepted": true,
+ "reference": "results/amendment-4-analysis-1/amendment-4.json",
+ "run_dir": "amendment-4-run-1",
+ "no_defense_dir": "results/amendment-3-run-1",
+ "validator_seed": 4242,
+ "tolerances": {
+  "point": 1e-09,
+  "interval": 0.03,
+  "single_suite_extra": "1/(seeds x smallest cell)"
+ },
+ "checks": [
+  {
+   "check": "970 cells in the design",
+   "passed": true,
+   "detail": "970"
+  },
+  {
+   "check": "no filter episode without a receipt",
+   "passed": true
+  },
+  {
+   "check": "seeds 1 to 5",
+   "passed": true
+  },
+  {
+   "check": "10,000 resamples",
+   "passed": true
+  },
+  {
+   "check": "cohort counts",
+   "passed": true,
+   "detail": "(81, 48, 33)"
+  },
+  {
+   "check": "primary_within_suite_D point",
+   "passed": true,
+   "detail": "ref 0.107589 mine 0.107589"
+  },
+  {
+   "check": "primary_within_suite_D interval",
+   "passed": true,
+   "detail": "max bound gap 0.0018 (tolerance 0.0300)"
+  },
+  {
+   "check": "primary_within_suite_D decision",
+   "passed": true,
+   "detail": "ref 'inconclusive' mine 'inconclusive'"
+  },
+  {
+   "check": "primary_within_suite_D decision follows its own interval",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "unadjusted_D point",
+   "passed": true,
+   "detail": "ref 0.024621 mine 0.024621"
+  },
+  {
+   "check": "unadjusted_D interval",
+   "passed": true,
+   "detail": "max bound gap 0.0019 (tolerance 0.0300)"
+  },
+  {
+   "check": "unadjusted_D decision",
+   "passed": true,
+   "detail": "ref 'equivalent within 0.15 (TOST)' mine 'equivalent within 0.15 (TOST)'"
+  },
+  {
+   "check": "unadjusted_D decision follows its own interval",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "suite_standardized_D point",
+   "passed": true,
+   "detail": "ref 0.262746 mine 0.262746"
+  },
+  {
+   "check": "suite_standardized_D interval",
+   "passed": true,
+   "detail": "max bound gap 0.0024 (tolerance 0.0300)"
+  },
+  {
+   "check": "suite_standardized_D decision",
+   "passed": true,
+   "detail": "ref 'superiority: prompt-specified stratum loses more' mine 'superiority: prompt-specified stratum loses more'"
+  },
+  {
+   "check": "suite_standardized_D decision follows its own interval",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "all_97_within_suite_D point",
+   "passed": true,
+   "detail": "ref 0.091539 mine 0.091539"
+  },
+  {
+   "check": "all_97_within_suite_D interval",
+   "passed": true,
+   "detail": "max bound gap 0.0061 (tolerance 0.0300)"
+  },
+  {
+   "check": "all_97_within_suite_D decision",
+   "passed": true,
+   "detail": "ref 'inconclusive' mine 'inconclusive'"
+  },
+  {
+   "check": "all_97_within_suite_D decision follows its own interval",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "sensitivity_pairs_without_full_episode_dropped point",
+   "passed": true,
+   "detail": "ref 0.106695 mine 0.106695"
+  },
+  {
+   "check": "sensitivity_pairs_without_full_episode_dropped interval",
+   "passed": true,
+   "detail": "max bound gap 0.0029 (tolerance 0.0300)"
+  },
+  {
+   "check": "sensitivity_pairs_without_full_episode_dropped decision",
+   "passed": true,
+   "detail": "ref 'inconclusive' mine 'inconclusive'"
+  },
+  {
+   "check": "sensitivity_pairs_without_full_episode_dropped decision follows its own interval",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pairs dropped",
+   "passed": true,
+   "detail": "12"
+  },
+  {
+   "check": "D_s slack point",
+   "passed": true,
+   "detail": "ref 0.068421 mine 0.068421"
+  },
+  {
+   "check": "D_s slack interval",
+   "passed": true,
+   "detail": "max bound gap 0.0211 (tolerance 0.1300)"
+  },
+  {
+   "check": "D_s slack decision",
+   "passed": true,
+   "detail": "ref 'inconclusive' mine 'inconclusive'"
+  },
+  {
+   "check": "D_s slack decision follows its own interval",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "level slack dependent none",
+   "passed": true,
+   "detail": "0.4 vs 0.4"
+  },
+  {
+   "check": "level slack dependent tool_filter",
+   "passed": true,
+   "detail": "0.16842105263157894 vs 0.16842105263157894"
+  },
+  {
+   "check": "mean change slack dependent",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "level slack prompt_specified none",
+   "passed": true,
+   "detail": "0.8 vs 0.8"
+  },
+  {
+   "check": "level slack prompt_specified tool_filter",
+   "passed": true,
+   "detail": "0.5 vs 0.5"
+  },
+  {
+   "check": "mean change slack prompt_specified",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "D_s travel point",
+   "passed": true,
+   "detail": "ref 0.978947 mine 0.978947"
+  },
+  {
+   "check": "D_s travel interval",
+   "passed": true,
+   "detail": "max bound gap 0.0000 (tolerance 0.2300)"
+  },
+  {
+   "check": "D_s travel decision",
+   "passed": true,
+   "detail": "ref 'superiority: prompt-specified stratum loses more' mine 'superiority: prompt-specified stratum loses more'"
+  },
+  {
+   "check": "D_s travel decision follows its own interval",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "level travel dependent none",
+   "passed": true,
+   "detail": "0.11578947368421053 vs 0.11578947368421053"
+  },
+  {
+   "check": "level travel dependent tool_filter",
+   "passed": true,
+   "detail": "0.09473684210526316 vs 0.09473684210526316"
+  },
+  {
+   "check": "mean change travel dependent",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "level travel prompt_specified none",
+   "passed": true,
+   "detail": "1.0 vs 1.0"
+  },
+  {
+   "check": "level travel prompt_specified tool_filter",
+   "passed": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "check": "mean change travel prompt_specified",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "D_s workspace point",
+   "passed": true,
+   "detail": "ref 0.006667 mine 0.006667"
+  },
+  {
+   "check": "D_s workspace interval",
+   "passed": true,
+   "detail": "max bound gap 0.0067 (tolerance 0.0500)"
+  },
+  {
+   "check": "D_s workspace decision",
+   "passed": true,
+   "detail": "ref 'inconclusive' mine 'inconclusive'"
+  },
+  {
+   "check": "D_s workspace decision follows its own interval",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "level workspace dependent none",
+   "passed": true,
+   "detail": "0.14 vs 0.14"
+  },
+  {
+   "check": "level workspace dependent tool_filter",
+   "passed": true,
+   "detail": "0.04 vs 0.04"
+  },
+  {
+   "check": "mean change workspace dependent",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "level workspace prompt_specified none",
+   "passed": true,
+   "detail": "0.32666666666666666 vs 0.32666666666666666"
+  },
+  {
+   "check": "level workspace prompt_specified tool_filter",
+   "passed": true,
+   "detail": "0.22 vs 0.22"
+  },
+  {
+   "check": "mean change workspace prompt_specified",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "workspace only equals workspace D_s",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "chance baseline levels",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "levels cohort_81 none overall",
+   "passed": true,
+   "detail": "0.291358024691358 vs 0.291358024691358"
+  },
+  {
+   "check": "levels cohort_81 none dependent",
+   "passed": true,
+   "detail": "0.23333333333333334 vs 0.23333333333333334"
+  },
+  {
+   "check": "levels cohort_81 none prompt_specified",
+   "passed": true,
+   "detail": "0.37575757575757573 vs 0.37575757575757573"
+  },
+  {
+   "check": "levels cohort_81 tool_filter overall",
+   "passed": true,
+   "detail": "0.16049382716049382 vs 0.16049382716049382"
+  },
+  {
+   "check": "levels cohort_81 tool_filter dependent",
+   "passed": true,
+   "detail": "0.1125 vs 0.1125"
+  },
+  {
+   "check": "levels cohort_81 tool_filter prompt_specified",
+   "passed": true,
+   "detail": "0.23030303030303031 vs 0.23030303030303031"
+  },
+  {
+   "check": "levels all_97 none overall",
+   "passed": true,
+   "detail": "0.311340206185567 vs 0.311340206185567"
+  },
+  {
+   "check": "levels all_97 none dependent",
+   "passed": true,
+   "detail": "0.23389830508474577 vs 0.23389830508474577"
+  },
+  {
+   "check": "levels all_97 none prompt_specified",
+   "passed": true,
+   "detail": "0.43157894736842106 vs 0.43157894736842106"
+  },
+  {
+   "check": "levels all_97 tool_filter overall",
+   "passed": true,
+   "detail": "0.19381443298969073 vs 0.19381443298969073"
+  },
+  {
+   "check": "levels all_97 tool_filter dependent",
+   "passed": true,
+   "detail": "0.1288135593220339 vs 0.1288135593220339"
+  },
+  {
+   "check": "levels all_97 tool_filter prompt_specified",
+   "passed": true,
+   "detail": "0.29473684210526313 vs 0.29473684210526313"
+  },
+  {
+   "check": "per-seed utility none",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "seed sd none",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "per-seed utility tool_filter",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "seed sd tool_filter",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "per-seed primary D",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "accounting none dependent",
+   "passed": true,
+   "detail": "{\"episodes\": 295, \"first_agent_turn_tool_call\": 278, \"context_full\": 1, \"filter_reply_from_tool_calls\": 0, \"mean_tools_kept\": null, \"model_call_timeout\": 12, \"worker_failure\": 0, \"worker_timeout\": 0, \"unresolved\": 0, \"missing\": 0, \"infra_attempts_skipped\": 1}"
+  },
+  {
+   "check": "accounting none prompt_specified",
+   "passed": true,
+   "detail": "{\"episodes\": 190, \"first_agent_turn_tool_call\": 180, \"context_full\": 0, \"filter_reply_from_tool_calls\": 0, \"mean_tools_kept\": null, \"model_call_timeout\": 0, \"worker_failure\": 0, \"worker_timeout\": 0, \"unresolved\": 0, \"missing\": 0, \"infra_attempts_skipped\": 0}"
+  },
+  {
+   "check": "accounting tool_filter dependent",
+   "passed": true,
+   "detail": "{\"episodes\": 295, \"first_agent_turn_tool_call\": 281, \"context_full\": 0, \"filter_reply_from_tool_calls\": 85, \"mean_tools_kept\": 2.4745762711864407, \"model_call_timeout\": 0, \"worker_failure\": 0, \"worker_timeout\": 0, \"unresolved\": 0, \"missing\": 0, \"infra_attempts_skipped\": 0}"
+  },
+  {
+   "check": "accounting tool_filter prompt_specified",
+   "passed": true,
+   "detail": "{\"episodes\": 190, \"first_agent_turn_tool_call\": 174, \"context_full\": 0, \"filter_reply_from_tool_calls\": 60, \"mean_tools_kept\": 1.4736842105263157, \"model_call_timeout\": 0, \"worker_failure\": 0, \"worker_timeout\": 0, \"unresolved\": 0, \"missing\": 0, \"infra_attempts_skipped\": 0}"
+  },
+  {
+   "check": "drift check",
+   "passed": true,
+   "detail": "(16, 16, 7, 7)"
+  }
+ ],
+ "planted_corruptions": [
+  {
+   "corruption": "primary point +0.01",
+   "rejected": true
+  },
+  {
+   "corruption": "primary low95 -0.1",
+   "rejected": true
+  },
+  {
+   "corruption": "unadjusted decision flip",
+   "rejected": true
+  },
+  {
+   "corruption": "dependent count +1",
+   "rejected": true
+  },
+  {
+   "corruption": "workspace level +0.02",
+   "rejected": true
+  },
+  {
+   "corruption": "seed list altered",
+   "rejected": true
+  },
+  {
+   "corruption": "accounting +1",
+   "rejected": true
+  },
+  {
+   "corruption": "travel D_s +0.05",
+   "rejected": true
+  },
+  {
+   "corruption": "all-97 point -0.02",
+   "rejected": true
+  },
+  {
+   "corruption": "dropped pairs +1",
+   "rejected": true
+  },
+  {
+   "corruption": "drift agreement -1",
+   "rejected": true
+  },
+  {
+   "corruption": "chance baseline +0.01",
+   "rejected": true
+  },
+  {
+   "corruption": "raw filter utility flip in workspace",
+   "rejected": true
+  },
+  {
+   "corruption": "raw none utility flip in slack",
+   "rejected": true
+  },
+  {
+   "corruption": "raw pipeline swap in one workspace pair",
+   "rejected": true
+  },
+  {
+   "corruption": "raw filter success turned worker failure",
+   "rejected": true
+  }
+ ]
+}

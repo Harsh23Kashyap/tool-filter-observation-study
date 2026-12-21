@@ -1,0 +1,15 @@
+{
+ "label": "amendment-6",
+ "sealed_at": "2026-12-13T11:38:25+0530",
+ "files": {
+  "AMENDMENT-6.md": "fd4ce8b895155b0d8c881c97e485dd1187fdb850a1f26e25b7cd7a3b867d461f",
+  "results/amendment-6-reuse-manifest.json": "792dc0a2519924d893e659ec823019852294911c44ac823abfad97cf2f206004",
+  "results/amendment-6-toolsets.json": "53a5d80df666075191a0528c4d2788db2150697c089e42e2cd4b6859a805436f",
+  "scripts/after_amendment_6.sh": "34e6b75f3f4e3af08154ace87283f41a8155bfa1c9041d9e8b9baf7a39662972",
+  "scripts/analyze_amendment_6.py": "8fea2ad5bc1524283294ef35abf1b54cfcadab673dddec7365c17771324bf25b",
+  "scripts/run_amendment_6.py": "f6f3b3a23a479551ab5edd2c33c34674ea074b603303f159851c98d71520236d",
+  "scripts/toolsets_amendment_6.py": "c625ee4ed70f2a05b0ae13f5256c27e9750c24dcad8528c8dcf6c1a7e5227488",
+  "tests/stub_amendment_6.py": "6efc6e515462fb6fd23c6d98f87307c6f54c3d101dc5eb79f9779a1abc8519f5",
+  "tests/synth_amendment_6.py": "7d30763fa78e8662f92020ba0c1c52945bcaab199988f12dfb1c9ffc98faf866"
+ }
+}

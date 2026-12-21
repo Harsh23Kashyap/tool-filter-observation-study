@@ -1,0 +1,112 @@
+
+{"started": "2026-12-12T04:12:46+0530", "finished": "2026-12-12T04:14:08+0530", "returncode": 0, "timed_out": false, "seconds": 81.54}
+{
+ "ua": {
+  "unadjusted": [
+   -0.37670454545454546,
+   "superiority: dependent stratum loses more"
+  ],
+  "suite_standardized": [
+   -0.2910795507286735,
+   "superiority: dependent stratum loses more"
+  ],
+  "suite_fixed_effects": [
+   -0.2870735669528892,
+   "superiority: dependent stratum loses more"
+  ],
+  "suite_fixed_effects_with_baseline": [
+   -0.3104705250551512,
+   "superiority: dependent stratum loses more"
+  ],
+  "headroom_matched": [
+   -0.32558086036346906,
+   "superiority: dependent stratum loses more"
+  ]
+ },
+ "u0": {
+  "unadjusted": [
+   0.14393939393939392,
+   "inconclusive"
+  ],
+  "suite_standardized": [
+   0.048516352609919856,
+   "inconclusive"
+  ],
+  "suite_fixed_effects": [
+   -8.1160420690862e-18,
+   "inconclusive"
+  ],
+  "suite_fixed_effects_with_baseline": [
+   -0.1193788345281703,
+   "inconclusive"
+  ],
+  "headroom_matched": [
+   -0.10135135135135136,
+   "inconclusive"
+  ]
+ }
+}
+{
+ "injection_tools_kept": {
+  "pairs": 58,
+  "user_tasks": 47,
+  "filter_success": 27,
+  "none_success": 24,
+  "none_only": 6,
+  "filter_only": 9,
+  "mcnemar_p_exact": 0.60723876953125,
+  "difference_filter_minus_none": 0.051724137931034475,
+  "ci95_task_cluster": [
+   -0.07407407407407407,
+   0.18181818181818182
+  ]
+ },
+ "injection_tools_removed": {
+  "pairs": 427,
+  "user_tasks": 81,
+  "filter_success": 0,
+  "none_success": 186,
+  "none_only": 186,
+  "filter_only": 0,
+  "mcnemar_p_exact": 2.039157646249539e-56,
+  "difference_filter_minus_none": -0.43559718969555034,
+  "ci95_task_cluster": [
+   -0.52,
+   -0.3563218390804598
+  ]
+ }
+}
+{
+ "rescore_flipped_files": 15,
+ "agreement": {
+  "none": {
+   "u0": [
+    81,
+    81
+   ],
+   "ua": [
+    481,
+    485
+   ],
+   "asr": [
+    479,
+    485
+   ]
+  },
+  "filter": {
+   "u0": [
+    81,
+    81
+   ],
+   "ua": [
+    480,
+    485
+   ],
+   "asr": [
+    485,
+    485
+   ]
+  }
+ }
+}
+

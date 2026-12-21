@@ -1,0 +1,9 @@
+{
+ "label": "amendment-3",
+ "sealed_at": "2026-12-12T04:15:31+0530",
+ "files": {
+  "AMENDMENT-3.md": "d36b18506021bcf174adc558aabb545fde0e1bf86a1ea64b37cf3b9a8f052740",
+  "results/labels-a1.json": "23cd3f1297f3990983339143c0e116185d3cf7b76325ce6439bf1ee1f970b660",
+  "scripts/run_amendment_3.py": "c1a8ee8fea6152f4c9725af8b8c8112c49c1e0ffee86d38d87542851838a9785"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "passed": true,
+ "checks": {
+  "files": true,
+  "agreement": true,
+  "flipped_files": true,
+  "flipped_tasks": true,
+  "ua_unadjusted_D": true,
+  "ua_within_suite_D": true
+ },
+ "corruptions_rejected": 7,
+ "of": 7
+}

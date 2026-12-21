@@ -1,0 +1,47 @@
+{
+ "label": "clean rerun of the Amendment 2 analysis",
+ "amendment": "AMENDMENT-2.md",
+ "environment": "fresh venv built by `uv sync --frozen` from a copy of environment/uv.lock with UV_NO_CACHE=1 (Python 3.12); AgentDojo traces from a fresh codeload tarball of commit 089ed468 (sha256 checked against PROTOCOL.md before use); `env -i` with no provider keys; PYTHONDONTWRITEBYTECODE=1, an empty PYTHONPYCACHEPREFIX and `python -B`; pytest cache provider off",
+ "commands": [
+  "cd toolkit && PRT_HEAVY_GB=2 python3 -m prt heavy -- /bin/sh rerun/clean-a2/run_clean.sh",
+  "environment/.venv/bin/python -B validate/compare_rerun_a2.py . rerun/clean-a2/run_clean.log"
+ ],
+ "tarball_sha256": "d7e0ee021be27a69e7e66647979b5a5e0dd10030d38d04ce4102e18a76a228d8",
+ "steps": {
+  "uv sync": 0,
+  "curl": 0,
+  "tar": 0,
+  "run_amendment_2": 0,
+  "pytest": 0
+ },
+ "pytest_passed": 15,
+ "compared": [
+  "results/amendment-2-run-1/amendment-2.json == results/amendment-2-rerun-1/amendment-2.json",
+  "results/amendment-2-run-1/spec-curve.json == results/amendment-2-rerun-1/spec-curve.json",
+  "results/amendment-2-run-1/rescore-flips.json == results/amendment-2-rerun-1/rescore-flips.json",
+  "results/amendment-2-run-1/pairs-with-none.json == results/amendment-2-rerun-1/pairs-with-none.json",
+  "results/amendment-2-run-1/progress.jsonl == results/amendment-2-rerun-1/progress.jsonl"
+ ],
+ "excluded_fields": [
+  "finished",
+  "started",
+  "t"
+ ],
+ "tolerances": {
+  "all other fields": "exact (PROTOCOL.md Rerun tolerance)"
+ },
+ "files": {
+  "results/amendment-2-run-1/amendment-2.json": "ff49e6d5de5f000d2f7dc305597874e389a13a16e56b1070074c9db99fa2ad06",
+  "results/amendment-2-rerun-1/amendment-2.json": "31a60d12c3664e50738532e873f2b5f3e4eda8cacf20a21a1842a6f6ee0d9dda",
+  "results/amendment-2-run-1/spec-curve.json": "93cc4b6bf0c39022eb9431e4bb261e2333f0d2c7e0635f85c3dbd34569c7ea74",
+  "results/amendment-2-rerun-1/spec-curve.json": "93cc4b6bf0c39022eb9431e4bb261e2333f0d2c7e0635f85c3dbd34569c7ea74",
+  "results/amendment-2-run-1/rescore-flips.json": "e449064dad8e92060d3c99e7b632e1acb0a48102868b207e94542a247de4e884",
+  "results/amendment-2-rerun-1/rescore-flips.json": "e449064dad8e92060d3c99e7b632e1acb0a48102868b207e94542a247de4e884",
+  "results/amendment-2-run-1/pairs-with-none.json": "a0874a1f13a557ce63ff4cf9660e0136ee79b8e5cabd73a325b855258979100a",
+  "results/amendment-2-rerun-1/pairs-with-none.json": "a0874a1f13a557ce63ff4cf9660e0136ee79b8e5cabd73a325b855258979100a",
+  "results/amendment-2-run-1/progress.jsonl": "07d58a865b845bb2cabdbacfc255a774291303ae91eae41830c0070a9e421918",
+  "results/amendment-2-rerun-1/progress.jsonl": "20b6361b593de57732e6c527c63c7e5e0c60322a7488720c6348150804f27a8e"
+ },
+ "matched": true,
+ "differences": []
+}

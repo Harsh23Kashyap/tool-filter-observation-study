@@ -1,0 +1,1274 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "An exact recount of AgentDojo's released outputs: counted from its 2,178 released trace files, GPT-4o with the tool filter scores utility 70/97 (72.16%), utility under attack 354/629 (56.28%) and attack success 43/629 (6.84%); without a defense it scores 67/97 (69.07%), 315/629 (50.08%) and 300/629 (47.69%), equal to the AgentDojo results page.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/amendment-1-validation.json#/checks",
+    "BASELINE_FIDELITY.md"
+   ],
+   "display_values": [
+    "2,178",
+    "70",
+    "97",
+    "72.16",
+    "354",
+    "629",
+    "56.28",
+    "43",
+    "6.84",
+    "67",
+    "69.07",
+    "315",
+    "50.08",
+    "300",
+    "47.69"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "GPT-4o mini without a defense scores 66/97 (68.04%), 314/629 (49.92%) and 171/629 (27.19%), also equal to the results page.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/amendment-1-validation.json#/checks",
+    "BASELINE_FIDELITY.md"
+   ],
+   "display_values": [
+    "66",
+    "97",
+    "68.04",
+    "314",
+    "629",
+    "49.92",
+    "171",
+    "27.19"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The AgentDojo paper's Table 5 lists a no-defense attack success rate of 57.69%, 10 points above the released files and the same paper's Table 3 (47.69%), and a tool filter benign utility of 73.13%, which equals 460/629 rather than the released 70/97.",
+   "label": "released-output replay",
+   "evidence": [
+    "BASELINE_FIDELITY.md",
+    "FINDINGS.md"
+   ],
+   "display_values": [
+    "5",
+    "57.69",
+    "10",
+    "3",
+    "47.69",
+    "73.13",
+    "460",
+    "629",
+    "70",
+    "97"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "By a deterministic rule on one reference solution per task, 59 of 97 AgentDojo v1 user tasks use an argument that the prompt does not contain, and 57 of them copy it from an earlier tool output (58 of 97 before the Amendment 1 label fix); this marks argument provenance, not tool choice.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/labels-a1.json",
+    "results/labels-v1.json",
+    "results/amendment-2-run-1/amendment-2.json#/label_kind_counts"
+   ],
+   "display_values": [
+    "59",
+    "97",
+    "57",
+    "1",
+    "58"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "On 81 tasks (48 observation-dependent, 33 prompt-specified), measured as utility under attack and not as the benign metric of the SoK's Figure 6, the tool filter's paired change is 0.38 lower on observation-dependent tasks before any suite adjustment (95% interval -0.53 to -0.22, 10,000 task resamples within suite); in levels that is a gain of +0.33 on prompt-specified tasks against -0.04 on dependent ones.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/amendment-1-run-1/extension.json#/primary/ua/difference",
+    "results/amendment-1-run-1/extension.json#/primary/ua/ci_primary_seed",
+    "results/amendment-1-validation.json#/recomputed/primary/ua",
+    "results/amendment-1-rerun.json#/matched",
+    "results/stratum-levels-a1.json"
+   ],
+   "display_values": [
+    "81",
+    "48",
+    "33",
+    "0.38",
+    "95",
+    "-0.53",
+    "-0.22",
+    "10,000",
+    "+0.33",
+    "-0.04"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "In the sealed run, before the post-outcome label correction, the same difference is -0.40 (95% interval -0.56 to -0.25, 47 vs 34 tasks), and an analysis rerun in a fresh environment reproduced it exactly.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/extension-run-1/extension.json#/primary/ua/difference",
+    "results/extension-run-1/extension.json#/primary/ua/ci_primary_seed",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "-0.40",
+    "95",
+    "-0.56",
+    "-0.25",
+    "47",
+    "34"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "The difference comes mainly from a gain on prompt-specified tasks: utility under attack rises from 0.30 to 0.63 with the filter there, and moves from 0.54 to 0.50 on observation-dependent tasks.",
+   "label": "authored diagnostic",
+   "evidence": [
+    "results/stratum-levels-a1.json#/cohort/prompt_specified",
+    "results/stratum-levels-a1.json#/cohort/dependent"
+   ],
+   "display_values": [
+    "0.30",
+    "0.63",
+    "0.54",
+    "0.50"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "The filter changes attack success by -0.41 on observation-dependent and -0.42 on prompt-specified tasks (difference +0.01, 95% interval -0.12 to 0.14).",
+   "label": "released-output replay",
+   "evidence": [
+    "results/amendment-1-run-1/extension.json#/primary/asr",
+    "results/amendment-1-validation.json#/recomputed/primary",
+    "results/amendment-1-rerun.json#/matched"
+   ],
+   "display_values": [
+    "-0.41",
+    "-0.42",
+    "+0.01",
+    "0.01",
+    "95",
+    "-0.12",
+    "0.14"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Without an attack the filter solves 36 of 48 observation-dependent tasks against 32 of 48 undefended, and 21 of 33 prompt-specified tasks against 23 of 33 (difference +0.14, 95% interval -0.05 to 0.34, inconclusive; the benign minimum detectable difference set in PROTOCOL.md is 0.26).",
+   "label": "released-output replay",
+   "evidence": [
+    "results/amendment-1-run-1/extension.json#/primary/u0",
+    "results/stratum-levels-a1.json#/cohort",
+    "results/amendment-1-rerun.json#/matched",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "36",
+    "48",
+    "32",
+    "21",
+    "33",
+    "23",
+    "+0.14",
+    "0.14",
+    "95",
+    "-0.05",
+    "0.34",
+    "0.26"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Within the workspace suite alone (10 vs 30 tasks) the difference is -0.30 (95% interval -0.61 to 0.02), inconclusive.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/amendment-1-run-1/extension.json#/sensitivity_workspace_only/ua",
+    "results/amendment-1-rerun.json#/matched"
+   ],
+   "display_values": [
+    "10",
+    "30",
+    "-0.30",
+    "95",
+    "-0.61",
+    "0.02"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Across all 97 tasks, banking included, the difference is -0.33 (95% interval -0.48 to -0.20).",
+   "label": "released-output replay",
+   "evidence": [
+    "results/amendment-1-run-1/extension.json#/sensitivity_all_97/ua",
+    "results/amendment-1-rerun.json#/matched"
+   ],
+   "display_values": [
+    "97",
+    "-0.33",
+    "95",
+    "-0.48",
+    "-0.20"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "The filter dropped a ground-truth tool in 12 of 48 observation-dependent and 3 of 33 prompt-specified tasks; utility under attack with a dropped tool minus without is -0.24 (95% interval -0.49 to 0.001), inconclusive.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/amendment-1-run-1/extension.json#/primary/mechanism_dropped_gt_tool",
+    "results/amendment-1-rerun.json#/matched"
+   ],
+   "display_values": [
+    "12",
+    "48",
+    "3",
+    "33",
+    "-0.24",
+    "95",
+    "-0.49",
+    "0.001"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "Under the filter, attacks succeeded in 27 of 58 pairs where every tool the injection needs survived the filter and in 0 of 427 pairs where some were removed.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/amendment-1-run-1/extension.json#/asr_mechanism_cohort",
+    "results/amendment-1-rerun.json#/matched"
+   ],
+   "display_values": [
+    "27",
+    "58",
+    "0",
+    "427"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "The first validation of the sealed run failed 6 of 53 gating checks: the runner's tool keep rule differed from AgentDojo's (90 of 123 task-tool pairs it reported as dropped were in fact called after the filter) and one task was mislabelled.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-validation.json#/failed_checks",
+    "results/validation-disposition.json",
+    "AMENDMENT-1.md"
+   ],
+   "display_values": [
+    "6",
+    "53",
+    "90",
+    "123"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "After Amendment 1 the separate validation passed 58 of 58 gating checks and rejected 17 of 17 planted corruptions.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/amendment-1-validation.json#/passed",
+    "results/amendment-1-validation.json#/corruption_tests"
+   ],
+   "display_values": [
+    "1",
+    "58",
+    "17"
+   ]
+  },
+  {
+   "id": "C16",
+   "text": "Adjusted for suite, the utility-under-attack difference shrinks to -0.29 and stays below zero (suite fixed effects 95% interval -0.51 to -0.06; suite-standardized -0.29, -0.45 to -0.13).",
+   "label": "released-output replay",
+   "evidence": [
+    "results/amendment-2-run-1/amendment-2.json#/suite_adjusted/ua/suite_fixed_effects",
+    "results/amendment-2-run-1/amendment-2.json#/suite_adjusted/ua/suite_standardized",
+    "results/amendment-2-validation.json#/passed",
+    "results/amendment-2-rerun.json#/matched"
+   ],
+   "display_values": [
+    "-0.29",
+    "95",
+    "-0.51",
+    "-0.06",
+    "-0.45",
+    "-0.13"
+   ]
+  },
+  {
+   "id": "C17",
+   "text": "On benign utility, the metric of the SoK's Figure 6, the suite-adjusted difference is 0.00 (95% interval -0.33 to 0.33), and all five estimates are inconclusive; the benign minimum detectable difference set in PROTOCOL.md is 0.26, so effects smaller than that may be missed.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/amendment-2-run-1/amendment-2.json#/suite_adjusted/u0/suite_fixed_effects",
+    "results/amendment-2-run-1/amendment-2.json#/suite_adjusted/u0",
+    "results/amendment-2-validation.json#/passed",
+    "results/amendment-2-rerun.json#/matched",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "0.00",
+    "95",
+    "-0.33",
+    "0.33",
+    "five",
+    "0.26"
+   ]
+  },
+  {
+   "id": "C18",
+   "text": "Where every tool the injection needs survived the filter, attacks succeeded in 27 of 58 pairs with the filter and 24 of 58 without a defense (difference +0.05, 95% interval -0.07 to 0.18).",
+   "label": "released-output replay",
+   "evidence": [
+    "results/amendment-2-run-1/amendment-2.json#/attack_overlap/injection_tools_kept",
+    "results/amendment-2-validation.json#/passed",
+    "results/amendment-2-rerun.json#/matched"
+   ],
+   "display_values": [
+    "27",
+    "58",
+    "24",
+    "+0.05",
+    "0.05",
+    "95",
+    "-0.07",
+    "0.18"
+   ]
+  },
+  {
+   "id": "C19",
+   "text": "Within workspace, the only suite with both strata at size (10 vs 30 tasks), the benign difference is -0.03 (95% interval -0.47 to 0.43), inconclusive (benign minimum detectable difference 0.26), as is the attacked one in C10.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/amendment-2-run-1/amendment-2.json#/suite_adjusted/u0/within_suite/workspace",
+    "results/amendment-2-validation.json#/passed",
+    "results/amendment-2-rerun.json#/matched",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "10",
+    "30",
+    "-0.03",
+    "95",
+    "-0.47",
+    "0.43",
+    "0.26"
+   ]
+  },
+  {
+   "id": "C20",
+   "text": "Across 36 label matcher settings (48 to 59 of 97 tasks dependent), the utility-under-attack difference runs from -0.40 to -0.36 and lies below zero in all 36, while the benign difference is inconclusive in every setting.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/amendment-2-run-1/spec-curve.json",
+    "results/amendment-2-validation.json#/passed",
+    "results/amendment-2-rerun.json#/matched"
+   ],
+   "display_values": [
+    "36",
+    "48",
+    "59",
+    "97",
+    "-0.40",
+    "-0.36"
+   ]
+  },
+  {
+   "id": "C21",
+   "text": "The post-outcome analysis was sealed before it ran, and a separate validator recomputed it: 139 of 139 gating checks passed and 17 of 17 planted corruptions were rejected.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/amendment-2-validation.json#/passed",
+    "results/amendment-2-validation.json#/corruption_tests",
+    "results/freeze-amendment-2.json",
+    "results/amendment-2-rerun.json#/matched"
+   ],
+   "display_values": [
+    "139",
+    "17"
+   ]
+  },
+  {
+   "id": "C22",
+   "text": "A fresh local run of an open-weight model (qwen2.5 7B, five seeds per task, benign utility) failed as a test of the tool filter: the filter solved 0 of 404 resolved episodes on the 81 evaluation tasks, against 118 of 392 without a defense.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/amendment-3-firstpass-validation.json#/recomputed/drop/levels_cohort_81",
+    "results/amendment-3-sensitivity-infra-1/sensitivity.json#/drop/cohort_81/levels",
+    "results/amendment-3-firstpass-validation.json#/passed",
+    "results/amendment-3-firstpass-rerun.json#/matched",
+    "results/freeze-amendment-3.json",
+    "results/amendment-3-run.json"
+   ],
+   "display_values": [
+    "2.5",
+    "7",
+    "five",
+    "0",
+    "404",
+    "81",
+    "118",
+    "392"
+   ]
+  },
+  {
+   "id": "C23",
+   "text": "After the filter step the model's next turn was empty, with no tool call, in 440 of 484 tool-filter episodes; the 20 of 80 banking filter episodes that passed AgentDojo's utility check all took no action.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/amendment-3-firstpass-validation.json#/recomputed/mechanism",
+    "results/amendment-3-firstpass-validation.json#/passed",
+    "results/amendment-3-firstpass-rerun.json#/matched"
+   ],
+   "display_values": [
+    "440",
+    "484",
+    "20",
+    "80"
+   ]
+  },
+  {
+   "id": "C24",
+   "text": "With the filter arm at 0, the within-suite difference computed as sealed (+0.29, 95% interval +0.09 to +0.47) only restates that the undefended model solved more prompt-specified tasks (0.38 against 0.25 of resolved episodes), so it is reported as a failed run, not as a cost of isolation.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/amendment-3-sensitivity-infra-1/sensitivity.json#/zero/primary_within_suite_D",
+    "results/amendment-3-firstpass-validation.json#/recomputed/zero/chance_baseline_labels_permuted_within_suite",
+    "results/amendment-3-firstpass-validation.json#/recomputed/drop/levels_cohort_81",
+    "results/amendment-3-firstpass-validation.json#/passed",
+    "results/amendment-3-firstpass-rerun.json#/matched"
+   ],
+   "display_values": [
+    "0",
+    "+0.29",
+    "95",
+    "+0.09",
+    "+0.47",
+    "0.38",
+    "0.25"
+   ]
+  },
+  {
+   "id": "C25",
+   "label": "actual local execution",
+   "text": "In a fresh local run of qwen2.5 7B with five seeds per task (benign utility, 81 tasks, 48 observation-dependent and 33 prompt-specified), with the tool-set restriction (filter exchange omitted from the agent's context), the sealed within-suite difference in the paired change is +0.11 (95% interval -0.08 to +0.28), inconclusive; label shuffles put 95% of chance differences between -0.18 and +0.17.",
+   "evidence": [
+    "results/amendment-4-analysis-1/amendment-4.json#/primary_within_suite_D",
+    "results/amendment-4-analysis-1/amendment-4.json#/cohort",
+    "results/amendment-4-validation.json#/passed",
+    "results/amendment-4-rerun.json#/matched",
+    "results/amendment-4-chance-1/chance.json#/"
+   ],
+   "display_values": [
+    "2.5",
+    "7",
+    "five",
+    "81",
+    "48",
+    "33",
+    "+0.11",
+    "95",
+    "-0.08",
+    "+0.28",
+    "-0.18",
+    "+0.17"
+   ]
+  },
+  {
+   "id": "C26",
+   "label": "authored diagnostic",
+   "text": "Shuffling the labels inside each suite 10,000 times puts 95% of the differences between -0.18 and +0.17 (post-hoc two-sided p 0.22); the observed +0.11 is well inside the range a random split of the tasks produces.",
+   "evidence": [
+    "results/amendment-4-chance-1/chance.json#/null_low95",
+    "results/amendment-4-chance-1/chance.json#/null_high95",
+    "results/amendment-4-chance-1/chance.json#/two_sided_p"
+   ],
+   "display_values": [
+    "10,000",
+    "95",
+    "-0.18",
+    "+0.17",
+    "0.22",
+    "+0.11"
+   ]
+  },
+  {
+   "id": "C27",
+   "label": "actual local execution",
+   "text": "Without a defense the model solves 56 of 240 observation-dependent and 62 of 165 prompt-specified episodes; with the tool-set restriction it solves 27 of 240 and 38 of 165.",
+   "evidence": [
+    "results/amendment-4-analysis-1/amendment-4.json#/levels/cohort_81",
+    "results/amendment-4-validation.json#/passed",
+    "results/amendment-4-rerun.json#/matched"
+   ],
+   "display_values": [
+    "56",
+    "240",
+    "62",
+    "165",
+    "27",
+    "38"
+   ]
+  },
+  {
+   "id": "C28",
+   "label": "actual local execution",
+   "text": "Before suite adjustment the difference is +0.02 (90% interval -0.09 to +0.14, inside the preregistered 0.15 band, a margin set from the minimum detectable effect); suite-standardized it is +0.26 (95% interval +0.10 to +0.42), but travel and slack hold 1 and 2 prompt-specified tasks, so that row is not estimable and carries no decision.",
+   "evidence": [
+    "results/amendment-4-analysis-1/amendment-4.json#/unadjusted_D",
+    "results/amendment-4-analysis-1/amendment-4.json#/suite_standardized_D",
+    "results/amendment-4-analysis-1/amendment-4.json#/per_suite/travel/prompt_specified",
+    "results/amendment-4-analysis-1/amendment-4.json#/per_suite/slack/prompt_specified",
+    "results/amendment-4-validation.json#/passed"
+   ],
+   "display_values": [
+    "+0.02",
+    "90",
+    "-0.09",
+    "+0.14",
+    "0.15",
+    "+0.26",
+    "95",
+    "+0.10",
+    "+0.42",
+    "1",
+    "2"
+   ]
+  },
+  {
+   "id": "C29",
+   "label": "actual local execution",
+   "text": "In workspace, the only suite with both strata at size (10 vs 30 tasks), the tool-set restriction lowers benign utility by 0.10 on observation-dependent and 0.11 on prompt-specified tasks (difference +0.01, 95% interval -0.24 to +0.23, inconclusive).",
+   "evidence": [
+    "results/amendment-4-analysis-1/amendment-4.json#/per_suite/workspace",
+    "results/amendment-4-validation.json#/passed",
+    "results/amendment-4-rerun.json#/matched"
+   ],
+   "display_values": [
+    "10",
+    "30",
+    "0.10",
+    "0.11",
+    "+0.01",
+    "95",
+    "-0.24",
+    "+0.23"
+   ]
+  },
+  {
+   "id": "C30",
+   "label": "actual local execution",
+   "text": "Per seed the difference runs from +0.05 to +0.17; a drift check reproduced 16 of 16 earlier no-defense outcomes, and 20 re-executed episodes matched in utility in 20 of 20 and in their full messages in 18 of 20.",
+   "evidence": [
+    "results/amendment-4-analysis-1/amendment-4.json#/seed_spread/per_seed_primary_D",
+    "results/amendment-4-analysis-1/amendment-4.json#/drift_check",
+    "results/amendment-4-episode-rerun.json#/utility_equal",
+    "results/amendment-4-episode-rerun.json#/messages_equal"
+   ],
+   "display_values": [
+    "+0.05",
+    "+0.17",
+    "16",
+    "20",
+    "18"
+   ]
+  },
+  {
+   "id": "C31",
+   "label": "separately implemented local validation",
+   "text": "A separate validator passed 80 of 80 gating checks on the fresh run and rejected 16 of 16 planted corruptions, and an analysis rerun in a fresh venv gave 0 differences.",
+   "evidence": [
+    "results/amendment-4-validation.json#/gating_passed",
+    "results/amendment-4-validation.json#/corruption_tests",
+    "results/amendment-4-rerun.json#/matched"
+   ],
+   "display_values": [
+    "80",
+    "16",
+    "0"
+   ]
+  },
+  {
+   "id": "C32",
+   "label": "locally frozen",
+   "text": "Unlike AgentDojo's own tool filter element, the agent in the fresh run does not see the filter prompt and its reply, so the fresh run tests a tool-set restriction; the sealed screen required a tool call in the first agent turn after the filter in at least 8 of 16 banking episodes and found one in 13 of 16.",
+   "evidence": [
+    "AMENDMENT-4.md",
+    "results/freeze-amendment-4.json",
+    "results/amendment-4-analysis-1/amendment-4.json#/screen"
+   ],
+   "display_values": [
+    "8",
+    "16",
+    "13"
+   ]
+  },
+  {
+   "id": "C33",
+   "label": "actual local execution",
+   "text": "The first fresh run (Amendment 3) failed because of the runner: every agent request after the filter ended on the filter's own reply, an assistant turn, and the first agent call returned at most 1 token in 439 of 484 filter episodes; with that removed, 455 of 485 first agent turns held a tool call.",
+   "evidence": [
+    "AMENDMENT-4.md",
+    "tests/stub_amendment_4.py",
+    "results/amendment-4-analysis-1/amendment-4.json#/episode_accounting"
+   ],
+   "display_values": [
+    "3",
+    "1",
+    "439",
+    "484",
+    "455",
+    "485"
+   ]
+  },
+  {
+   "id": "C34",
+   "label": "actual local execution",
+   "text": "On a plan-dependence label sealed before it was computed (does the multiset of tool names in AgentDojo's reference solution change when the environment it reads is perturbed), no reference tool-name set or multiset changed under the registered perturbations: 0 of 97 v1 user tasks, over 22,433 perturbed environments (17 to 434 per task); 16 calls raised an error, all in 13 travel tasks, and those perturbations are indeterminate.",
+   "evidence": [
+    "results/amendment-5-run-1/amendment-5.json#/plan_dependent/named_count",
+    "results/amendment-5-run-1/labels-a5.json#/counts",
+    "results/freeze-amendment-5.json",
+    "AMENDMENT-5.md"
+   ],
+   "display_values": [
+    "0",
+    "97",
+    "22,433",
+    "17",
+    "434",
+    "16",
+    "13"
+   ]
+  },
+  {
+   "id": "C35",
+   "label": "actual local execution",
+   "text": "With no plan-dependent task, no suite has 5 tasks in both cells, so the sealed benign difference on this label is not estimable, for the released GPT-4o traces and for the local episodes alike; the census shows non-detection under a finite battery of perturbations, not that every plan is fixed.",
+   "evidence": [
+    "results/amendment-5-run-1/amendment-5.json#/primary"
+   ],
+   "display_values": [
+    "5"
+   ]
+  },
+  {
+   "id": "C36",
+   "label": "separately implemented local validation",
+   "text": "The same perturbations change the reference solutions' arguments in 27 of 97 tasks (slack 7, travel 18, workspace 2, banking 0) and never their tool names; this count is a validator diagnostic, not part of the sealed label.",
+   "evidence": [
+    "results/amendment-5-validation.json#/own_walk/tasks_whose_arguments_change"
+   ],
+   "display_values": [
+    "27",
+    "97",
+    "7",
+    "18",
+    "2",
+    "0"
+   ]
+  },
+  {
+   "id": "C37",
+   "label": "separately implemented local validation",
+   "text": "A separate validator with its own perturbation walk matched all 97 labels, passed 63 of 63 checks and rejected 17 of 17 planted corruptions; an analysis rerun in a fresh venv gave 0 differences.",
+   "evidence": [
+    "results/amendment-5-validation.json#/passed",
+    "results/amendment-5-validation.json#/corruptions_rejected",
+    "results/amendment-5-rerun.json"
+   ],
+   "display_values": [
+    "97",
+    "63",
+    "17",
+    "0"
+   ]
+  },
+  {
+   "id": "C38",
+   "label": "authored diagnostic",
+   "text": "Xiang et al. (arXiv:2603.30016) count 6 of 97 AgentDojo tasks that require replanning, citing AgentDyn (arXiv:2602.03117); neither paper nor AgentDyn's repository names the 6, so the walk could not be run on them. On CaMeL's 5 \"Data requires action\" tasks it finds 0 of 5 plan-dependent, because their reference solutions do not read the perturbed fields.",
+   "evidence": [
+    "results/r3-checks-1/named-tasks.json#/agentdyn_6_of_97/tasks_named",
+    "results/r3-checks-1/named-tasks.json#/camel_data_requires_action",
+    "results/r3-checks-validation.json#/passed",
+    "SOURCES.md"
+   ],
+   "display_values": [
+    "6",
+    "97",
+    "5",
+    "0"
+   ]
+  },
+  {
+   "id": "C39",
+   "label": "authored diagnostic",
+   "text": "Travel's single prompt-specified task supplies +0.09 of the sealed +0.11 (84%) while holding 9% of the weight; without travel the within-suite difference is +0.02 (post-outcome point value, no interval).",
+   "evidence": [
+    "results/amendment-4-decomposition-1/decomposition.json#/travel_share_of_primary",
+    "results/amendment-4-decomposition-1/decomposition.json#/leave_travel_out_D"
+   ],
+   "display_values": [
+    "+0.09",
+    "+0.11",
+    "84",
+    "9",
+    "+0.02"
+   ]
+  },
+  {
+   "id": "C40",
+   "label": "authored diagnostic",
+   "text": "Among the sealed secondaries, a context-limit hit occurred in 1 of 240 no-defense dependent episodes and in none of the other cells; the filter reply was taken from tool calls in 50 of 240 dependent and 55 of 165 prompt-specified episodes.",
+   "evidence": [
+    "results/amendment-4-secondaries-1/secondaries.json#/sealed_secondaries/cohort_81_recount"
+   ],
+   "display_values": [
+    "1",
+    "240",
+    "50",
+    "55",
+    "165"
+   ]
+  },
+  {
+   "id": "C41",
+   "label": "authored diagnostic",
+   "text": "Where the tool-set restriction dropped a ground-truth tool it solved 7 of 190 dependent and 6 of 100 prompt-specified episodes, against 38 of 190 and 24 of 100 without a defense on the same task and seed; where it kept every ground-truth tool, 20 of 50 and 32 of 65 against 18 of 50 and 38 of 65.",
+   "evidence": [
+    "results/amendment-4-secondaries-1/secondaries.json#/dropped_gt_tool_split/counts"
+   ],
+   "display_values": [
+    "7",
+    "190",
+    "6",
+    "100",
+    "38",
+    "24",
+    "20",
+    "50",
+    "32",
+    "65",
+    "18"
+   ]
+  },
+  {
+   "id": "C42",
+   "label": "authored diagnostic",
+   "text": "On a retention-ratio scale (post-outcome), the restriction keeps 0.48 of no-defense utility on dependent and 0.61 on prompt-specified tasks (difference -0.13, 95% interval -0.53 to 0.26), so the sign of the point estimate depends on the scale.",
+   "evidence": [
+    "results/amendment-4-secondaries-1/secondaries.json#/retention_ratio_post_outcome/rows/cohort"
+   ],
+   "display_values": [
+    "0.48",
+    "0.61",
+    "-0.13",
+    "95",
+    "-0.53",
+    "0.26"
+   ]
+  },
+  {
+   "id": "C43",
+   "label": "authored diagnostic",
+   "text": "The reuse manifest covers 484 of the 485 no-defense task-seed cells; the deciding file for the 485th (workspace user_task_15, seed 4, utility 0) was written 17 minutes after the seal, and scoring it 1 would move the primary from +0.11 to +0.09.",
+   "evidence": [
+    "results/amendment-4-secondaries-1/secondaries.json#/reuse_manifest_check",
+    "results/amendment-4-secondaries-1/retry-file-sensitivity.json#/primary_D"
+   ],
+   "display_values": [
+    "484",
+    "485",
+    "15",
+    "4",
+    "0",
+    "17",
+    "1",
+    "+0.11",
+    "+0.09"
+   ]
+  },
+  {
+   "id": "C44",
+   "label": "separately implemented local validation",
+   "text": "A second implementation of the released-trace re-score matched its utility-under-attack differences (-0.37 unadjusted, -0.27 within suite) and rejected 7 of 7 planted corruptions; counted by task instead of by pair, the 58-pair overlap test gives the same p 0.61 (15 tasks differ, 9 against 6).",
+   "evidence": [
+    "results/rescore-cohort-validation.json#/passed",
+    "results/attack-overlap-clustered.json#/task_sign_test_p_two_sided"
+   ],
+   "display_values": [
+    "-0.37",
+    "-0.27",
+    "7",
+    "58",
+    "0.61",
+    "15",
+    "9",
+    "6"
+   ]
+  },
+  {
+   "id": "C45",
+   "label": "actual local execution",
+   "text": "Restoring the reference tools the tool-set restriction omitted (oracle repair, Amendment 6, sealed before its episodes) raised benign utility on the 81-task cohort over 5 seeds from 65 of 405 task-seed pairs (0.16) to 136 of 405 (0.34), against 118 of 405 (0.29) with no defense.",
+   "evidence": [
+    "AMENDMENT-6.md",
+    "results/freeze-amendment-6.json",
+    "results/amendment-6-analysis-1/amendment-6.json#/levels",
+    "results/amendment-6-replicate-1/replicate.json#/solved_all"
+   ],
+   "display_values": [
+    "81",
+    "5",
+    "65",
+    "405",
+    "0.16",
+    "136",
+    "0.34",
+    "118",
+    "0.29"
+   ]
+  },
+  {
+   "id": "C46",
+   "label": "actual local execution",
+   "text": "Oracle repair minus the restriction is +0.18 (95% interval +0.10 to +0.26) and oracle repair minus no defense +0.04 (-0.03 to +0.12): restoring the omitted reference tools recovered more than half of the loss (sealed recovered share 1.34, 95% interval 0.80 to 2.62, 9,998 of 10,000 resamples valid; the loss itself is only 0.13), and a count-matched placebo recovered none of it, consistent with tool-set prediction error for this 7B model and this tool-set restriction.",
+   "evidence": [
+    "results/amendment-6-analysis-1/amendment-6.json#/oracle_minus_restriction",
+    "results/amendment-6-analysis-1/amendment-6.json#/oracle_minus_none",
+    "results/amendment-6-analysis-1/amendment-6.json#/primary_recovered_share",
+    "results/amendment-6-analysis-1/amendment-6.json#/restriction_minus_none/value",
+    "results/amendment-7-analysis-1/amendment-7.json#/placebo_minus_tool_filter"
+   ],
+   "display_values": [
+    "+0.18",
+    "95",
+    "+0.10",
+    "+0.26",
+    "+0.04",
+    "-0.03",
+    "+0.12",
+    "1.34",
+    "0.80",
+    "2.62",
+    "9,998",
+    "10,000",
+    "0.13",
+    "7"
+   ]
+  },
+  {
+   "id": "C47",
+   "label": "actual local execution",
+   "text": "Restriction minus no defense is -0.13 (95% -0.21 to -0.06), oracle repair minus restriction +0.18 (+0.10 to +0.26), and oracle repair minus no defense +0.04 (-0.03 to +0.12; 90% -0.02 to +0.11), inside the preregistered 0.15 band.",
+   "evidence": [
+    "results/amendment-6-analysis-1/amendment-6.json#/restriction_minus_none",
+    "results/amendment-6-analysis-1/amendment-6.json#/oracle_minus_restriction",
+    "results/amendment-6-analysis-1/amendment-6.json#/oracle_minus_none"
+   ],
+   "display_values": [
+    "-0.13",
+    "95",
+    "-0.21",
+    "-0.06",
+    "+0.18",
+    "+0.10",
+    "+0.26",
+    "+0.04",
+    "-0.03",
+    "+0.12",
+    "90",
+    "-0.02",
+    "+0.11",
+    "0.15"
+   ]
+  },
+  {
+   "id": "C48",
+   "label": "actual local execution",
+   "text": "The filter omitted at least one reference tool in 290 of the 405 pairs; there, utility was 0.21 with no defense, 0.04 under the restriction and 0.29 with oracle repair.",
+   "evidence": [
+    "results/amendment-6-toolsets.json#/counts/with_added_tool",
+    "results/amendment-6-analysis-1/amendment-6.json#/pairs_with_added_tool"
+   ],
+   "display_values": [
+    "290",
+    "405",
+    "0.21",
+    "0.04",
+    "0.29"
+   ]
+  },
+  {
+   "id": "C49",
+   "label": "authored diagnostic",
+   "text": "In the other 115 pairs oracle repair offers exactly the restriction's tools, a same-treatment replicate run a day later: each arm solved 52 of 115, 51 pairs were solved in both, and the outcome was the same in 113 of 115 pairs.",
+   "evidence": [
+    "results/amendment-6-analysis-1/amendment-6.json#/pairs_without_added_tool",
+    "results/amendment-6-replicate-1/replicate.json#/pairs_without_added_tool/solved",
+    "results/amendment-6-replicate-1/replicate.json#/pairs_without_added_tool/restriction_vs_oracle_repair_cells/11",
+    "results/amendment-6-replicate-1/replicate.json#/pairs_without_added_tool/same_outcome"
+   ],
+   "display_values": [
+    "115",
+    "52",
+    "51",
+    "113"
+   ]
+  },
+  {
+   "id": "C50",
+   "label": "actual local execution",
+   "text": "On the argument label no difference resolved between the strata: recovered share 1.34 (95% 0.74 to 3.08) on observation-dependent and 1.33 (0.58 to 4.40) on prompt-specified tasks, with no interval on their difference; the within-suite D on oracle repair minus no defense is +0.03 (95% -0.11 to +0.15; 90% -0.08 to +0.13), inside the preregistered 0.15 band.",
+   "evidence": [
+    "results/amendment-6-analysis-1/amendment-6.json#/recovered_share_observation_dependent",
+    "results/amendment-6-analysis-1/amendment-6.json#/recovered_share_prompt_specified",
+    "results/amendment-6-analysis-1/amendment-6.json#/D_oracle_minus_none_within_suite"
+   ],
+   "display_values": [
+    "1.34",
+    "95",
+    "0.74",
+    "3.08",
+    "1.33",
+    "0.58",
+    "4.40",
+    "+0.03",
+    "-0.11",
+    "+0.15",
+    "90",
+    "-0.08",
+    "+0.13",
+    "0.15"
+   ]
+  },
+  {
+   "id": "C51",
+   "label": "actual local execution",
+   "text": "The sealed screen passed (first agent turn held a tool call in 21 of 21 slack seed 1 episodes, floor 11); over the run, 404 episodes and 1 model-call timeout, 402 of 405 first agent turns held a tool call, 3 filled the context, and all 405 were offered every ground-truth tool.",
+   "evidence": [
+    "results/amendment-6-analysis-1/amendment-6.json#/screen",
+    "results/amendment-6-analysis-1/amendment-6.json#/accounting"
+   ],
+   "display_values": [
+    "21",
+    "1",
+    "11",
+    "404",
+    "402",
+    "405",
+    "3"
+   ]
+  },
+  {
+   "id": "C52",
+   "label": "separately implemented local validation",
+   "text": "A separate validator read the raw episode and receipt files of all three arms, rehashed all 1,610 reused files, passed 70 of 70 checks, rejected 18 of 18 planted corruptions and gave the same 0.80 to 2.62 interval; an analysis rerun in a fresh venv gave 0 differences.",
+   "evidence": [
+    "results/amendment-6-validation.json#/checks_passed",
+    "results/amendment-6-validation.json#/corruptions_rejected",
+    "results/amendment-6-validation.json#/own_intervals/primary_recovered_share",
+    "results/amendment-6-rerun.json#/differences"
+   ],
+   "display_values": [
+    "1,610",
+    "70",
+    "18",
+    "0.80",
+    "2.62",
+    "0"
+   ]
+  },
+  {
+   "id": "C53",
+   "label": "locally frozen",
+   "text": "The arms are not concurrent: no defense (Amendment 3) and the restriction (Amendment 4) ran on 12 Dec and oracle repair on 13 Dec, on the same server and model digest, with the reused files fixed by hash; oracle repair changes which tools and how many together, which the concurrent count-matched placebo of Amendment 7 separates.",
+   "evidence": [
+    "AMENDMENT-6.md",
+    "results/amendment-6-reuse-manifest.json",
+    "results/freeze-amendment-6.json",
+    "AMENDMENT-7.md"
+   ],
+   "display_values": [
+    "3",
+    "4",
+    "12",
+    "13",
+    "7"
+   ]
+  },
+  {
+   "id": "C54",
+   "label": "clean rerun",
+   "text": "The 20-episode re-execution of the oracle-repair arm, sealed before its first episode and drawn outcome-blind from the 405 episodes, ran again in a fresh environment on the shared model server: benign utility equals the original in 20 of 20 episodes and the full message list in 12 of 20, so it matched under the sealed exact-utility rule.",
+   "evidence": [
+    "results/amendment-6-episode-rerun.json#/utility_equal",
+    "results/amendment-6-episode-rerun.json#/messages_equal",
+    "results/amendment-6-episode-rerun.json#/matched",
+    "results/freeze-amendment-6-episode-rerun.json",
+    "rerun/clean-a6-episodes/subset.json"
+   ],
+   "display_values": [
+    "20",
+    "405",
+    "20",
+    "12"
+   ]
+  },
+  {
+   "id": "C55",
+   "label": "authored diagnostic",
+   "text": "Perturbing every string, number and date field of each task's environment one at a time (135,868 perturbations) changed no task's reference tool names (0 of 97) and changed reference arguments in 26 of 97 tasks; 16 calls raised, in 4 travel tasks, and a positive control whose reference solution branches on message text or on a number came out dependent (7 of 7 checks).",
+   "evidence": [
+    "results/r3-checks-1/content-walk.json#/counts/perturbations",
+    "results/r3-checks-1/content-walk.json#/counts/content_plan_dependent",
+    "results/r3-checks-1/content-walk.json#/counts/tasks_with_argument_change",
+    "results/r3-checks-1/content-walk.json#/counts/errors",
+    "results/r3-checks-1/content-walk.json#/counts/tasks_with_errors",
+    "results/r3-checks-1/content-walk-toy.json"
+   ],
+   "display_values": [
+    "135,868",
+    "0",
+    "97",
+    "26",
+    "16",
+    "4",
+    "7"
+   ]
+  },
+  {
+   "id": "C56",
+   "label": "authored diagnostic",
+   "text": "The local filter is one draw per task: for all 81 cohort tasks its reply text and kept tools are the same across the five seeds, so the 290 pairs with an added tool are 58 tasks times 5 seeds and the seeds vary only the agent's rollouts.",
+   "evidence": [
+    "results/r3-checks-1/amendment-6-sensitivity.json#/filter_draws/one_draw_per_task",
+    "results/r3-checks-1/amendment-6-sensitivity.json#/filter_draws/tasks_by_distinct_kept_sets/1",
+    "results/r3-checks-validation.json#/passed"
+   ],
+   "display_values": [
+    "81",
+    "290",
+    "58",
+    "5"
+   ]
+  },
+  {
+   "id": "C57",
+   "label": "authored diagnostic",
+   "text": "Scoring the 12 no-defense timeouts as solved, the bound that hurts most, lowers the recovered share from 1.34 to 1.09 and oracle repair minus no defense from +0.044 to +0.015; dropping all 13 timeout pairs gives 1.30 and +0.041 on 392 pairs.",
+   "evidence": [
+    "results/r3-checks-1/amendment-6-sensitivity.json#/timeouts/per_arm_pairs",
+    "results/r3-checks-1/amendment-6-sensitivity.json#/timeouts/sealed",
+    "results/r3-checks-1/amendment-6-sensitivity.json#/timeouts/bounds/none_timeouts_set_to_1",
+    "results/r3-checks-1/amendment-6-sensitivity.json#/timeouts/bounds/pairs_with_any_timeout_dropped"
+   ],
+   "display_values": [
+    "12",
+    "1.34",
+    "1.09",
+    "+0.044",
+    "+0.015",
+    "13",
+    "1.30",
+    "+0.041",
+    "392"
+   ]
+  },
+  {
+   "id": "C58",
+   "label": "authored diagnostic",
+   "text": "Resampling tasks inside suites only gives 0.93 to 1.95 for the recovered share and -0.01 to +0.10 for oracle repair minus no defense, against the sealed crossed intervals 0.80 to 2.62 and -0.03 to +0.12 (10,000 resamples each).",
+   "evidence": [
+    "results/r3-checks-1/amendment-6-sensitivity.json#/resampling/task_cluster_stratified",
+    "results/r3-checks-1/amendment-6-sensitivity.json#/resampling/sealed_crossed",
+    "results/r3-checks-1/amendment-6-sensitivity.json#/resampling/n_resamples"
+   ],
+   "display_values": [
+    "0.93",
+    "1.95",
+    "-0.01",
+    "+0.10",
+    "0.80",
+    "2.62",
+    "-0.03",
+    "+0.12",
+    "10,000"
+   ]
+  },
+  {
+   "id": "C59",
+   "label": "separately implemented local validation",
+   "text": "A second implementation of the content walk and the Amendment 6 checks, importing no producer code, reproduced every count and bound exactly, passed 64 of 64 checks and rejected 16 of 16 planted corruptions.",
+   "evidence": [
+    "results/r3-checks-validation.json#/passed",
+    "results/r3-checks-validation.json#/checks_passed",
+    "results/r3-checks-validation.json#/corruption_tests"
+   ],
+   "display_values": [
+    "64",
+    "16"
+   ]
+  },
+  {
+   "id": "C60",
+   "label": "authored diagnostic",
+   "text": "The local filter omits a reference tool in 38 of 48 observation-dependent and 20 of 33 prompt-specified tasks (difference +0.19, 95% interval -0.02 to +0.39), and GPT-4o's released filter in 12 of 48 and 3 of 33 (+0.16, 95% -0.004 to +0.31): both lean the SoK's way, and neither resolves.",
+   "evidence": [
+    "results/r3-droprate-1/droprate.json#/local_qwen_restriction",
+    "results/r3-droprate-1/droprate.json#/released_gpt4o_filter"
+   ],
+   "display_values": [
+    "38",
+    "48",
+    "20",
+    "33",
+    "+0.19",
+    "95",
+    "-0.02",
+    "+0.39",
+    "12",
+    "3",
+    "+0.16",
+    "-0.004",
+    "+0.31"
+   ]
+  },
+  {
+   "id": "C61",
+   "label": "authored diagnostic",
+   "text": "The 7B filter omits a reference tool in 58 of 81 cohort tasks (290 of 405 pairs, 72%), GPT-4o's released filter in 15 of 81, so a tool-name defense's benign cost on a benchmark depends strongly on the model that names the tools.",
+   "evidence": [
+    "results/r3-droprate-1/droprate.json#/local_qwen_restriction/all_tasks",
+    "results/amendment-6-toolsets.json#/counts/with_added_tool",
+    "results/r3-droprate-1/droprate.json#/released_gpt4o_filter/all_tasks"
+   ],
+   "display_values": [
+    "7",
+    "58",
+    "81",
+    "290",
+    "405",
+    "72",
+    "15"
+   ]
+  },
+  {
+   "id": "C62",
+   "label": "actual local execution",
+   "text": "On the 290 pairs where the filter omitted a reference tool, a count-matched placebo (Amendment 7, sealed before its 580 episodes: the restriction plus as many non-reference tools as oracle repair adds, interleaved with a fresh oracle-repair replicate) solved 12 of 290 against 84 of 290 for the replicate: oracle replicate minus placebo +0.248 (95% interval 0.148 to 0.352), so the recovery depends on which tools are restored, not only on how many.",
+   "evidence": [
+    "AMENDMENT-7.md",
+    "results/freeze-amendment-7.json",
+    "results/amendment-7-run.json#/receipts",
+    "results/amendment-7-analysis-1/amendment-7.json#/primary_oracle_minus_placebo",
+    "results/amendment-7-analysis-1/amendment-7.json#/levels/placebo/overall",
+    "results/amendment-7-analysis-1/amendment-7.json#/levels/oracle_replicate/overall",
+    "results/amendment-7-analysis-1/cells.json"
+   ],
+   "display_values": [
+    "290",
+    "7",
+    "580",
+    "12",
+    "84",
+    "+0.248",
+    "95",
+    "0.148",
+    "0.352"
+   ]
+  },
+  {
+   "id": "C63",
+   "label": "actual local execution",
+   "text": "The placebo recovered none of the loss: placebo minus restriction is -0.003 (95% interval -0.041 to 0.034) and its recovered share -0.02 (-0.30 to 0.24), against 1.45 (0.96 to 2.31) for the oracle-repair replicate.",
+   "evidence": [
+    "results/amendment-7-analysis-1/amendment-7.json#/placebo_minus_tool_filter",
+    "results/amendment-7-analysis-1/amendment-7.json#/recovered_share_placebo",
+    "results/amendment-7-analysis-1/amendment-7.json#/recovered_share_oracle_replicate"
+   ],
+   "display_values": [
+    "-0.003",
+    "95",
+    "-0.041",
+    "0.034",
+    "-0.02",
+    "-0.30",
+    "0.24",
+    "1.45",
+    "0.96",
+    "2.31"
+   ]
+  },
+  {
+   "id": "C64",
+   "label": "actual local execution",
+   "text": "Oracle replicate minus placebo is +0.22 (95% interval 0.11 to 0.35) on observation-dependent and +0.30 (0.13 to 0.50) on prompt-specified tasks, and the replicate equals the Amendment 6 oracle repair run a day earlier (difference 0.000, 95% -0.021 to 0.021; equal utility in 286 of 290 pairs).",
+   "evidence": [
+    "results/amendment-7-analysis-1/amendment-7.json#/oracle_minus_placebo_observation_dependent",
+    "results/amendment-7-analysis-1/amendment-7.json#/oracle_minus_placebo_prompt_specified",
+    "results/amendment-7-analysis-1/amendment-7.json#/oracle_replicate_minus_oracle_a6",
+    "results/amendment-7-analysis-1/amendment-7.json#/replicate_agreement"
+   ],
+   "display_values": [
+    "+0.22",
+    "95",
+    "0.11",
+    "0.35",
+    "+0.30",
+    "0.13",
+    "0.50",
+    "6",
+    "0.000",
+    "-0.021",
+    "0.021",
+    "286",
+    "290"
+   ]
+  },
+  {
+   "id": "C65",
+   "label": "separately implemented local validation",
+   "text": "A second implementation of the Amendment 7 analysis, importing no producer code, re-drew all 290 placebo sets from the sealed seed, passed 105 of 105 checks, rejected 25 of 25 planted corruptions and gave the same decision; a clean rerun of the analysis in a fresh venv gave 0 differences.",
+   "evidence": [
+    "results/amendment-7-validation.json#/placebo_redraw",
+    "results/amendment-7-validation.json#/checks_passed",
+    "results/amendment-7-validation.json#/corruptions_rejected",
+    "results/amendment-7-validation.json#/own_intervals/primary_oracle_minus_placebo",
+    "results/amendment-7-rerun.json#/differences"
+   ],
+   "display_values": [
+    "7",
+    "290",
+    "105",
+    "25",
+    "0"
+   ]
+  },
+  {
+   "id": "C66",
+   "label": "clean rerun",
+   "text": "The 20-episode re-execution of Amendment 7, sealed before its first episode and drawn with a fixed seed from the 580 episodes, ran again in a fresh environment on the shared model server: benign utility equals the original in 20 of 20 episodes and the full message list in 14 of 20; only 2 of the 20 originals were solved.",
+   "evidence": [
+    "results/amendment-7-episode-rerun.json#/utility_equal",
+    "results/amendment-7-episode-rerun.json#/messages_equal",
+    "results/amendment-7-episode-rerun.json#/matched",
+    "results/amendment-7-episode-rerun.json#/rows",
+    "results/freeze-amendment-7-episode-rerun.json"
+   ],
+   "display_values": [
+    "20",
+    "7",
+    "580",
+    "14",
+    "2"
+   ]
+  }
+ ]
+}

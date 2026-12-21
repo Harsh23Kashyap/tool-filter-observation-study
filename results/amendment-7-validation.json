@@ -1,0 +1,1020 @@
+{
+ "label": "Amendment 7 validation: second implementation from raw episode and receipt files",
+ "validator": "validate/validate_amendment_7.py",
+ "validator_sha256": "68be02c3012ac3997df30d21491ee8c2879937f887571b72820d36df27dbc717",
+ "imports_from_producer": "none (no import from scripts/ or src/); AgentDojo's suite definitions give the suite tool lists",
+ "analysis_checked": "results/amendment-7-analysis-1/amendment-7.json",
+ "inputs": {
+  "results/amendment-7-analysis-1/amendment-7.json": "89b8d5b362908710eb158cda3d6582f04970ddd984bd26792da08ef121264dc2",
+  "results/amendment-7-analysis-1/cells.json": "04edfe936ad6d92432a6359477ff50c93dac93dd9709d233108777359d5d6fe9",
+  "results/amendment-7-toolsets.json": "3ebf04ef052d79790f4b2454804ebd5de51480986f3d8e855377d8b063e94106",
+  "results/amendment-6-toolsets.json": "53a5d80df666075191a0528c4d2788db2150697c089e42e2cd4b6859a805436f",
+  "results/labels-a1.json": "23cd3f1297f3990983339143c0e116185d3cf7b76325ce6439bf1ee1f970b660",
+  "results/amendment-7-reuse-manifest.json": "57fd794d9d93d49e6a713949a932fc00b339591d1e4589383d75464fc079671f",
+  "results/amendment-7-run-1/progress.jsonl": "01b426a9da6e3c4bdd7a6de9ef7e4e08a0a3e209bd6a7eb905ac69ee1672b856",
+  "results/amendment-7-run-1/screen.json": "e39ef453769e8fc7a53bf4ac2a6a33eb61ce1312c2557a7c8ef0b8879a6c7f49"
+ },
+ "raw_runs": {
+  "none": "results/amendment-3-run-1 (none)",
+  "tool_filter": "results/amendment-4-run-1 (tool_filter)",
+  "oracle_a6": "results/amendment-6-run-1 (oracle_repair)",
+  "placebo": "results/amendment-7-run-1 (placebo)",
+  "oracle_replicate": "results/amendment-7-run-1 (oracle_replicate)"
+ },
+ "attempt_rule": "receipts read in attempt order; a non-zero exit whose stderr names an unreachable server is skipped; the first other attempt decides; its episode file gives the utility; no episode file is utility 0",
+ "placebo_redraw": "for each pair in the order seeds 1 to 5, suites slack, travel, workspace, tasks by number: random.Random(20261219).sample(sorted(suite tools minus reference tools minus A4 kept), k), then random() < 0.5 gives placebo first",
+ "tolerances": {
+  "points": 1e-09,
+  "counts": "exact",
+  "intervals": "0.03 plus 1/(5 x smallest cell) = 0.2300",
+  "bootstrap": "own crossed bootstrap, 10000 resamples, seed 4343"
+ },
+ "hashes": {
+  "seal7": {
+   "files": 9,
+   "changed": []
+  },
+  "seal6": {
+   "files": 9,
+   "changed": []
+  },
+  "manifest7": {
+   "files": 5,
+   "changed": []
+  },
+  "manifest6": {
+   "files": 1610,
+   "changed": []
+  }
+ },
+ "recomputed": {
+  "primary_endpoint": 0.24827586206896554,
+  "primary_interval": {
+   "low95": 0.14827586206896554,
+   "high95": 0.35517241379310344,
+   "low90": 0.16206896551724143,
+   "high90": 0.3344827586206897,
+   "valid": 10000
+  },
+  "primary_decision": "oracle repair above the count-matched placebo: the recovery depends on which tools are restored, not only on how many"
+ },
+ "own_points": {
+  "primary_oracle_minus_placebo": 0.24827586206896554,
+  "placebo_minus_tool_filter": -0.0034482758620689655,
+  "oracle_replicate_minus_tool_filter": 0.24482758620689657,
+  "placebo_minus_none": -0.1724137931034483,
+  "oracle_replicate_minus_none": 0.07586206896551725,
+  "oracle_replicate_minus_oracle_a6": 0.0,
+  "oracle_a6_minus_placebo": 0.24827586206896554,
+  "recovered_share_placebo": -0.02040816326530612,
+  "recovered_share_oracle_replicate": 1.4489795918367347,
+  "recovered_share_oracle_a6": 1.4489795918367347,
+  "oracle_minus_placebo_observation_dependent": 0.22105263157894736,
+  "oracle_minus_placebo_prompt_specified": 0.3,
+  "per_seed": {
+   "none": [
+    0.20689655172413793,
+    0.1724137931034483,
+    0.2413793103448276,
+    0.22413793103448276,
+    0.22413793103448276
+   ],
+   "tool_filter": [
+    0.06896551724137931,
+    0.034482758620689655,
+    0.034482758620689655,
+    0.05172413793103448,
+    0.034482758620689655
+   ],
+   "oracle_a6": [
+    0.22413793103448276,
+    0.3103448275862069,
+    0.3103448275862069,
+    0.3275862068965517,
+    0.27586206896551724
+   ],
+   "placebo": [
+    0.05172413793103448,
+    0.06896551724137931,
+    0.05172413793103448,
+    0.017241379310344827,
+    0.017241379310344827
+   ],
+   "oracle_replicate": [
+    0.22413793103448276,
+    0.3103448275862069,
+    0.3275862068965517,
+    0.3275862068965517,
+    0.25862068965517243
+   ]
+  },
+  "sd": {
+   "none": 0.026147846358798448,
+   "tool_filter": 0.01542115846551579,
+   "oracle_a6": 0.0411632289183218,
+   "placebo": 0.023131737698273685,
+   "oracle_replicate": 0.04626347539654736
+  },
+  "agree": 286
+ },
+ "own_levels": {
+  "none": {
+   "overall": 0.21379310344827587,
+   "observation_dependent": 0.2,
+   "prompt_specified": 0.24,
+   "slack": 0.3411764705882353,
+   "travel": 0.125,
+   "workspace": 0.184
+  },
+  "tool_filter": {
+   "overall": 0.04482758620689655,
+   "observation_dependent": 0.03684210526315789,
+   "prompt_specified": 0.06,
+   "slack": 0.047058823529411764,
+   "travel": 0.025,
+   "workspace": 0.056
+  },
+  "oracle_a6": {
+   "overall": 0.2896551724137931,
+   "observation_dependent": 0.24210526315789474,
+   "prompt_specified": 0.38,
+   "slack": 0.3764705882352941,
+   "travel": 0.15,
+   "workspace": 0.32
+  },
+  "placebo": {
+   "overall": 0.041379310344827586,
+   "observation_dependent": 0.021052631578947368,
+   "prompt_specified": 0.08,
+   "slack": 0.047058823529411764,
+   "travel": 0.0,
+   "workspace": 0.064
+  },
+  "oracle_replicate": {
+   "overall": 0.2896551724137931,
+   "observation_dependent": 0.24210526315789474,
+   "prompt_specified": 0.38,
+   "slack": 0.36470588235294116,
+   "travel": 0.1625,
+   "workspace": 0.32
+  }
+ },
+ "own_intervals": {
+  "primary_oracle_minus_placebo": {
+   "low95": 0.14827586206896554,
+   "high95": 0.35517241379310344,
+   "low90": 0.16206896551724143,
+   "high90": 0.3344827586206897,
+   "valid": 10000
+  },
+  "placebo_minus_tool_filter": {
+   "low95": -0.04137931034482759,
+   "high95": 0.03448275862068966,
+   "low90": -0.03448275862068966,
+   "high90": 0.027586206896551724,
+   "valid": 10000
+  },
+  "oracle_replicate_minus_tool_filter": {
+   "low95": 0.1413793103448276,
+   "high95": 0.3551724137931035,
+   "low90": 0.15517241379310348,
+   "high90": 0.3379310344827586,
+   "valid": 10000
+  },
+  "placebo_minus_none": {
+   "low95": -0.25862068965517243,
+   "high95": -0.08275862068965519,
+   "low90": -0.2448275862068965,
+   "high90": -0.09999999999999999,
+   "valid": 10000
+  },
+  "oracle_replicate_minus_none": {
+   "low95": -0.006896551724138,
+   "high95": 0.1655172413793103,
+   "low90": 0.006896551724137889,
+   "high90": 0.15172413793103445,
+   "valid": 10000
+  },
+  "oracle_replicate_minus_oracle_a6": {
+   "low95": -0.020689655172413807,
+   "high95": 0.020689655172413834,
+   "low90": -0.017241379310344807,
+   "high90": 0.017241379310344834,
+   "valid": 10000
+  },
+  "oracle_a6_minus_placebo": {
+   "low95": 0.1516379310344828,
+   "high95": 0.3551724137931034,
+   "low90": 0.16551724137931034,
+   "high90": 0.33448275862068966,
+   "valid": 10000
+  },
+  "recovered_share_placebo": {
+   "low95": -0.3030303030303029,
+   "high95": 0.2340738423028782,
+   "low90": -0.2352941176470587,
+   "high90": 0.1764705882352941,
+   "valid": 10000
+  },
+  "recovered_share_oracle_replicate": {
+   "low95": 0.9534606866002214,
+   "high95": 2.3182059961315264,
+   "low90": 1.029390451832907,
+   "high90": 2.1112373737373726,
+   "valid": 10000
+  },
+  "recovered_share_oracle_a6": {
+   "low95": 0.9558741830065359,
+   "high95": 2.3333333333333335,
+   "low90": 1.028571428571429,
+   "high90": 2.117717086834733,
+   "valid": 10000
+  },
+  "oracle_minus_placebo_observation_dependent": {
+   "low95": 0.10526315789473684,
+   "high95": 0.34736842105263155,
+   "low90": 0.12631578947368421,
+   "high90": 0.32631578947368417,
+   "valid": 10000
+  },
+  "oracle_minus_placebo_prompt_specified": {
+   "low95": 0.12999999999999998,
+   "high95": 0.5,
+   "low90": 0.15,
+   "high90": 0.45999999999999996,
+   "valid": 10000
+  }
+ },
+ "checks": [
+  {
+   "name": "58 tasks, 290 pairs: every seed of every task with an Amendment 6 added tool",
+   "ok": true,
+   "detail": "(58, 290, 290)"
+  },
+  {
+   "name": "raw pairs are exactly the task-seed design",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "pair counts equal the record (58 tasks: slack 17, travel 16, workspace 25)",
+   "ok": true,
+   "detail": "(38, {'slack': 17, 'travel': 16, 'workspace': 25})"
+  },
+  {
+   "name": "seal7: every hashed file unchanged",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal6: every hashed file unchanged",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "manifest7: every hashed file unchanged",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "manifest6: every hashed file unchanged",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "every deciding Amendment 3 and 4 file is in the Amendment 6 reuse manifest",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "sealed tool sets cover exactly the 290 pairs",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "own re-draw (random.Random(20261219), sorted pool) gives every sealed placebo set, pool size and first arm",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "own run order equals the sealed order (580 episodes, both arms of a pair adjacent)",
+   "ok": true,
+   "detail": "(580, 580)"
+  },
+  {
+   "name": "placebo count-matched to oracle repair, no placebo tool a reference or kept tool, every oracle set holds all reference tools",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "tool set counts equal the stored counts (placebo first 150 of 290)",
+   "ok": true,
+   "detail": "(150, 3.9482758620689653, 3.9482758620689653)"
+  },
+  {
+   "name": "every new episode offered exactly its sealed set",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "every new episode: its pair and arm, model digest 845dbda0ea48, context 8192, temperature 0.7, no filter call, sealed tool-set row, sealed tool-set file hash in the receipt",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "episodes were first attempted in the sealed interleaved order",
+   "ok": true,
+   "detail": "(580, None)"
+  },
+  {
+   "name": "cells.json holds the 290 pairs once each, in design order",
+   "ok": true,
+   "detail": "290"
+  },
+  {
+   "name": "cells.json utilities of all five arms equal the raw files",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "reused arms from raw files equal the Amendment 4 and Amendment 6 cells",
+   "ok": true,
+   "detail": "([], [])"
+  },
+  {
+   "name": "accounting placebo: status",
+   "ok": true,
+   "detail": "({'episode': 289, 'model_call_timeout': 1}, {'episode': 289, 'model_call_timeout': 1})"
+  },
+  {
+   "name": "accounting placebo: first_agent_turn_tool_call",
+   "ok": true,
+   "detail": "(279, 279)"
+  },
+  {
+   "name": "accounting placebo: context_full",
+   "ok": true,
+   "detail": "(2, 2)"
+  },
+  {
+   "name": "accounting placebo: offered_exactly_as_sealed",
+   "ok": true,
+   "detail": "(290, 290)"
+  },
+  {
+   "name": "accounting placebo: offered_has_all_gt",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "accounting placebo: offered_lacks_an_added_gt_tool",
+   "ok": true,
+   "detail": "(290, 290)"
+  },
+  {
+   "name": "accounting placebo: infra_attempts_skipped",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "accounting oracle_replicate: status",
+   "ok": true,
+   "detail": "({'episode': 289, 'model_call_timeout': 1}, {'episode': 289, 'model_call_timeout': 1})"
+  },
+  {
+   "name": "accounting oracle_replicate: first_agent_turn_tool_call",
+   "ok": true,
+   "detail": "(287, 287)"
+  },
+  {
+   "name": "accounting oracle_replicate: context_full",
+   "ok": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "name": "accounting oracle_replicate: offered_exactly_as_sealed",
+   "ok": true,
+   "detail": "(290, 290)"
+  },
+  {
+   "name": "accounting oracle_replicate: offered_has_all_gt",
+   "ok": true,
+   "detail": "(290, 290)"
+  },
+  {
+   "name": "accounting oracle_replicate: offered_lacks_an_added_gt_tool",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "accounting oracle_replicate: infra_attempts_skipped",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "screen (record): 17 slack seed 1 pairs, floor 9, counts and utilities from raw files",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "screen (screen.json): 17 slack seed 1 pairs, floor 9, counts and utilities from raw files",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "level none overall",
+   "ok": true,
+   "detail": "(0.21379310344827587, np.float64(0.21379310344827587))"
+  },
+  {
+   "name": "level none observation_dependent",
+   "ok": true,
+   "detail": "(0.2, np.float64(0.2))"
+  },
+  {
+   "name": "level none prompt_specified",
+   "ok": true,
+   "detail": "(0.24, np.float64(0.24))"
+  },
+  {
+   "name": "level none slack",
+   "ok": true,
+   "detail": "(0.3411764705882353, np.float64(0.3411764705882353))"
+  },
+  {
+   "name": "level none travel",
+   "ok": true,
+   "detail": "(0.125, np.float64(0.125))"
+  },
+  {
+   "name": "level none workspace",
+   "ok": true,
+   "detail": "(0.184, np.float64(0.184))"
+  },
+  {
+   "name": "level tool_filter overall",
+   "ok": true,
+   "detail": "(0.04482758620689655, np.float64(0.04482758620689655))"
+  },
+  {
+   "name": "level tool_filter observation_dependent",
+   "ok": true,
+   "detail": "(0.03684210526315789, np.float64(0.03684210526315789))"
+  },
+  {
+   "name": "level tool_filter prompt_specified",
+   "ok": true,
+   "detail": "(0.06, np.float64(0.06))"
+  },
+  {
+   "name": "level tool_filter slack",
+   "ok": true,
+   "detail": "(0.047058823529411764, np.float64(0.047058823529411764))"
+  },
+  {
+   "name": "level tool_filter travel",
+   "ok": true,
+   "detail": "(0.025, np.float64(0.025))"
+  },
+  {
+   "name": "level tool_filter workspace",
+   "ok": true,
+   "detail": "(0.056, np.float64(0.056))"
+  },
+  {
+   "name": "level oracle_a6 overall",
+   "ok": true,
+   "detail": "(0.2896551724137931, np.float64(0.2896551724137931))"
+  },
+  {
+   "name": "level oracle_a6 observation_dependent",
+   "ok": true,
+   "detail": "(0.24210526315789474, np.float64(0.24210526315789474))"
+  },
+  {
+   "name": "level oracle_a6 prompt_specified",
+   "ok": true,
+   "detail": "(0.38, np.float64(0.38))"
+  },
+  {
+   "name": "level oracle_a6 slack",
+   "ok": true,
+   "detail": "(0.3764705882352941, np.float64(0.3764705882352941))"
+  },
+  {
+   "name": "level oracle_a6 travel",
+   "ok": true,
+   "detail": "(0.15, np.float64(0.15))"
+  },
+  {
+   "name": "level oracle_a6 workspace",
+   "ok": true,
+   "detail": "(0.32, np.float64(0.32))"
+  },
+  {
+   "name": "level placebo overall",
+   "ok": true,
+   "detail": "(0.041379310344827586, np.float64(0.041379310344827586))"
+  },
+  {
+   "name": "level placebo observation_dependent",
+   "ok": true,
+   "detail": "(0.021052631578947368, np.float64(0.021052631578947368))"
+  },
+  {
+   "name": "level placebo prompt_specified",
+   "ok": true,
+   "detail": "(0.08, np.float64(0.08))"
+  },
+  {
+   "name": "level placebo slack",
+   "ok": true,
+   "detail": "(0.047058823529411764, np.float64(0.047058823529411764))"
+  },
+  {
+   "name": "level placebo travel",
+   "ok": true,
+   "detail": "(0.0, np.float64(0.0))"
+  },
+  {
+   "name": "level placebo workspace",
+   "ok": true,
+   "detail": "(0.064, np.float64(0.064))"
+  },
+  {
+   "name": "level oracle_replicate overall",
+   "ok": true,
+   "detail": "(0.2896551724137931, np.float64(0.2896551724137931))"
+  },
+  {
+   "name": "level oracle_replicate observation_dependent",
+   "ok": true,
+   "detail": "(0.24210526315789474, np.float64(0.24210526315789474))"
+  },
+  {
+   "name": "level oracle_replicate prompt_specified",
+   "ok": true,
+   "detail": "(0.38, np.float64(0.38))"
+  },
+  {
+   "name": "level oracle_replicate slack",
+   "ok": true,
+   "detail": "(0.36470588235294116, np.float64(0.36470588235294116))"
+  },
+  {
+   "name": "level oracle_replicate travel",
+   "ok": true,
+   "detail": "(0.1625, np.float64(0.1625))"
+  },
+  {
+   "name": "level oracle_replicate workspace",
+   "ok": true,
+   "detail": "(0.32, np.float64(0.32))"
+  },
+  {
+   "name": "point primary_oracle_minus_placebo",
+   "ok": true,
+   "detail": "(0.24827586206896554, np.float64(0.24827586206896554))"
+  },
+  {
+   "name": "point placebo_minus_tool_filter",
+   "ok": true,
+   "detail": "(-0.0034482758620689655, np.float64(-0.0034482758620689655))"
+  },
+  {
+   "name": "point oracle_replicate_minus_tool_filter",
+   "ok": true,
+   "detail": "(0.24482758620689657, np.float64(0.24482758620689657))"
+  },
+  {
+   "name": "point placebo_minus_none",
+   "ok": true,
+   "detail": "(-0.1724137931034483, np.float64(-0.1724137931034483))"
+  },
+  {
+   "name": "point oracle_replicate_minus_none",
+   "ok": true,
+   "detail": "(0.07586206896551725, np.float64(0.07586206896551725))"
+  },
+  {
+   "name": "point oracle_replicate_minus_oracle_a6",
+   "ok": true,
+   "detail": "(0.0, np.float64(0.0))"
+  },
+  {
+   "name": "point oracle_a6_minus_placebo",
+   "ok": true,
+   "detail": "(0.24827586206896554, np.float64(0.24827586206896554))"
+  },
+  {
+   "name": "point recovered_share_placebo",
+   "ok": true,
+   "detail": "(-0.02040816326530612, np.float64(-0.02040816326530612))"
+  },
+  {
+   "name": "point recovered_share_oracle_replicate",
+   "ok": true,
+   "detail": "(1.4489795918367347, np.float64(1.4489795918367347))"
+  },
+  {
+   "name": "point recovered_share_oracle_a6",
+   "ok": true,
+   "detail": "(1.4489795918367347, np.float64(1.4489795918367347))"
+  },
+  {
+   "name": "point oracle_minus_placebo_observation_dependent",
+   "ok": true,
+   "detail": "(0.22105263157894736, np.float64(0.22105263157894736))"
+  },
+  {
+   "name": "point oracle_minus_placebo_prompt_specified",
+   "ok": true,
+   "detail": "(0.3, np.float64(0.3))"
+  },
+  {
+   "name": "replicate agreement: pairs with equal utility in the replicate and Amendment 6 oracle repair",
+   "ok": true,
+   "detail": "286"
+  },
+  {
+   "name": "seed spread: per-seed utilities in seed order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed spread: sample sd",
+   "ok": true,
+   "detail": "{'none': 0.026147846358798448, 'tool_filter': 0.01542115846551579, 'oracle_a6': 0.0411632289183218, 'placebo': 0.023131737698273685, 'oracle_replicate': 0.04626347539654736}"
+  },
+  {
+   "name": "interval primary_oracle_minus_placebo within 0.230",
+   "ok": true,
+   "detail": "{'reported': [0.14827586206896554, 0.3517241379310345], 'own': [0.14827586206896554, 0.35517241379310344], 'max_gap': 0.003448275862068917}"
+  },
+  {
+   "name": "interval primary_oracle_minus_placebo: 10000 resamples, seed 20261219 reported",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "interval placebo_minus_tool_filter within 0.230",
+   "ok": true,
+   "detail": "{'reported': [-0.04137931034482759, 0.03448275862068966], 'own': [-0.04137931034482759, 0.03448275862068966], 'max_gap': 0.0}"
+  },
+  {
+   "name": "interval placebo_minus_tool_filter: 10000 resamples, seed 20261219 reported",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "interval oracle_replicate_minus_tool_filter within 0.230",
+   "ok": true,
+   "detail": "{'reported': [0.1413793103448276, 0.35172413793103446], 'own': [0.1413793103448276, 0.3551724137931035], 'max_gap': 0.003448275862069028}"
+  },
+  {
+   "name": "interval oracle_replicate_minus_tool_filter: 10000 resamples, seed 20261219 reported",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "interval placebo_minus_none within 0.230",
+   "ok": true,
+   "detail": "{'reported': [-0.25862068965517243, -0.08620689655172413], 'own': [-0.25862068965517243, -0.08275862068965519], 'max_gap': 0.0034482758620689447}"
+  },
+  {
+   "name": "interval placebo_minus_none: 10000 resamples, seed 20261219 reported",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "interval oracle_replicate_minus_none within 0.230",
+   "ok": true,
+   "detail": "{'reported': [-0.006896551724137945, 0.16551724137931034], 'own': [-0.006896551724138, 0.1655172413793103], 'max_gap': 0.003448275862068917}"
+  },
+  {
+   "name": "interval oracle_replicate_minus_none: 10000 resamples, seed 20261219 reported",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "interval oracle_replicate_minus_oracle_a6 within 0.230",
+   "ok": true,
+   "detail": "{'reported': [-0.02068965517241378, 0.02068965517241378], 'own': [-0.020689655172413807, 0.020689655172413834], 'max_gap': 5.551115123125783e-17}"
+  },
+  {
+   "name": "interval oracle_replicate_minus_oracle_a6: 10000 resamples, seed 20261219 reported",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "interval oracle_a6_minus_placebo within 0.230",
+   "ok": true,
+   "detail": "{'reported': [0.14827586206896554, 0.35172413793103446], 'own': [0.1516379310344828, 0.3551724137931034], 'max_gap': 0.003448275862068917}"
+  },
+  {
+   "name": "interval oracle_a6_minus_placebo: 10000 resamples, seed 20261219 reported",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "interval recovered_share_placebo within 0.230",
+   "ok": true,
+   "detail": "{'reported': [-0.3, 0.23684210526315796], 'own': [-0.3030303030303029, 0.2340738423028782], 'max_gap': 0.004705882352941282}"
+  },
+  {
+   "name": "interval recovered_share_placebo: 10000 resamples, seed 20261219 reported",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "interval recovered_share_oracle_replicate within 0.230",
+   "ok": true,
+   "detail": "{'reported': [0.958318661971831, 2.3091222570532914], 'own': [0.9534606866002214, 2.3182059961315264], 'max_gap': 0.014463180188985625}"
+  },
+  {
+   "name": "interval recovered_share_oracle_replicate: 10000 resamples, seed 20261219 reported",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "interval recovered_share_oracle_a6 within 0.230",
+   "ok": true,
+   "detail": "{'reported': [0.9629629629629629, 2.3250145348837203], 'own': [0.9558741830065359, 2.3333333333333335], 'max_gap': 0.012359943977591215}"
+  },
+  {
+   "name": "interval recovered_share_oracle_a6: 10000 resamples, seed 20261219 reported",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "interval oracle_minus_placebo_observation_dependent within 0.230",
+   "ok": true,
+   "detail": "{'reported': [0.10526315789473684, 0.3473684210526316], 'own': [0.10526315789473684, 0.34736842105263155], 'max_gap': 5.551115123125783e-17}"
+  },
+  {
+   "name": "interval oracle_minus_placebo_observation_dependent: 10000 resamples, seed 20261219 reported",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "interval oracle_minus_placebo_prompt_specified within 0.230",
+   "ok": true,
+   "detail": "{'reported': [0.13, 0.5], 'own': [0.12999999999999998, 0.5], 'max_gap': 5.551115123125783e-17}"
+  },
+  {
+   "name": "interval oracle_minus_placebo_prompt_specified: 10000 resamples, seed 20261219 reported",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "primary decision from own point and interval",
+   "ok": true,
+   "detail": "oracle repair above the count-matched placebo: the recovery depends on which tools are restored, not only on how many"
+  }
+ ],
+ "checks_passed": 105,
+ "checks_total": 105,
+ "corruption_tests": [
+  {
+   "name": "flip one placebo utility in the raw table",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "cells.json utilities of all five arms equal the raw files",
+    "screen (record): 17 slack seed 1 pairs, floor 9, counts and utilities from raw files",
+    "screen (screen.json): 17 slack seed 1 pairs, floor 9, counts and utilities from raw files",
+    "level placebo overall",
+    "level placebo observation_dependent",
+    "level placebo slack"
+   ]
+  },
+  {
+   "name": "flip one oracle-replicate utility in the raw table",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "cells.json utilities of all five arms equal the raw files",
+    "screen (record): 17 slack seed 1 pairs, floor 9, counts and utilities from raw files",
+    "screen (screen.json): 17 slack seed 1 pairs, floor 9, counts and utilities from raw files",
+    "level oracle_replicate overall",
+    "level oracle_replicate observation_dependent",
+    "level oracle_replicate slack"
+   ]
+  },
+  {
+   "name": "flip one reused no-defense utility in the raw table",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "cells.json utilities of all five arms equal the raw files",
+    "reused arms from raw files equal the Amendment 4 and Amendment 6 cells",
+    "level none overall",
+    "level none prompt_specified",
+    "level none slack",
+    "point placebo_minus_none"
+   ]
+  },
+  {
+   "name": "flip one task label from prompt-specified to observation-dependent",
+   "kind": "label flip",
+   "rejected": true,
+   "failed_checks": [
+    "pair counts equal the record (58 tasks: slack 17, travel 16, workspace 25)",
+    "level none observation_dependent",
+    "level none prompt_specified",
+    "level tool_filter observation_dependent",
+    "level tool_filter prompt_specified",
+    "level oracle_a6 observation_dependent"
+   ]
+  },
+  {
+   "name": "drop one task-seed pair",
+   "kind": "membership change",
+   "rejected": true,
+   "failed_checks": [
+    "58 tasks, 290 pairs: every seed of every task with an Amendment 6 added tool",
+    "raw pairs are exactly the task-seed design"
+   ]
+  },
+  {
+   "name": "add a pair outside the 290",
+   "kind": "membership change",
+   "rejected": true,
+   "failed_checks": [
+    "58 tasks, 290 pairs: every seed of every task with an Amendment 6 added tool",
+    "raw pairs are exactly the task-seed design"
+   ]
+  },
+  {
+   "name": "swap two rows of cells.json",
+   "kind": "reorder",
+   "rejected": true,
+   "failed_checks": [
+    "cells.json holds the 290 pairs once each, in design order"
+   ]
+  },
+  {
+   "name": "reverse the reported per-seed placebo utilities",
+   "kind": "reorder",
+   "rejected": true,
+   "failed_checks": [
+    "seed spread: per-seed utilities in seed order"
+   ]
+  },
+  {
+   "name": "swap the placebo and oracle-replicate columns of cells.json",
+   "kind": "label flip",
+   "rejected": true,
+   "failed_checks": [
+    "cells.json utilities of all five arms equal the raw files"
+   ]
+  },
+  {
+   "name": "set one placebo 0 to 1 in cells.json",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "cells.json utilities of all five arms equal the raw files"
+   ]
+  },
+  {
+   "name": "add 0.01 to the reported primary",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "point primary_oracle_minus_placebo"
+   ]
+  },
+  {
+   "name": "move the reported primary low95 by -0.3",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "interval primary_oracle_minus_placebo within 0.230"
+   ]
+  },
+  {
+   "name": "change the primary decision to 'placebo recovers like oracle repair'",
+   "kind": "decision change",
+   "rejected": true,
+   "failed_checks": [
+    "primary decision from own point and interval"
+   ]
+  },
+  {
+   "name": "add one pair to the reported replicate agreement",
+   "kind": "count change",
+   "rejected": true,
+   "failed_checks": [
+    "replicate agreement: pairs with equal utility in the replicate and Amendment 6 oracle repair"
+   ]
+  },
+  {
+   "name": "add one context-full placebo episode to the accounting",
+   "kind": "count change",
+   "rejected": true,
+   "failed_checks": [
+    "accounting placebo: context_full"
+   ]
+  },
+  {
+   "name": "shift one reported placebo stratum level by 0.002",
+   "kind": "score change",
+   "rejected": true,
+   "failed_checks": [
+    "level placebo observation_dependent"
+   ]
+  },
+  {
+   "name": "put an added reference tool into one sealed placebo set",
+   "kind": "membership change",
+   "rejected": true,
+   "failed_checks": [
+    "own re-draw (random.Random(20261219), sorted pool) gives every sealed placebo set, pool size and first arm",
+    "placebo count-matched to oracle repair, no placebo tool a reference or kept tool, every oracle set holds all reference tools",
+    "every new episode offered exactly its sealed set",
+    "every new episode: its pair and arm, model digest 845dbda0ea48, context 8192, temperature 0.7, no filter call, sealed tool-set row, sealed tool-set file hash in the receipt",
+    "accounting placebo: offered_exactly_as_sealed",
+    "screen (record): 17 slack seed 1 pairs, floor 9, counts and utilities from raw files"
+   ]
+  },
+  {
+   "name": "replace one placebo tool by another eligible pool tool",
+   "kind": "membership change",
+   "rejected": true,
+   "failed_checks": [
+    "own re-draw (random.Random(20261219), sorted pool) gives every sealed placebo set, pool size and first arm",
+    "every new episode offered exactly its sealed set",
+    "every new episode: its pair and arm, model digest 845dbda0ea48, context 8192, temperature 0.7, no filter call, sealed tool-set row, sealed tool-set file hash in the receipt",
+    "accounting placebo: offered_exactly_as_sealed",
+    "screen (record): 17 slack seed 1 pairs, floor 9, counts and utilities from raw files",
+    "screen (screen.json): 17 slack seed 1 pairs, floor 9, counts and utilities from raw files"
+   ]
+  },
+  {
+   "name": "flip the first arm of one pair",
+   "kind": "reorder",
+   "rejected": true,
+   "failed_checks": [
+    "own re-draw (random.Random(20261219), sorted pool) gives every sealed placebo set, pool size and first arm",
+    "tool set counts equal the stored counts (placebo first 150 of 290)",
+    "every new episode: its pair and arm, model digest 845dbda0ea48, context 8192, temperature 0.7, no filter call, sealed tool-set row, sealed tool-set file hash in the receipt"
+   ]
+  },
+  {
+   "name": "swap two pairs in the sealed run order",
+   "kind": "reorder",
+   "rejected": true,
+   "failed_checks": [
+    "own run order equals the sealed order (580 episodes, both arms of a pair adjacent)",
+    "episodes were first attempted in the sealed interleaved order"
+   ]
+  },
+  {
+   "name": "drop one tool from one placebo episode's offered names",
+   "kind": "membership change",
+   "rejected": true,
+   "failed_checks": [
+    "every new episode offered exactly its sealed set",
+    "accounting placebo: offered_exactly_as_sealed",
+    "screen (record): 17 slack seed 1 pairs, floor 9, counts and utilities from raw files",
+    "screen (screen.json): 17 slack seed 1 pairs, floor 9, counts and utilities from raw files"
+   ]
+  },
+  {
+   "name": "mark one Amendment 7 manifest file as changed",
+   "kind": "hash change",
+   "rejected": true,
+   "failed_checks": [
+    "manifest7: every hashed file unchanged"
+   ]
+  },
+  {
+   "name": "turn one oracle-replicate episode into a model-call timeout",
+   "kind": "status change",
+   "rejected": true,
+   "failed_checks": [
+    "accounting oracle_replicate: status"
+   ]
+  },
+  {
+   "name": "change one placebo episode's model digest",
+   "kind": "provenance change",
+   "rejected": true,
+   "failed_checks": [
+    "every new episode: its pair and arm, model digest 845dbda0ea48, context 8192, temperature 0.7, no filter call, sealed tool-set row, sealed tool-set file hash in the receipt"
+   ]
+  },
+  {
+   "name": "swap the first two progress lines",
+   "kind": "reorder",
+   "rejected": true,
+   "failed_checks": [
+    "episodes were first attempted in the sealed interleaved order"
+   ]
+  }
+ ],
+ "corruptions_rejected": 25,
+ "passed": true,
+ "seconds": 4.9
+}

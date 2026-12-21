@@ -1,0 +1,4 @@
+{"infrastructure_only": 14, "primary_within_suite_D": {"zero": {"value": 0.2889, "low95": 0.0901, "high95": 0.4685, "decision": "superiority: prompt-specified stratum loses more"}, "drop": {"value": 0.2843, "low95": 0.0851, "high95": 0.465, "decision": "superiority: prompt-specified stratum loses more"}}}
+real 6.49
+user 5.16
+sys 0.60

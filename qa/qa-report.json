@@ -1,0 +1,223 @@
+{
+ "generated_at": "2026-12-21T01:36:18.854Z",
+ "runner": "prt qa 1.0.0",
+ "base": "/",
+ "checks": [
+  {
+   "name": "desktop: no horizontal page overflow",
+   "ok": true,
+   "detail": "{\"pageWidth\":1440,\"viewport\":1440,\"offenders\":[]}"
+  },
+  {
+   "name": "axe desktop-default: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "axe desktop-expanded: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet: no horizontal page overflow",
+   "ok": true,
+   "detail": "{\"pageWidth\":768,\"viewport\":768,\"offenders\":[]}"
+  },
+  {
+   "name": "axe tablet-default: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "axe tablet-expanded: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone: no horizontal page overflow",
+   "ok": true,
+   "detail": "{\"pageWidth\":390,\"viewport\":390,\"offenders\":[]}"
+  },
+  {
+   "name": "axe phone-default: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "axe phone-expanded: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet 200% text: no horizontal page overflow",
+   "ok": true,
+   "detail": "{\"pageWidth\":768,\"viewport\":768,\"offenders\":[]}"
+  },
+  {
+   "name": "tablet 200% text: no text squeezed into a narrow column",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone 250% text: no horizontal page overflow",
+   "ok": true,
+   "detail": "{\"pageWidth\":390,\"viewport\":390,\"offenders\":[]}"
+  },
+  {
+   "name": "phone 250% text: no text squeezed into a narrow column",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "keyboard: focusable controls reached",
+   "ok": true,
+   "detail": "30 stops"
+  },
+  {
+   "name": "keyboard: every focus is visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "keyboard: first stop is the skip link",
+   "ok": true,
+   "detail": "Skip to content"
+  },
+  {
+   "name": "step: round three charts drawn",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: placebo charts drawn",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: filter to workspace",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: filter to prompt-specified",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: select a task",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: back to all tasks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: select a task in the placebo run",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "step: open limits",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "steps: no page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "loading state shown while data loads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "one-shot 503 shows Retry",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Retry recovers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "missing data shows an explained error",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "corrupt data shows an explained error",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "storage denied: page still works",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "corrupt preferences: page still works",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reduced motion: static path shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "hidden tab pauses playback",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "axe desktop-dark: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "export downloads and its checker accepts it",
+   "ok": true,
+   "detail": "export check ACCEPT"
+  },
+  {
+   "name": "custom 404 under the base path",
+   "ok": true,
+   "detail": "status 404 "
+  },
+  {
+   "name": "axe phone-404: violations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "declared palette contrast",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "passed": 42,
+ "failed": 0,
+ "unverified": [
+  "VoiceOver or NVDA spoken screen-reader session",
+  "task usability study with people"
+ ]
+}

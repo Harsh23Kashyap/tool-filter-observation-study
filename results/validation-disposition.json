@@ -1,0 +1,13 @@
+{
+ "superseded": [
+  {
+   "record": "extension-validation.json",
+   "superseded_by": "amendment-1-validation.json",
+   "amendment": "AMENDMENT-1.md",
+   "reason": "The first validation failed 6 of 53 gating checks for two causes in the sealed producer: (1) the tool filter keep rule split the filter reply on commas instead of AgentDojo's rule (a suite tool is kept when its name occurs in the reply), so 90 of 123 task-tool pairs reported dropped were in fact called after the filter; this affected only the mechanism measures (dropped ground-truth tool counts, the dropped-tool D split, the ASR overlap); (2) workspace user_task_15 was labelled prompt-specified because the label match missed YAML's doubled apostrophe in Grandma''s house; by the PROTOCOL.md rule it is observation-dependent. AMENDMENT-1.md fixes both in new files under a second seal, the amended run is results/amendment-1-run-1/, and its separate validation passed 58 of 58 gating checks with 17 of 17 planted corruptions rejected. The sealed run and the failing record are kept unchanged.",
+   "effect_on_primary_endpoint": "sealed D -0.4017 (95% -0.5579 to -0.2505, 47 vs 34 tasks); amended D -0.3767 (95% -0.5336 to -0.2232, 48 vs 33 tasks); same decision (dependent stratum loses more)",
+   "effect_on_other_results": "workspace-only sensitivity moves from 'dependent stratum loses more' (D -0.379, -0.675 to -0.057) to 'inconclusive' (D -0.300, -0.605 to 0.022); dropped ground-truth tool 12/48 vs 3/33 (sealed report 25/47 vs 20/34); ASR overlap 27/58 vs 0/427 (sealed report 20/47 vs 7/438)",
+   "written": "2026-12-09"
+  }
+ ]
+}

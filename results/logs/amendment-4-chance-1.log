@@ -1,0 +1,15 @@
+{
+ "label": "authored diagnostic, written after the Amendment 4 result was known",
+ "estimand": "within-suite D, weights n_dep n_ps / n, task means over seeds 1 to 5",
+ "tasks": 81,
+ "dependent": 48,
+ "prompt_specified": 33,
+ "observed_D": 0.107588767695521,
+ "permutations": 10000,
+ "seed": 4244,
+ "null_low95": -0.18482246460895796,
+ "null_high95": 0.1660710141564168,
+ "null_mean": -0.0015313065676491081,
+ "two_sided_p": 0.21927807219278073,
+ "distinct_null_values": 33
+}

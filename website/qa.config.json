@@ -1,0 +1,209 @@
+{
+  "base": "/",
+  "readySelector": "#main[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": [
+    "tool-filter-study-prefs"
+  ],
+  "steps": [
+    {
+      "name": "round three charts drawn",
+      "actions": [],
+      "expect": [
+        {
+          "visible": "[data-slot=sensitivity] svg"
+        },
+        {
+          "visible": "[data-slot=omission] svg"
+        }
+      ]
+    },
+    {
+      "name": "placebo charts drawn",
+      "actions": [],
+      "expect": [
+        {
+          "visible": "[data-slot=placebo] svg"
+        },
+        {
+          "visible": "[data-slot=placebo-ladder] svg"
+        },
+        {
+          "visible": "[data-slot=placebo-checks] svg"
+        },
+        {
+          "text": [
+            "#top .float-card",
+            "Count-matched placebo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "filter to workspace",
+      "actions": [
+        {
+          "click": "[data-suite=workspace]"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#inspector .picker .label",
+            "40 of 97 tasks"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "filter to prompt-specified",
+      "actions": [
+        {
+          "click": "[data-type=spec]"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#inspector .picker .label",
+            "30 of 97 tasks"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "select a task",
+      "actions": [
+        {
+          "select": [
+            "#task-select",
+            "workspace/user_task_0"
+          ]
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#case h3",
+            "workspace user task 0"
+          ]
+        },
+        {
+          "text": [
+            "#case .plan-line",
+            "never changed"
+          ]
+        },
+        {
+          "text": [
+            "#case-local",
+            "Oracle repair, seeds solved"
+          ]
+        },
+        {
+          "text": [
+            "#case",
+            "Content walk: 2,740 string, number and date perturbations"
+          ]
+        },
+        {
+          "text": [
+            "#case-local",
+            "placebo was not run on this task"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "back to all tasks",
+      "actions": [
+        {
+          "click": "[data-suite=banking]"
+        },
+        {
+          "click": "[data-type=all]"
+        },
+        {
+          "click": "[data-suite=all]"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#inspector .picker .label",
+            "97 of 97 tasks"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "select a task in the placebo run",
+      "actions": [
+        {
+          "select": [
+            "#task-select",
+            "workspace/user_task_13"
+          ]
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#case h3",
+            "workspace user task 13"
+          ]
+        },
+        {
+          "text": [
+            "#case-local",
+            "Count-matched placebo, seeds solved"
+          ]
+        },
+        {
+          "text": [
+            "#case-local",
+            "Oracle-repair replicate, seeds solved"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "open limits",
+      "actions": [
+        {
+          "click": "#notes details:nth-of-type(2) summary"
+        }
+      ],
+      "expect": [
+        {
+          "visible": "#notes details[open] p"
+        }
+      ]
+    }
+  ],
+  "motion": {
+    "reducedExpect": [
+      {
+        "hidden": "#play"
+      }
+    ],
+    "play": "#play",
+    "pausedExpect": [
+      {
+        "text": [
+          "#playstate",
+          "paused"
+        ]
+      }
+    ]
+  },
+  "export": {
+    "trigger": "#export",
+    "checker": "python3 website/tools/check_export.py {file}"
+  },
+  "colorSchemes": [
+    "dark"
+  ],
+  "minTabStops": 8
+}

@@ -1,0 +1,172 @@
+{
+ "pairs": [
+  {
+   "name": "light ink on paper",
+   "fg": "#131411",
+   "bg": "#fafaf9",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on paper",
+   "fg": "#5a5c56",
+   "bg": "#fafaf9",
+   "kind": "text"
+  },
+  {
+   "name": "light lake marks on paper",
+   "fg": "#206598",
+   "bg": "#fafaf9",
+   "kind": "ui"
+  },
+  {
+   "name": "light moss marks on paper",
+   "fg": "#2b713f",
+   "bg": "#fafaf9",
+   "kind": "ui"
+  },
+  {
+   "name": "light accent ring and thread on paper",
+   "fg": "#b8812e",
+   "bg": "#fafaf9",
+   "kind": "ui"
+  },
+  {
+   "name": "light rules and button border on paper",
+   "fg": "#787a74",
+   "bg": "#fafaf9",
+   "kind": "ui"
+  },
+  {
+   "name": "light ink on leaf",
+   "fg": "#131411",
+   "bg": "#f3f4f1",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on leaf",
+   "fg": "#5a5c56",
+   "bg": "#f3f4f1",
+   "kind": "text"
+  },
+  {
+   "name": "light lake marks on leaf",
+   "fg": "#206598",
+   "bg": "#f3f4f1",
+   "kind": "ui"
+  },
+  {
+   "name": "light moss marks on leaf",
+   "fg": "#2b713f",
+   "bg": "#f3f4f1",
+   "kind": "ui"
+  },
+  {
+   "name": "light accent ring and thread on leaf",
+   "fg": "#b8812e",
+   "bg": "#f3f4f1",
+   "kind": "ui"
+  },
+  {
+   "name": "light rules and button border on leaf",
+   "fg": "#787a74",
+   "bg": "#f3f4f1",
+   "kind": "ui"
+  },
+  {
+   "name": "light primary button label",
+   "fg": "#131411",
+   "bg": "#b8812e",
+   "kind": "text"
+  },
+  {
+   "name": "light pressed segment label",
+   "fg": "#fafaf9",
+   "bg": "#131411",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink on paper",
+   "fg": "#fafaf9",
+   "bg": "#131411",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on paper",
+   "fg": "#a4a5a0",
+   "bg": "#131411",
+   "kind": "text"
+  },
+  {
+   "name": "dark lake marks on paper",
+   "fg": "#72b2e7",
+   "bg": "#131411",
+   "kind": "ui"
+  },
+  {
+   "name": "dark moss marks on paper",
+   "fg": "#7bbd89",
+   "bg": "#131411",
+   "kind": "ui"
+  },
+  {
+   "name": "dark accent ring and thread on paper",
+   "fg": "#d09f5d",
+   "bg": "#131411",
+   "kind": "ui"
+  },
+  {
+   "name": "dark rules and button border on paper",
+   "fg": "#787a74",
+   "bg": "#131411",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on leaf",
+   "fg": "#fafaf9",
+   "bg": "#20211d",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on leaf",
+   "fg": "#a4a5a0",
+   "bg": "#20211d",
+   "kind": "text"
+  },
+  {
+   "name": "dark lake marks on leaf",
+   "fg": "#72b2e7",
+   "bg": "#20211d",
+   "kind": "ui"
+  },
+  {
+   "name": "dark moss marks on leaf",
+   "fg": "#7bbd89",
+   "bg": "#20211d",
+   "kind": "ui"
+  },
+  {
+   "name": "dark accent ring and thread on leaf",
+   "fg": "#d09f5d",
+   "bg": "#20211d",
+   "kind": "ui"
+  },
+  {
+   "name": "dark rules and button border on leaf",
+   "fg": "#787a74",
+   "bg": "#20211d",
+   "kind": "ui"
+  },
+  {
+   "name": "dark primary button label",
+   "fg": "#131411",
+   "bg": "#d09f5d",
+   "kind": "text"
+  },
+  {
+   "name": "dark pressed segment label",
+   "fg": "#131411",
+   "bg": "#fafaf9",
+   "kind": "text"
+  }
+ ]
+}

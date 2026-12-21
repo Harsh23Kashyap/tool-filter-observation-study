@@ -1,0 +1,11 @@
+{
+ "label": "localhost lab result, not hosted PageSpeed",
+ "scores": {
+  "performance": 100,
+  "accessibility": 100,
+  "best-practices": 100,
+  "seo": 66,
+  "agentic-browsing": 100
+ },
+ "cls": 0.007946387356623764
+}

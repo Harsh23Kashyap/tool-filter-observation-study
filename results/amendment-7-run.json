@@ -1,0 +1,25 @@
+{
+ "ran": true,
+ "label": "AMENDMENT-7.md (count-matched placebo arm interleaved with a fresh oracle-repair replicate on the 290 pairs)",
+ "command": "cd ../../toolkit && PRT_SHARED_MODEL=1 PRT_HEAVY_GB=6 python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/run_amendment_7.py drive . amendment-7-run-1",
+ "analysis_command": "environment/.venv/bin/python -B scripts/analyze_amendment_7.py <pkg> amendment-7-run-1 amendment-7-analysis-1",
+ "started": "2026-12-13T21:21:00+0530",
+ "finished": "2026-12-14T03:44:32+0530",
+ "exit_code": 0,
+ "failure_kept": false,
+ "analysis_started": "2026-12-14T03:44:32+0530",
+ "analysis_finished": "2026-12-14T03:44:39+0530",
+ "analysis_exit_code": 0,
+ "outputs": [
+  "results/amendment-7-run-1/episodes/",
+  "results/amendment-7-run-1/progress.jsonl",
+  "results/logs/amendment-7-run-1.log",
+  "results/amendment-7-run-1/screen.json",
+  "results/amendment-7-analysis-1/amendment-7.json",
+  "results/amendment-7-analysis-1/cells.json",
+  "results/logs/amendment-7-analysis-1.log"
+ ],
+ "receipts": 580,
+ "reused_arms": "results/amendment-4-analysis-1/cells.json and results/amendment-6-analysis-1/cells.json (hashes in results/amendment-7-reuse-manifest.json)",
+ "seal": "results/freeze-amendment-7.json"
+}

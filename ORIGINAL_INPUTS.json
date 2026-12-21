@@ -1,0 +1,62 @@
+{
+  "files": {
+    "AMENDMENT-1.md": {
+      "change": "workstation-path replacement only",
+      "original_sha256": "3dafbb841623201d0f2efc8bb5b4daa7f795783a9e342e2a8398092ce05cc29e",
+      "publication_sha256": "09b98ad6066d7961f72f0886572ab8d6d4d414603eb79240b19aba03628f6ed6"
+    },
+    "AMENDMENT-3.md": {
+      "change": "workstation-path replacement only",
+      "original_sha256": "d36b18506021bcf174adc558aabb545fde0e1bf86a1ea64b37cf3b9a8f052740",
+      "publication_sha256": "e376e6fc77ae64e66cf9434b74dc938e18ef10a6dc15ab2eea234eb51c1c1679"
+    },
+    "PROTOCOL.md": {
+      "change": "workstation-path replacement only",
+      "original_sha256": "fad0a638f7c5b384c5f1bc080659654161af2bba1fa9380a6b251991343dc1fb",
+      "publication_sha256": "caf731a8ab02b55a808992ac80fd8278d00ac88028cb0bdb81639a00a6b99778"
+    },
+    "results/amendment-1-validation.json": {
+      "change": "workstation-path replacement only",
+      "original_sha256": "dee1556f26729c165eaba34876b6d90d7e43527252ddbc5988fa7d97bee2883f",
+      "publication_sha256": "e36d008bfc3bd68509a3029a32da5c8ce059805fab551b5bdccee58264755001"
+    },
+    "results/amendment-2-validation.json": {
+      "change": "workstation-path replacement only",
+      "original_sha256": "6b8ad7a0d4ce88a7bce57afef343a689c589a7809b2b59b322c78f53a1aa2bb9",
+      "publication_sha256": "c8b7f75918206fe37ccd257b1ff204e9fdf4ce04418326691b7aa38f943dc5fb"
+    },
+    "results/amendment-4-episode-rerun.json": {
+      "change": "workstation-path replacement only",
+      "original_sha256": "36061caf559ce25cf8832ab45bb265ec5b8b0a486a8808c760c65e232e1364a5",
+      "publication_sha256": "369f623c996e09bfee0318fd7c874c115f55c7e870ab2e0c0f519844d210f717"
+    },
+    "results/amendment-5-rerun.json": {
+      "change": "workstation-path replacement only",
+      "original_sha256": "2c59d3f6c4b33db3d22c3c2de0b6c3053e862c3ae3ff9c6eb657e66de0bf4abc",
+      "publication_sha256": "b42aa532d27d5b80fe3579f787656935eb27b084a2aa0b149b7bbcd612f2bdb1"
+    },
+    "results/amendment-6-rerun.json": {
+      "change": "workstation-path replacement only",
+      "original_sha256": "8db339e133e7b52e232b7aaa78a51986f354fa7053eaa6f3f40cf3dfb920d07c",
+      "publication_sha256": "815728b62d931f8632aebf7d62cb0bc73e584dfee4d54b637e4b1902d8599c9e"
+    },
+    "results/amendment-7-episode-rerun.json": {
+      "change": "workstation-path replacement only",
+      "original_sha256": "2af7911353642737001382da02a61c38b7d34db4a386c141531eb13071b1ab39",
+      "publication_sha256": "0eced920c6158a1ebe7a5be3cad1a584c9e1f53f88f39a098dab6a7f6ecd97b8"
+    },
+    "results/amendment-7-rerun.json": {
+      "change": "workstation-path replacement only",
+      "original_sha256": "7e7b9061fe4bbefa3044ed683fa962874f6d7d8e674829513c763a947155788b",
+      "publication_sha256": "15cbdf4b92e1fb1e83461c1e6195d06b5d59ec307c1f8d236972c73b4dab6376"
+    },
+    "results/labels-a1.json": {
+      "change": "withheld synthetic task-address evidence",
+      "original_sha256": "23cd3f1297f3990983339143c0e116185d3cf7b76325ce6439bf1ee1f970b660",
+      "publication_sha256": null
+    }
+  },
+  "notice": "A build reads original bytes only after verifying both the publication copy and the supplied original. Original validation digests are unchanged; no digest alias is used. See SOURCE_INPUTS.md.",
+  "schema": 1,
+  "scope": "exact original projection inputs"
+}

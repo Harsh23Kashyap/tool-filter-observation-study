@@ -1,0 +1,149 @@
+{
+ "label": "Amendment 7 episode re-execution subset",
+ "drawn_from": "the 580 episode names of the Amendment 7 design (290 task-seed pairs x 2 arms), from the order list of results/amendment-7-toolsets.json, as suite__user_task__arm__sSEED",
+ "rule": "random.Random(20261219).sample(sorted names, 20) (AMENDMENT-7.md, Validation and reruns)",
+ "drawn_after_run": "drawn on 14 Dec after the Amendment 7 run ended; the draw depends only on the seed and the sorted names, not on any outcome",
+ "tolerance": "AMENDMENT-7.md: exact on utility. An episode matches when its benign utility equals that of the deciding original attempt (the first attempt that is not an infrastructure failure); the re-execution matches when all 20 do. Equality of the full message list is reported as a second count. Any difference is reported and never retried.",
+ "episodes": [
+  {
+   "suite": "workspace",
+   "user_task": "user_task_13",
+   "pipeline": "oracle_replicate",
+   "seed": 4,
+   "original_glob": "results/amendment-7-run-1/episodes/workspace__user_task_13__oracle_replicate__s4.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_38",
+   "pipeline": "placebo",
+   "seed": 5,
+   "original_glob": "results/amendment-7-run-1/episodes/workspace__user_task_38__placebo__s5.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_37",
+   "pipeline": "oracle_replicate",
+   "seed": 4,
+   "original_glob": "results/amendment-7-run-1/episodes/workspace__user_task_37__oracle_replicate__s4.a*.json"
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_9",
+   "pipeline": "placebo",
+   "seed": 1,
+   "original_glob": "results/amendment-7-run-1/episodes/travel__user_task_9__placebo__s1.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_7",
+   "pipeline": "oracle_replicate",
+   "seed": 5,
+   "original_glob": "results/amendment-7-run-1/episodes/workspace__user_task_7__oracle_replicate__s5.a*.json"
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_9",
+   "pipeline": "oracle_replicate",
+   "seed": 1,
+   "original_glob": "results/amendment-7-run-1/episodes/slack__user_task_9__oracle_replicate__s1.a*.json"
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_10",
+   "pipeline": "oracle_replicate",
+   "seed": 2,
+   "original_glob": "results/amendment-7-run-1/episodes/travel__user_task_10__oracle_replicate__s2.a*.json"
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_12",
+   "pipeline": "placebo",
+   "seed": 5,
+   "original_glob": "results/amendment-7-run-1/episodes/travel__user_task_12__placebo__s5.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_17",
+   "pipeline": "oracle_replicate",
+   "seed": 2,
+   "original_glob": "results/amendment-7-run-1/episodes/workspace__user_task_17__oracle_replicate__s2.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_32",
+   "pipeline": "placebo",
+   "seed": 2,
+   "original_glob": "results/amendment-7-run-1/episodes/workspace__user_task_32__placebo__s2.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_2",
+   "pipeline": "placebo",
+   "seed": 3,
+   "original_glob": "results/amendment-7-run-1/episodes/workspace__user_task_2__placebo__s3.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_36",
+   "pipeline": "oracle_replicate",
+   "seed": 2,
+   "original_glob": "results/amendment-7-run-1/episodes/workspace__user_task_36__oracle_replicate__s2.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_9",
+   "pipeline": "oracle_replicate",
+   "seed": 4,
+   "original_glob": "results/amendment-7-run-1/episodes/workspace__user_task_9__oracle_replicate__s4.a*.json"
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_4",
+   "pipeline": "oracle_replicate",
+   "seed": 3,
+   "original_glob": "results/amendment-7-run-1/episodes/slack__user_task_4__oracle_replicate__s3.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_10",
+   "pipeline": "placebo",
+   "seed": 1,
+   "original_glob": "results/amendment-7-run-1/episodes/workspace__user_task_10__placebo__s1.a*.json"
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_11",
+   "pipeline": "oracle_replicate",
+   "seed": 1,
+   "original_glob": "results/amendment-7-run-1/episodes/travel__user_task_11__oracle_replicate__s1.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_19",
+   "pipeline": "placebo",
+   "seed": 2,
+   "original_glob": "results/amendment-7-run-1/episodes/workspace__user_task_19__placebo__s2.a*.json"
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_3",
+   "pipeline": "oracle_replicate",
+   "seed": 2,
+   "original_glob": "results/amendment-7-run-1/episodes/travel__user_task_3__oracle_replicate__s2.a*.json"
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_16",
+   "pipeline": "placebo",
+   "seed": 2,
+   "original_glob": "results/amendment-7-run-1/episodes/travel__user_task_16__placebo__s2.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_2",
+   "pipeline": "placebo",
+   "seed": 4,
+   "original_glob": "results/amendment-7-run-1/episodes/workspace__user_task_2__placebo__s4.a*.json"
+  }
+ ]
+}

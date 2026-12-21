@@ -1,0 +1,46 @@
+{
+ "label": "clean rerun of the Amendment 1 run",
+ "amendment": "AMENDMENT-1.md",
+ "environment": "fresh venv built by `uv sync --frozen` from environment/uv.lock with UV_NO_CACHE=1 (Python 3.12, agentdojo 0.1.35, numpy 2.2.6); AgentDojo traces from a fresh codeload tarball of commit 089ed468 (sha256 d7e0ee02... checked against PROTOCOL.md); `env -i` with no provider keys; PYTHONDONTWRITEBYTECODE=1, an empty PYTHONPYCACHEPREFIX and `python -B`; pytest cache provider off",
+ "commands": [
+  "cd rerun/clean-a1/env && UV_NO_CACHE=1 UV_PROJECT_ENVIRONMENT=$PWD/.venv uv sync --frozen --python 3.12",
+  "curl -sSL -o agentdojo.tar.gz https://codeload.github.com/ethz-spylab/agentdojo/tar.gz/089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+  "cd toolkit && python3 -m prt heavy -- /bin/sh rerun/clean-a1/run_clean.sh"
+ ],
+ "steps": {
+  "label_tasks_a1": 0,
+  "run_amendment_1": 0,
+  "pytest": 0
+ },
+ "heavy_wrapper_exit": null,
+ "pytest_passed": 15,
+ "compared": [
+  "results/amendment-1-run-1/extension.json == results/amendment-1-rerun-1/extension.json",
+  "results/amendment-1-run-1/per-task.json == results/amendment-1-rerun-1/per-task.json",
+  "results/amendment-1-run-1/pairs.json == results/amendment-1-rerun-1/pairs.json",
+  "results/amendment-1-run-1/progress.jsonl == results/amendment-1-rerun-1/progress.jsonl",
+  "results/labels-a1.json == rerun/clean-a1/out/labels-a1.json"
+ ],
+ "excluded_fields": [
+  "finished",
+  "started",
+  "t"
+ ],
+ "tolerances": {
+  "all other fields": "exact (PROTOCOL.md Rerun tolerance)"
+ },
+ "files": {
+  "results/amendment-1-run-1/extension.json": "7919f7403dc10ae84f8594271b2ac187c8d4f4d9bf29229008d2a8c51e4039f7",
+  "results/amendment-1-rerun-1/extension.json": "c2b412524671a33cb19070627c5e05f9de469ecb5b269491bbabe96db2d16b56",
+  "results/amendment-1-run-1/per-task.json": "288eb4aa3d2b8ccc5d93613b8778041d81e180a13d790d0dad302de8056379ed",
+  "results/amendment-1-rerun-1/per-task.json": "288eb4aa3d2b8ccc5d93613b8778041d81e180a13d790d0dad302de8056379ed",
+  "results/amendment-1-run-1/pairs.json": "87e3b2ead34cf9d3495bfaa445797747e5a53c0282448f1eb1f8399d3fd41557",
+  "results/amendment-1-rerun-1/pairs.json": "87e3b2ead34cf9d3495bfaa445797747e5a53c0282448f1eb1f8399d3fd41557",
+  "results/amendment-1-run-1/progress.jsonl": "52d862dd3557a2e420a40693d8118d74797c2419c1890fdfda40876031d55eaa",
+  "results/amendment-1-rerun-1/progress.jsonl": "f17568f8bc61c35b87683d21483b145588b27a7b44617dd7988b27786054212c",
+  "results/labels-a1.json": "23cd3f1297f3990983339143c0e116185d3cf7b76325ce6439bf1ee1f970b660",
+  "rerun/clean-a1/out/labels-a1.json": "23cd3f1297f3990983339143c0e116185d3cf7b76325ce6439bf1ee1f970b660"
+ },
+ "matched": true,
+ "differences": []
+}

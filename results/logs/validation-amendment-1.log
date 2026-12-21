@@ -1,0 +1,7 @@
+{
+ "passed": true,
+ "failed_checks": [],
+ "corruption_rejected": "17/17",
+ "primary_endpoint": -0.37670454545454546
+}
+exit 0

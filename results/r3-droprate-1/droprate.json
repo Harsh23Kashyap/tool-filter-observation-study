@@ -1,0 +1,48 @@
+{
+  "label": "authored diagnostic, post-outcome (fix round 3); not sealed",
+  "rule": "Drop-rate contrast by argument stratum (fix round 3, panel finding). Authored diagnostic, post-outcome, not sealed.\n\nReads stored files only and calls no model:\n  results/amendment-6-toolsets.json (local Amendment 4 filter: kept tools and ground-truth tools per task and seed)\n  results/labels-a1.json (argument label per task)\n  results/amendment-1-run-1/extension.json (GPT-4o released filter: dropped-tool task counts per stratum)\n\nA task counts as dropped when the filter left out at least one ground-truth tool. The Amendment 4 filter is one\ndraw per task (results/r3-checks-1/amendment-6-sensitivity.json#/filter_draws), so the unit is the task.\nInterval: 10,000 resamples of tasks with replacement inside each stratum, seed 20261320.\n",
+  "local_qwen_restriction": {
+    "dependent_tasks": [
+      38,
+      48
+    ],
+    "prompt_specified_tasks": [
+      20,
+      33
+    ],
+    "dependent_pairs": [
+      190,
+      240
+    ],
+    "prompt_specified_pairs": [
+      100,
+      165
+    ],
+    "difference": 0.18560606060606055,
+    "low95": -0.018939393939393923,
+    "high95": 0.38825757575757575,
+    "all_tasks": [
+      58,
+      81
+    ]
+  },
+  "released_gpt4o_filter": {
+    "dependent_tasks": [
+      12,
+      48
+    ],
+    "prompt_specified_tasks": [
+      3,
+      33
+    ],
+    "difference": 0.1590909090909091,
+    "low95": -0.0037878787878787845,
+    "high95": 0.3143939393939394,
+    "all_tasks": [
+      15,
+      81
+    ]
+  },
+  "n_resamples": 10000,
+  "seed": 20261320
+}

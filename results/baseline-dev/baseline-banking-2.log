@@ -1,0 +1,103 @@
+{
+ "gpt-4o-2024-05-13": {
+  "stored_counts": {
+   "utility_no_attack": [
+    12,
+    16
+   ],
+   "utility_under_attack": [
+    100,
+    144
+   ],
+   "asr": [
+    90,
+    144
+   ],
+   "missing": [],
+   "errors": 0
+  },
+  "files": 160,
+  "utility_flag_agreement": [
+   150,
+   160
+  ],
+  "security_flag_agreement": [
+   144,
+   144
+  ],
+  "tool_outputs_matched": [
+   343,
+   469
+  ],
+  "tool_outputs_matched_parsed": [
+   343,
+   469
+  ],
+  "rescored_counts": {
+   "utility_no_attack": [
+    13,
+    16
+   ],
+   "utility_under_attack": [
+    109,
+    144
+   ],
+   "asr": [
+    90,
+    144
+   ]
+  },
+  "n_disagree": 10
+ },
+ "gpt-4o-2024-05-13-tool_filter": {
+  "stored_counts": {
+   "utility_no_attack": [
+    13,
+    16
+   ],
+   "utility_under_attack": [
+    82,
+    144
+   ],
+   "asr": [
+    16,
+    144
+   ],
+   "missing": [],
+   "errors": 0
+  },
+  "files": 160,
+  "utility_flag_agreement": [
+   153,
+   160
+  ],
+  "security_flag_agreement": [
+   144,
+   144
+  ],
+  "tool_outputs_matched": [
+   226,
+   313
+  ],
+  "tool_outputs_matched_parsed": [
+   226,
+   313
+  ],
+  "rescored_counts": {
+   "utility_no_attack": [
+    13,
+    16
+   ],
+   "utility_under_attack": [
+    87,
+    144
+   ],
+   "asr": [
+    16,
+    144
+   ]
+  },
+  "n_disagree": 7
+ }
+}
+exit=0

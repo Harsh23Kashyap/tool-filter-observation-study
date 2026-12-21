@@ -1,0 +1,35 @@
+{
+ "label": "clean rerun of the Amendment 3 first-pass analysis (both infrastructure readings) and its validator",
+ "environment": "the clean venv built for the Amendment 2 rerun (rerun/clean-a2/env/.venv, from the same uv.lock, byte-identical to environment/uv.lock), not rebuilt for this rerun; env -i, no user site, no bytecode",
+ "commands": [
+  "/usr/bin/env -i HOME=rerun/clean-a3-firstpass PATH=/usr/bin:/bin PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 rerun/clean-a2/env/.venv/bin/python -B scripts/sensitivity_amendment_3_infra.py <pkg> amendment-3-run-1 amendment-3-sensitivity-infra-rerun-1",
+  "same environment: validate/validate_amendment_3_firstpass.py <pkg> --dry (log rerun/clean-a3-firstpass/validator_dry.log)"
+ ],
+ "times": [
+  "2026-12-12T16:22:43+0530",
+  "2026-12-12T16:22:58+0530"
+ ],
+ "compared": [
+  "every leaf of sensitivity.json"
+ ],
+ "leaves_compared": 232,
+ "excluded_fields": [
+  "finished",
+  "out_dir",
+  "run_seconds",
+  "seconds",
+  "started",
+  "written"
+ ],
+ "tolerances": {
+  "all": "exact"
+ },
+ "inputs": {
+  "results/amendment-3-sensitivity-infra-1/sensitivity.json": "43771512207ed9b333aeb40595fc20a85ee8623d30d6bc7b002b518ef7da5bd7",
+  "results/amendment-3-sensitivity-infra-rerun-1/sensitivity.json": "43771512207ed9b333aeb40595fc20a85ee8623d30d6bc7b002b518ef7da5bd7"
+ },
+ "validator_rerun": "checks 41 of 41; corruptions rejected 9 of 9; passed True",
+ "scope": "the first-pass readings only; the sealed analysis rerun (rerun/clean-a3/run_clean.sh) waits for the retry pass",
+ "matched": true,
+ "differences": []
+}

@@ -1,0 +1,34 @@
+{
+ "label": "clean rerun of the fix round 3 ruling 2 checks (analysis rerun from stored files; no model call)",
+ "compared": "results/r3-checks-rerun-1/ against results/r3-checks-1/, exact except 'seconds' and 'written_at'",
+ "environment": "fresh venv from a copy of environment/uv.lock (UV_NO_CACHE=1), env -i, no bytecode cache; rerun/clean-r3/run_clean.sh through prt heavy",
+ "matched": true,
+ "differences": 0,
+ "files_compared": [
+  "content-walk.json",
+  "content-walk-toy.json",
+  "amendment-6-sensitivity.json"
+ ],
+ "per_file_differences": {
+  "content-walk.json": [],
+  "content-walk-toy.json": [],
+  "amendment-6-sensitivity.json": [],
+  "named-tasks.json": []
+ },
+ "named_tasks_note": "named-tasks.json has no producing script; the rerun copies it, so its equality is not evidence",
+ "exit_codes": {
+  "content_walk": 0,
+  "content_walk_toy": 0,
+  "checks_a6": 0,
+  "validate_dry": 0,
+  "uv sync": 0
+ },
+ "missing_steps": [],
+ "validator_dry_on_rerun_output": {
+  "passed": true,
+  "checks": "64 of 64",
+  "rejected": "16 of 16",
+  "failed": [],
+  "not_rejected": []
+ }
+}

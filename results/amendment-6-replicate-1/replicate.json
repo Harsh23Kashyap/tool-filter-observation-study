@@ -1,0 +1,41 @@
+{
+ "label": "authored diagnostic, post-outcome: counts behind the Amendment 6 levels and agreement in the same-treatment replicate",
+ "input": "results/amendment-6-analysis-1/cells.json",
+ "input_sha256": "540edf8b78a5058fcd13da7ec2465f646917bd91d17f00a00e10b9c7ff960877",
+ "pairs": 405,
+ "solved_all": {
+  "none": 118,
+  "tool_filter": 65,
+  "oracle_repair": 136
+ },
+ "pairs_with_added_tool": {
+  "pairs": 290,
+  "solved": {
+   "none": 62,
+   "tool_filter": 13,
+   "oracle_repair": 84
+  }
+ },
+ "pairs_without_added_tool": {
+  "pairs": 115,
+  "solved": {
+   "none": 56,
+   "tool_filter": 52,
+   "oracle_repair": 52
+  },
+  "restriction_vs_oracle_repair_cells": {
+   "00": 62,
+   "01": 1,
+   "10": 1,
+   "11": 51
+  },
+  "same_outcome": 113
+ },
+ "none_vs_oracle_repair_cells_all": {
+  "00": 238,
+  "01": 49,
+  "10": 31,
+  "11": 87
+ },
+ "cell_key": "first digit restriction (or none), second digit oracle repair; 1 = solved"
+}

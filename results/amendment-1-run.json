@@ -1,0 +1,21 @@
+{
+ "ran": true,
+ "amendment": "AMENDMENT-1.md",
+ "seals": [
+  "results/freeze.json",
+  "results/freeze-amendment-1.json"
+ ],
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/receipt_wrap.py ./results/receipts/amendment-1-run-1.json.gz ./environment/.venv/bin/python ./scripts/run_amendment_1.py . amendment-1-run-1",
+ "started": "2026-12-09T06:58:58+0530",
+ "finished": "2026-12-09T07:03:44+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/amendment-1-run-1/extension.json",
+  "results/amendment-1-run-1/per-task.json",
+  "results/amendment-1-run-1/pairs.json",
+  "results/amendment-1-run-1/progress.jsonl",
+  "results/receipts/amendment-1-run-1.json.gz",
+  "results/logs/amendment-1-run-1.log"
+ ],
+ "receipts": 1
+}

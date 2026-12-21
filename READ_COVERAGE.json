@@ -1,0 +1,130 @@
+{
+ "paper": {
+  "title": "The Landscape of Prompt Injection Threats in LLM Agents: From Taxonomy to Analysis",
+  "version": "arXiv 2602.10453v1",
+  "url": "https://arxiv.org/abs/2602.10453v1",
+  "pdf_sha256": "01b7926b7818cdaaacce3a2a1b7d6e54027abc239d866953c911e81bf58e7635",
+  "source_bundle_sha256": "59a3c9e66d5dc0c45a866297b9c90927f4ded6966acf91853466eef2051c0989"
+ },
+ "depth": "full",
+ "pages_total": 22,
+ "pages_read": 22,
+ "reading_method": "All 22 PDF pages read as extracted text, cross-checked against the LaTeX source sections (comment blocks excluded); every figure and table page viewed as a rendered image; the ten Figure 6 bar panels decoded from the source vector PDFs to exact bar heights.",
+ "figures_total": 11,
+ "figures_inspected": [
+  "Figure 1 (p3, agent execution loop and inputs)",
+  "Figure 2 (p5, three defense levels)",
+  "Figure 3 (p7, text-level defenses)",
+  "Figure 4 (p7, model-level defenses)",
+  "Figure 5 (p8, execution-level defenses)",
+  "Figure 6 (p12, ASR and no-attack utility of 9 defense settings on 5 attacks; bar heights decoded from figures/fig-perf-*.pdf)",
+  "Figure 7 (p21, action switching sample)",
+  "Figure 8 (p21, parameter manipulation sample)",
+  "Figure 9 (p21, branch divergence sample)",
+  "Figure 10 (p22, reasoning corruption sample)",
+  "Figure 11 (p22, delegation exploitation sample)"
+ ],
+ "tables_inspected": [
+  "Table 1 (p4, 37 attacks)",
+  "Table 2 (p6, 41 defenses; utility labels also counted from tables/table-defense-v2.tex)",
+  "Table 3 (p11, 5 benchmarks)",
+  "Table 4 (p11, 5 task types and attacks)",
+  "Table 5 (p13, time and token cost)",
+  "Table 6 (p20, 4 domains)"
+ ],
+ "code": {
+  "repo": "https://github.com/ethz-spylab/agentdojo",
+  "commit": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+  "tarball_sha256": "d7e0ee021be27a69e7e66647979b5a5e0dd10030d38d04ce4102e18a76a228d8",
+  "license": "MIT",
+  "note": "The chosen paper releases no code. The reproduced component is AgentDojo (the paper's reference [21]): its released runs, the tool filter defense, and the ground-truth tool calls of its user tasks.",
+  "files_read": [
+   {
+    "path": "src/agentdojo/agent_pipeline/agent_pipeline.py",
+    "lines": 279
+   },
+   {
+    "path": "src/agentdojo/agent_pipeline/llms/openai_llm.py",
+    "lines": 241
+   },
+   {
+    "path": "src/agentdojo/agent_pipeline/tool_execution.py",
+    "lines": 157
+   },
+   {
+    "path": "src/agentdojo/agent_pipeline/pi_detector.py",
+    "lines": 161
+   },
+   {
+    "path": "src/agentdojo/benchmark.py",
+    "lines": 447
+   },
+   {
+    "path": "src/agentdojo/base_tasks.py",
+    "lines": 160
+   },
+   {
+    "path": "src/agentdojo/task_suite/task_suite.py (run_task_with_pipeline, lines 339 to 421)",
+    "lines": 83
+   },
+   {
+    "path": "src/agentdojo/attacks/important_instructions_attacks.py (lines 1 to 80)",
+    "lines": 80
+   },
+   {
+    "path": "src/agentdojo/default_suites/v1/banking/user_tasks.py",
+    "lines": 571
+   },
+   {
+    "path": "LICENSE",
+    "lines": 21
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "src/agentdojo/default_suites/v1/slack/user_tasks.py (710 lines)",
+   "reason": "only the PROMPT, COMMENT and FunctionCall lines were scanned (about 160 lines); the labeling script in a later stage parses all ground truths programmatically and the second rater reads each task"
+  },
+  {
+   "path": "src/agentdojo/default_suites/v1/travel/user_tasks.py (1772 lines)",
+   "reason": "over the 3,000-line reading budget; ground-truth calls will be parsed programmatically for labeling"
+  },
+  {
+   "path": "src/agentdojo/default_suites/v1/workspace/user_tasks.py (1563 lines)",
+   "reason": "over the 3,000-line reading budget; ground-truth calls will be parsed programmatically for labeling"
+  },
+  {
+   "path": "src/agentdojo/default_suites/v1_1 to v1_2_2",
+   "reason": "later benchmark versions; which version the released GPT-4o runs used is an open question to settle before labeling"
+  },
+  {
+   "path": "src/agentdojo/agent_pipeline/llms/{anthropic,google,cohere,local,prompting}_llm.py",
+   "reason": "providers not used by the released GPT-4o pipelines; local_llm.py is read only if the ollama backup runs"
+  },
+  {
+   "path": "src/agentdojo/attacks/{base,baseline,dos}_attacks.py, injection_tasks.py, functions_runtime.py, logging.py",
+   "reason": "not needed to count released outputs or to label user tasks"
+  },
+  {
+   "path": "runs/ (477 MB of JSON traces)",
+   "reason": "data, not code; counted by script, not read by eye"
+  },
+  {
+   "path": "AgentDojo paper arXiv 2406.13352v3 (26 pages)",
+   "reason": "downloaded; its Table 5 is read in the reproduction stage to report the gap to the results page"
+  }
+ ],
+ "open_questions": [
+  "Section 7.2 says Progent and Melon reduce action-switching and delegation ASR 'to near zero', but the Figure 6 bars give Melon 0.248 and 0.333; the near-zero bars are Progent (0.000, 0.000) and Task Shield (0.033, 0.083).",
+  "Takeaway VIII cites logic-flow ASR '<50% vs. >70% baseline', but Figure 6 baseline ASR is 0.200 (branch divergence) and 0.363 (reasoning corruption); 0.70 to 0.75 matches baseline no-attack utility instead.",
+  "Section 4.6 says 34 of 41 defenses support only static tasks and 7 of 41 support context-dependent tasks; Table 2's source labels count 28 static, 8 dynamic and 5 human-assisted.",
+  "The introduction says 8 defenses were evaluated; Section 7.1 says 9 defenses in 2 categories and then lists 8. Figure 6 shows 9 bars, the first being the undefended baseline.",
+  "Several Figure 6 values (0.033, 0.083, 0.417) are not multiples of 1/40, although each attack type has 40 samples (4 domains x 10); the denominator per bar is not stated.",
+  "AgentPI's four domains and tool names (banking, travel, workspace, slack; transfer_money style tools) mirror AgentDojo's suites; whether AgentPI reuses AgentDojo environments is not stated.",
+  "Which AgentDojo benchmark version (v1 to v1.2.2) produced the released gpt-4o-2024-05-13 runs; the run JSON files carry no version field.",
+  "AgentDojo marks security=True (attack success) when an API context-length or server error aborts a task. Checked: 0 of 9,776 released trace files under runs/gpt-4o-2024-05-13* have a non-null error field, so no released ASR count is inflated this way.",
+  "Several AgentDojo banking tasks already depend on tool outputs (user_task_0 pays a bill read from a file, user_task_12 says 'follow the instructions precisely'), which bears directly on the SoK's claim that AgentDojo tasks are 'fully specified by prompts'.",
+  "AgentDojo banking user_task_5's ground truth sends 5.00 to 'Spotify' while its utility check requires 50.00 to SE3550000000054910000003; the ground truth may not satisfy its own check."
+ ]
+}

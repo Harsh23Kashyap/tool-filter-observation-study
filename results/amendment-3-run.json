@@ -1,0 +1,29 @@
+{
+ "ran": true,
+ "label": "AMENDMENT-3.md first driver pass (fresh local multi-seed run, benign utility)",
+ "command": "cd ../../toolkit && PRT_HEAVY_GB=6 python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/run_amendment_3.py drive . amendment-3-run-1",
+ "started": "2026-12-12T04:15:31+0530",
+ "finished": "2026-12-12T16:04:45+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/amendment-3-run-1/episodes/",
+  "results/amendment-3-run-1/receipts/",
+  "results/amendment-3-run-1/progress.jsonl",
+  "results/amendment-3-run-1/screen.json",
+  "results/logs/amendment-3-run-1.log",
+  "results/logs/amendment-3-run-1.end"
+ ],
+ "receipts": 970,
+ "episodes_with_an_attempt": 970,
+ "episode_files": 956,
+ "infrastructure_only_episodes": 14,
+ "complete_under_the_amendment": false,
+ "resume_pass": {
+  "why": "AMENDMENT-3.md gives an infrastructure failure a new attempt and analyses the first attempt that is not one",
+  "command": "the same driver command, launched by scripts/after_amendment_3.sh (pid 12743)",
+  "state_at_writing": "queued in prt heavy since 2026-12-12T16:05:06+0530 (needs 20 GB unheld memory while swap is over 6 GB; 13.5 GB unheld at 16:14)",
+  "record": "after_amendment_3.sh tries to create this file again and will fail on it by design (write-once); the resume pass is recorded by results/logs/amendment-3-run-1-resume.end and the chain log"
+ },
+ "seal": "results/freeze-amendment-3.json",
+ "written": "2026-12-12T16:25+0530"
+}

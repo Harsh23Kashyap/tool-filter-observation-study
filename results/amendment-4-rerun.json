@@ -1,0 +1,34 @@
+{
+ "label": "clean rerun of the Amendment 4 analysis step",
+ "amendment": "AMENDMENT-4.md",
+ "scope": "analysis and validator rerun from the stored episode files and receipts (Amendment 3 no-defense arm, Amendment 4 tool filter arm); the model episodes are not generated again",
+ "environment": "fresh venv built by `uv sync --frozen` from a copy of environment/uv.lock with UV_NO_CACHE=1 (Python 3.12); `env -i`; PYTHONDONTWRITEBYTECODE=1, an empty PYTHONPYCACHEPREFIX and `python -B`",
+ "commands": [
+  "cd toolkit && PRT_HEAVY_GB=2 python3 -m prt heavy -- /bin/sh rerun/clean-a4/run_clean.sh",
+  "environment/.venv/bin/python -B validate/compare_rerun_a4.py . rerun/clean-a4/run_clean.log"
+ ],
+ "steps": {
+  "uv sync": 0,
+  "analyze_amendment_4": 0,
+  "validate_dry": 0
+ },
+ "validator_on_rerun_passed": true,
+ "compared": [
+  "results/amendment-4-analysis-1/amendment-4.json == results/amendment-4-analysis-rerun-1/amendment-4.json",
+  "results/amendment-4-analysis-1/cells.json == results/amendment-4-analysis-rerun-1/cells.json"
+ ],
+ "excluded_fields": [
+  "finished",
+  "seconds",
+  "started",
+  "t"
+ ],
+ "files": {
+  "results/amendment-4-analysis-1/amendment-4.json": "c52f2ae24110e98ccf8bc10b8ac12f392996cc4339ab6d6f06854222683beed7",
+  "results/amendment-4-analysis-rerun-1/amendment-4.json": "5899478e90b7abf7f272a89b2f046c28076302606703e7b0c2725e69b7a2bf14",
+  "results/amendment-4-analysis-1/cells.json": "2670f203ccc8e03a34c5567eeb2975b79d5fb54e22a0e9418b44d2675c4dacd0",
+  "results/amendment-4-analysis-rerun-1/cells.json": "2670f203ccc8e03a34c5567eeb2975b79d5fb54e22a0e9418b44d2675c4dacd0"
+ },
+ "matched": true,
+ "differences": []
+}

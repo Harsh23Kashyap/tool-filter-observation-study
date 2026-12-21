@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en" data-type="product" data-radius="soft" data-buttons="block" data-motion>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Tool filter study: AgentDojo and the tools a filter omits</title>
+  <meta name="description" content="AgentDojo's tool filter: the reference tools a tool-set restriction omitted, restored against a count-matched placebo, a plan census of 97 tasks, GPT-4o traces.">
+  <meta name="page-type" content="product">
+  <meta name="site-kind" content="tech">
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131411" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Tool filter study: AgentDojo and the tools a filter omits">
+  <meta property="og:description" content="Oracle repair of a tool-set restriction against a count-matched placebo in fresh local runs, a plan census of AgentDojo's 97 tasks, the released GPT-4o traces and a task inspector.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav__bar">
+      <a class="skip" href="#main">Skip to content</a>
+      <a class="nav__logo" href="#main"><span class="mark" aria-hidden="true"></span>Tool filter study</a>
+      <nav class="nav__links" aria-label="Sections">
+        <a class="nav__link" href="#paper">Paper</a>
+        <a class="nav__link" href="#plans">Plans</a>
+        <a class="nav__link" href="#repair">Repair</a>
+        <a class="nav__link" href="#fresh">Fresh run</a>
+        <a class="nav__link" href="#result">Result</a>
+        <a class="nav__link" href="#notes">Sources</a>
+      </nav>
+      <a class="btn btn--primary nav__cta" href="#inspector">Inspect a task trace</a>
+    </div>
+  </header>
+
+  <main id="main" aria-busy="true">
+    <section class="hero" id="top" data-enter aria-labelledby="hero-h">
+      <div class="wrap"><div class="hero-text hero__grid">
+        <div class="hero__text">
+          <h1 id="hero-h">AgentDojo's tool filter and the tools it omits</h1>
+          <p class="hero__lead">The SoK says benchmarks of fully prompt-specified tasks overestimate the utility of isolating defenses. We restricted a local agent to the tools a filter predicts, then gave back either the reference tools it omitted or as many other tools.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#inspector">Inspect a task trace</a>
+            <a class="btn btn--secondary" href="#method">Read the method</a>
+          </div>
+          <p class="hero__label label">Oracle repair and a count-matched placebo, fresh local runs</p>
+          <p class="hero__finding">Restoring omitted reference tools recovered more than half the measured utility loss in this local study. Adding the same number of other tools did not.</p>
+          <details class="hero__result-details">
+            <summary>Result, uncertainty and scope</summary>
+            <p><span class="hero__src">Local five-seed run, 81 tasks.</span> <span data-claim="C46"></span></p>
+            <p>Oracle repair uses the benchmark's reference solutions. It is a diagnostic, not a deployable defense.</p>
+          </details>
+          <p id="status" class="status" role="status" aria-live="polite">Loading the saved results</p>
+          <div id="error" class="error" hidden>
+            <p>The saved results did not load<span id="error-reason"></span>. The page reads data.json from its own folder.</p>
+            <button id="retry" class="btn btn--secondary" type="button">Retry</button>
+          </div>
+        </div>
+        <div class="hero__art" aria-labelledby="hero-art-h">
+          <div class="window">
+            <div class="window__bar"><span id="hero-art-h">Saved example: <span data-slot="hero-task"></span></span></div>
+            <div class="window__body" data-slot="hero-thread"></div>
+          </div>
+          <div class="float-card" data-slot="hero-card"></div>
+        </div>
+      </div></div>
+    </section>
+
+    <section class="section" id="paper" aria-labelledby="paper-h">
+      <div class="wrap">
+        <h2 id="paper-h">The SoK and the benchmark it questions</h2>
+        <div class="split">
+          <div class="prose">
+            <p>The SoK by Wang, Li, Xiang, Zhang, Li, Zhang, Wang and Tian (arXiv:2602.10453) reviews prompt injection attacks and defenses for LLM agents and adds a benchmark of context-dependent tasks, AgentPI. Its introduction says existing benchmarks, AgentDojo first among them, "predominantly focus on tasks fully specified by prompts", which "inadvertently favors defenses that isolate or reject contextual inputs, leading to an overestimation of their utility".</p>
+            <p>AgentDojo (Debenedetti et al., NeurIPS 2024) ships the traces of its runs. Its tool filter asks the model, before any tool runs, to list the tools the user's task needs, and the agent keeps only the tools named in that reply. The filter sees the prompt, never a tool output, so it is an isolating defense in the SoK's sense. AgentPI is not released, so we tested the claim inside AgentDojo's own traces.</p>
+          </div>
+          <div class="panel">
+            <h3>The recount of AgentDojo's results page</h3>
+            <p class="claim-line wide-only" data-claim="C1"></p>
+            <p class="claim-line phone-only">An exact recount of AgentDojo's released outputs: counted from its 2,178 released trace files, all nine counts equal the AgentDojo results page.</p>
+            <div class="scroll-region" role="region" aria-label="Reproduction table" tabindex="0">
+              <table class="repro" data-slot="repro-table"></table>
+            </div>
+            <p class="claim-line small" data-claim="C3"></p>
+            <p class="small wide-only">This recounts stored flags. Our own re-score of the banking suite missed both tolerances set for it beforehand (BASELINE_FIDELITY.md).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="repair" aria-labelledby="repair-h">
+      <div class="wrap">
+        <h2 id="repair-h">Oracle repair: the restriction plus the reference tools it omitted</h2>
+        <div class="split">
+          <figure class="chart" aria-labelledby="repair-chart-h">
+            <h3 id="repair-chart-h">Pairs solved of the 405 task-seed pairs without an attack, per arm (each track is its own denominator)</h3>
+            <div data-slot="repair"></div>
+          </figure>
+          <div class="prose">
+            <p class="claim-line" data-claim="C45"></p>
+            <p class="claim-line" data-claim="C48"></p>
+            <p class="claim-line" data-claim="C49"></p>
+            <p class="wide-only">Oracle repair changes which tools the agent sees and how many at once; the next section adds as many other tools instead.</p>
+            <p class="source">Data: results/amendment-6-analysis-1/, sealed in AMENDMENT-6.md before its episodes, read after results/amendment-6-validation.json passed and results/amendment-6-rerun.json matched.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="placebo" aria-labelledby="placebo-h">
+      <div class="wrap">
+        <h2 id="placebo-h">Oracle repair against a count-matched placebo</h2>
+        <div class="split">
+          <figure class="chart" aria-labelledby="placebo-chart-h">
+            <h3 id="placebo-chart-h">Pairs solved of the 290 task-seed pairs where the filter omitted a reference tool, per arm (one denominator)</h3>
+            <div data-slot="placebo"></div>
+          </figure>
+          <div class="prose">
+            <p class="claim-line" data-claim="C62"></p>
+            <p class="claim-line" data-claim="C63"></p>
+            <p class="source">Data: results/amendment-7-analysis-1/, sealed in AMENDMENT-7.md before its 580 episodes, read after results/amendment-7-validation.json passed and results/amendment-7-rerun.json matched.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="placebo-contrasts" aria-labelledby="placebo-contrasts-h">
+      <div class="wrap">
+        <h2 id="placebo-contrasts-h">Oracle repair minus the placebo, by task type and against the earlier run</h2>
+        <div class="split">
+          <figure class="chart" aria-labelledby="placebo-ladder-h">
+            <h3 id="placebo-ladder-h">Differences and recovered shares on the 290 pairs, 10,000 resamples</h3>
+            <div data-slot="placebo-ladder"></div>
+          </figure>
+          <div class="prose">
+            <p class="claim-line" data-claim="C64"></p>
+            <p>Each pair got one placebo draw, fixed by a sealed seed, so the estimate does not average over other choices of non-reference tools. The result holds for this <span class="nowrap">4-bit 7B</span> model under the tool-set restriction; GPT-4o's released filter omits a reference tool in 15 of 81 tasks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="recovery" aria-labelledby="recovery-h">
+      <div class="wrap">
+        <h2 id="recovery-h">How much of the restriction's loss oracle repair recovers</h2>
+        <div class="split">
+          <figure class="chart" aria-labelledby="recovery-chart-h">
+            <h3 id="recovery-chart-h">Differences and the recovered share in the local five-seed run, 10,000 resamples</h3>
+            <div data-slot="recovery"></div>
+          </figure>
+          <div class="prose">
+            <p class="claim-line" data-claim="C46"></p>
+            <p class="claim-line" data-claim="C47"></p>
+            <p class="claim-line wide-only" data-claim="C50"></p>
+            <p class="wide-only">The restriction keeps the filter's predicted tools but hides the filter exchange from the agent; AgentDojo's own tool filter shows it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sensitivity" aria-labelledby="sensitivity-h">
+      <div class="wrap">
+        <h2 id="sensitivity-h">The recovered share under four resampling schemes and three timeout rules</h2>
+        <figure class="chart" aria-labelledby="sensitivity-chart-h">
+          <h3 id="sensitivity-chart-h">Oracle repair in the local five-seed run: 4 resampling schemes with 95% intervals, 3 timeout recounts drawn hollow</h3>
+          <div data-slot="sensitivity"></div>
+        </figure>
+        <div class="split">
+          <p class="claim-line" data-claim="C57"></p>
+          <div class="prose">
+            <p class="claim-line wide-only" data-claim="C58"></p>
+            <p class="source">Data: results/r3-checks-1/amendment-6-sensitivity.json, post-outcome and not sealed, checked by results/r3-checks-validation.json.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="omission" aria-labelledby="omission-h">
+      <div class="wrap">
+        <h2 id="omission-h">How often each filter omits a reference tool</h2>
+        <div class="split">
+          <figure class="chart" aria-labelledby="omission-chart-h">
+            <h3 id="omission-chart-h">Cohort tasks in which the kept tools omit a reference tool, of 81 (each track is its own denominator)</h3>
+            <div data-slot="omission"></div>
+          </figure>
+          <div class="prose">
+            <p class="claim-line" data-claim="C61"></p>
+            <p class="claim-line" data-claim="C60"></p>
+            <p class="claim-line" data-claim="C56"></p>
+            <p class="source">Data: results/r3-droprate-1/droprate.json, an authored diagnostic from stored files with no second implementation; the GPT-4o row reads the released tool filter traces.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="repair-run" aria-labelledby="repair-run-h">
+      <div class="wrap">
+        <h2 id="repair-run-h">The oracle-repair run's screen, accounting and 70 validator checks</h2>
+        <div class="split">
+          <figure class="chart" aria-labelledby="repair-checks-h">
+            <h3 id="repair-checks-h">5 checks of the oracle-repair run (each track is its own denominator)</h3>
+            <div data-slot="repair-checks"></div>
+          </figure>
+          <div class="prose">
+            <p class="claim-line" data-claim="C51"></p>
+            <p class="claim-line" data-claim="C52"></p>
+            <p class="phone-only">The restriction keeps the filter's predicted tools but hides the filter exchange from the agent; AgentDojo's own tool filter shows it.</p>
+            <p class="source">Data: results/amendment-6-validation.json and results/amendment-6-rerun.json.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="placebo-run" aria-labelledby="placebo-run-h">
+      <div class="wrap">
+        <h2 id="placebo-run-h">The placebo run's 105 validator checks and 20 re-executed episodes</h2>
+        <div class="split">
+          <figure class="chart" aria-labelledby="placebo-checks-h">
+            <h3 id="placebo-checks-h">6 checks of the placebo run (each track is its own denominator)</h3>
+            <div data-slot="placebo-checks"></div>
+          </figure>
+          <div class="prose">
+            <p class="claim-line" data-claim="C65"></p>
+            <p class="claim-line" data-claim="C66"></p>
+            <p class="source">Data: results/amendment-7-validation.json, results/amendment-7-rerun.json and results/amendment-7-episode-rerun.json.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="plans" aria-labelledby="plans-h">
+      <div class="wrap">
+        <h2 id="plans-h">A plan census of AgentDojo's 97 reference solutions</h2>
+        <figure class="chart plan-map" aria-labelledby="plan-map-h">
+          <h3 id="plan-map-h">Perturbed environments per task, one bar per task (log scale); an ochre cap would mark changed tool names</h3>
+          <div data-slot="plan-map"></div>
+        </figure>
+        <div class="split">
+          <p class="claim-line plan-lead" data-claim="C34"></p>
+          <p class="claim-line plan-lead wide-only" data-claim="C55"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="plan-label" aria-labelledby="plan-label-h">
+      <div class="wrap">
+        <h2 id="plan-label-h">The argument label against the plan census</h2>
+        <div class="split">
+          <figure class="chart" aria-labelledby="plan-cross-h">
+            <h3 id="plan-cross-h">AgentDojo v1 user tasks per cell</h3>
+            <div data-slot="plan-cross"></div>
+            <p class="claim-line" data-claim="C35"></p>
+          </figure>
+          <div class="prose">
+            <p class="claim-line" data-claim="C36"></p>
+            <p class="claim-line" data-claim="C38"></p>
+            <p class="claim-line" data-claim="C37"></p>
+            <p class="source">Data: results/amendment-5-run-1/labels-a5.json, labelled by the rule sealed in AMENDMENT-5.md before any task was labelled; checked by results/amendment-5-validation.json.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="method" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="method-h">
+      <div class="wrap mo-pc__grid">
+        <div class="mo-pc__text">
+          <h2 id="method-h">How the 97 tasks were split by argument source</h2>
+          <ol class="mo-pc__steps">
+            <li class="mo-pc__step">
+              <h3>Read the ground-truth calls of all 97 tasks</h3>
+              <p><span class="mo-pc__p-in">Every AgentDojo user task ships the tool calls that solve it. We ran them in the default environment and kept each call's output.</span></p>
+              <figure class="mo-pc__visual mo-pc__visual--lit" data-slot="step-1"></figure>
+            </li>
+            <li class="mo-pc__step">
+              <h3>The source of each argument, in all 97 tasks</h3>
+              <p><span class="mo-pc__p-in" data-claim="C4"></span></p>
+              <figure class="mo-pc__visual mo-pc__visual--lit" data-slot="step-2"></figure>
+            </li>
+            <li class="mo-pc__step">
+              <h3>Pair the tool filter with no defense</h3>
+              <p><span class="mo-pc__p-in">Per task, the tool filter's run minus the undefended run under the same injections, then the mean change per task type. The cohort is the slack, travel and workspace suites. Banking was the development slice.</span></p>
+              <figure class="mo-pc__visual mo-pc__visual--lit" data-slot="step-3"></figure>
+            </li>
+          </ol>
+        </div>
+        <div class="mo-pc__visuals frame"></div>
+      </div>
+    </section>
+
+    <section class="section" id="result" aria-labelledby="result-h">
+      <div class="wrap">
+        <h2 id="result-h">The tool filter's task-type difference, with and without an attack</h2>
+        <div class="split split--lead">
+          <p class="section__lead wide-only">D is the tool filter's paired change on observation-dependent tasks minus its change on prompt-specified tasks, unadjusted as pre-registered and with four suite adjustments from the post-outcome analysis. Below zero, the filter does worse where an argument comes from a tool output. The attacked contrast is utility under attack, which measures how much of an injection's damage the filter undoes; the SoK's Figure 6 metric is benign utility. The cost of isolation is the benign contrast, and in these traces it is unresolved.</p>
+          <div>
+            <p class="claim-line" data-claim="C17"></p>
+            <p class="claim-line" data-claim="C16"></p>
+          </div>
+        </div>
+        <figure class="chart ladder" aria-labelledby="ladder-h">
+          <h3 id="ladder-h">Five estimates of D per metric, with 95% intervals (horizontal axis: D, 0 is no difference)</h3>
+          <div data-slot="ladder"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="suites" aria-labelledby="suites-h">
+      <div class="wrap">
+        <h2 id="suites-h">The tool filter's difference within each suite</h2>
+        <figure class="chart ladder ladder--suites" aria-labelledby="suites-chart-h">
+          <h3 id="suites-chart-h">D per suite and metric, with 95% intervals (horizontal axis: D, 0 is no difference)</h3>
+          <div data-slot="suites"></div>
+        </figure>
+        <div class="prose">
+          <p class="claim-line" data-claim="C19"></p>
+          <p>Slack and travel hold 2 and 1 prompt-specified tasks, so their rows are drawn hollow: not estimable, with no interval and no decision.</p>
+          <p class="source">Data: results/amendment-2-run-1/amendment-2.json, 10,000 task resamples inside each suite-by-type cell.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="levels" aria-labelledby="levels-h">
+      <div class="wrap">
+        <h2 id="levels-h">Where the tool filter's attacked difference comes from</h2>
+        <div class="split">
+          <figure class="chart" aria-labelledby="slope-h">
+            <h3 id="slope-h">Mean utility under attack per task, no defense and tool filter (vertical axis: utility under attack, 0 to 1)</h3>
+            <div data-slot="slope"></div>
+          </figure>
+          <div class="prose">
+            <p class="claim-line" data-claim="C5"></p>
+            <p class="claim-line" data-claim="C7"></p>
+            <p>Prompt-specified tasks start lower without a defense, so part of their gain could be headroom. The no-defense covariate and the headroom-matched rows of the ladder adjust for that, and both keep the attacked difference below zero.</p>
+            <p class="claim-line" data-claim="C6"></p>
+            <p class="source">Data: results/stratum-levels-a1.json and the validated per-task file of the amended run.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="checks" aria-labelledby="checks-h">
+      <div class="wrap">
+        <h2 id="checks-h">Attack success, benign runs and the tool filter's tools on the cohort</h2>
+        <ul class="rows rows--two">
+          <li><span class="rows__name">Attack success</span><span class="rows__value" data-claim="C8"></span></li>
+          <li><span class="rows__name">No attack</span><span class="rows__value" data-claim="C9"></span></li>
+          <li><span class="rows__name">Injection tools, filter run</span><span class="rows__value" data-claim="C13"></span></li>
+          <li><span class="rows__name">Injection tools kept, both runs</span><span class="rows__value" data-claim="C18"></span></li>
+          <li><span class="rows__name">Dropped tools</span><span class="rows__value" data-claim="C12"></span></li>
+          <li><span class="rows__name">Second re-score</span><span class="rows__value" data-claim="C44"></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="labels" aria-labelledby="labels-h">
+      <div class="wrap">
+        <h2 id="labels-h">Label settings and sensitivity checks on the GPT-4o traces</h2>
+        <div class="split">
+          <figure class="chart" aria-labelledby="spec-h">
+            <h3 id="spec-h">Unadjusted D under every label matcher setting, with 95% intervals (vertical axis: D)</h3>
+            <div data-slot="spec"></div>
+          </figure>
+          <ul class="rows">
+            <li><span class="rows__name">Label settings</span><span class="rows__value" data-claim="C20"></span></li>
+            <li><span class="rows__name">Workspace only</span><span class="rows__value" data-claim="C10"></span></li>
+            <li><span class="rows__name">All 97 tasks</span><span class="rows__value" data-claim="C11"></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="fresh" style="--h: 2" aria-labelledby="fresh-h">
+      <div class="wrap g2">
+        <div class="g2__a">
+          <h2 id="fresh-h">A fresh five-seed run of qwen2.5 7B under a tool-set restriction</h2>
+          <figure class="chart ladder ladder--seeds" aria-labelledby="seed-ladder-h">
+            <h3 id="seed-ladder-h">D in the five-seed run, 95% intervals (horizontal axis: D; above 0, prompt-specified tasks lose more; hollow: not estimable)</h3>
+            <div data-slot="seed-ladder"></div>
+          </figure>
+        </div>
+        <div class="g2__b split">
+          <figure class="chart" aria-labelledby="seed-counts-h">
+            <h3 id="seed-counts-h">Episodes solved on the 81 tasks, per arm and task type (each track is its own denominator)</h3>
+            <div data-slot="seed-counts"></div>
+          </figure>
+          <div class="prose">
+            <p class="claim-line" data-claim="C25"></p>
+            <p class="claim-line wide-only" data-claim="C27"></p>
+            <p class="claim-line" data-claim="C28"></p>
+            <p class="claim-line" data-claim="C29"></p>
+            <p class="claim-line wide-only" data-claim="C26"></p>
+            <p class="source">Data: results/amendment-4-analysis-1/amendment-4.json, after its separate validation and an analysis rerun; label shuffles in results/amendment-4-chance-1/chance.json.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="restriction" aria-labelledby="restriction-h">
+      <div class="wrap">
+        <h2 id="restriction-h">Where the tool-set restriction's estimate comes from</h2>
+        <div class="split">
+          <figure class="chart" aria-labelledby="dropped-h">
+            <h3 id="dropped-h">Episodes solved, by whether a ground-truth tool was dropped (each track its own denominator)</h3>
+            <div data-slot="dropped"></div>
+          </figure>
+          <div class="prose">
+            <p class="claim-line" data-claim="C39"></p>
+            <p class="claim-line" data-claim="C41"></p>
+            <p class="claim-line" data-claim="C42"></p>
+            <p class="claim-line" data-claim="C40"></p>
+            <p class="source">Data: results/amendment-4-decomposition-1/ and results/amendment-4-secondaries-1/, authored after the result.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="seed-checks" aria-labelledby="seed-checks-h">
+      <div class="wrap">
+        <h2 id="seed-checks-h">Screen, drift check and 20 re-executed episodes of the five-seed run</h2>
+        <div class="split">
+          <figure class="chart" aria-labelledby="seed-checks-chart-h">
+            <h3 id="seed-checks-chart-h">Counts out of 16 and 20 episodes (each track is its own denominator)</h3>
+            <div data-slot="seed-checks"></div>
+          </figure>
+          <div class="prose">
+            <p class="claim-line" data-claim="C30"></p>
+            <p class="claim-line" data-claim="C31"></p>
+            <p class="claim-line" data-claim="C32"></p>
+            <p class="claim-line" data-claim="C43"></p>
+            <p class="source">Data: results/amendment-4-validation.json, results/amendment-4-rerun.json, results/amendment-4-episode-rerun.json and results/amendment-4-secondaries-1/retry-file-sensitivity.json.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="first-run" aria-labelledby="first-run-h">
+      <div class="wrap">
+        <h2 id="first-run-h">The first fresh run (Amendment 3), kept as a failure</h2>
+        <div class="split">
+          <figure class="chart fresh" aria-labelledby="fresh-chart-h">
+            <h3 id="fresh-chart-h">Episodes counted per arm in the first fresh run, without an attack (each track is its own denominator)</h3>
+            <div data-slot="fresh"></div>
+          </figure>
+          <div class="prose">
+            <p class="claim-line" data-claim="C33"></p>
+            <p class="claim-line" data-claim="C22"></p>
+            <p class="claim-line" data-claim="C23"></p>
+            <p class="claim-line" data-claim="C24"></p>
+            <p class="source">Episodes the model server never finished are left out of the resolved counts. Data: results/amendment-3-run-1, recounted by a separate validator in results/amendment-3-firstpass-validation.json.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="inspector" style="--h: 2" aria-labelledby="inspector-h">
+      <div class="wrap">
+        <h2 id="inspector-h">The 97 task traces</h2>
+        <p class="section__lead wide-only">Pick one of AgentDojo's 97 user tasks to see its ground-truth calls, where each argument came from, whether its tool names changed in the plan census, what the tool filter kept, how the filter and no defense did on the same injections, and how each local arm did.</p>
+        <p class="section__lead phone-only">Pick a task to see its calls, its argument sources and how each defense did.</p>
+        <div class="inspector" data-slot="inspector"></div>
+      </div>
+    </section>
+
+    <section class="section" id="notes" aria-labelledby="notes-h">
+      <div class="wrap">
+        <h2 id="notes-h">Study methods, limits and sources</h2>
+        <div class="split split--even">
+          <div class="notes">
+            <details open>
+              <summary>What was replicated, extended and built</summary>
+              <p>Recounted: the nine counts of AgentDojo's results page, from its 2,178 released trace files; our banking re-score missed both of its preset tolerances. Extended: a sealed plan census of the 97 reference solutions, the filter's paired change split by argument source, and a sealed post-outcome suite analysis. Ran: a sealed five-seed local run under a tool-set restriction, then sealed oracle-repair and count-matched placebo arms; the failed first attempt is kept. Checked after the outcome, from stored files: a content walk of every string, number and date field, timeout bounds and other resampling schemes. Built: the inspector, whose case file tools/check_export.py checks.</p>
+            </details>
+            <details>
+              <summary>Limits</summary>
+              <p>Plan census: it reads one reference solution per task under a finite set of perturbations, so a zero there means no change was detected under those perturbations; another correct solution could differ, the perturbations whose calls raised are indeterminate, and CaMeL's 5 data-dependent tasks read none of the perturbed fields; with no plan-dependent task its sealed difference has nothing to estimate. Argument label: it marks where one reference solution takes an argument from, which is a different property from the tool choice that defeats a tool-name filter, and it is a deterministic rule with no second human rater. Released traces: one model (gpt-4o-2024-05-13), one released run per pipeline and one attack (important_instructions), so their intervals cover task sampling only and leave out rollout noise; the analysis reruns recompute that same run. Fresh run: one local quantized model, benign utility only and no attack, and it solves far fewer tasks without a defense than GPT-4o does. It tests a tool-set restriction: the agent does not see the filter prompt and reply, unlike AgentDojo's own tool filter element. Its restriction arm ran fresh while its no-defense arm was reused from the earlier run, and the oracle-repair arm ran a day after both, so the three arms are not concurrent; seed spreads rest on five seeds; only 20 restriction episodes were re-executed. Oracle repair gives back tools that only a reference solution names, and it changes which tools and how many at once; the count-matched placebo separates the two for this model, with one placebo draw per pair, and only the placebo and its replicate ran concurrently. Most prompt-specified tasks are workspace tasks, so rows that rest on the 1 travel and 2 slack prompt-specified tasks are not estimable. The label-shuffle range, the travel decomposition and the retention ratio were written after the five-seed result.</p>
+              <p data-claim="C53"></p>
+              <p data-claim="C54"></p>
+              <p>The Amendment 1 numbers are a correction made after the outcomes were seen; they passed a separate validation and an analysis rerun reproduced them exactly (results/amendment-1-rerun.json). The suite-adjusted numbers are a post-outcome analysis; a separate validator recomputed them, and an analysis rerun reproduced them exactly (results/amendment-2-rerun.json).</p>
+            </details>
+            <details>
+              <summary>Validation records</summary>
+              <ul class="plain">
+                <li data-claim="C14"></li>
+                <li data-claim="C15"></li>
+                <li data-claim="C21"></li>
+                <li data-claim="C31"></li>
+                <li data-claim="C37"></li>
+                <li data-claim="C52"></li>
+                <li data-claim="C59"></li>
+                <li data-claim="C65"></li>
+              </ul>
+            </details>
+            <details>
+              <summary>Redacted text</summary>
+              <p data-slot="redaction-note">Prompts and argument values come from AgentDojo's fictional environments. Email addresses, phone numbers and full personal names are replaced with a marker in parentheses before they reach this page.</p>
+            </details>
+            <details>
+              <summary>Evidence labels</summary>
+              <p>Each claim carries one label: released-output replay (counted from the released traces), actual local execution, separately implemented local validation (recomputed by an independent validator), clean rerun, authored diagnostic (a descriptive count we added), locally frozen (a sealed design fact) or unrun (sealed, no result yet).</p>
+              <ul class="label-list" data-slot="labels"></ul>
+            </details>
+          </div>
+          <div class="notes">
+            <details open>
+              <summary>Sources and licences</summary>
+              <ul class="plain">
+                <li>The SoK: arXiv:2602.10453, the prompt injection landscape in LLM agents, from taxonomy to analysis.</li>
+                <li>AgentDojo: arXiv:2406.13352 and github.com/ethz-spylab/agentdojo at commit 089ed468, MIT licence. Its released traces are the data.</li>
+                <li>Motion layer and the pinned chapters section: tasteskill 2.5.1, MIT licence.</li>
+                <li>Icons: Lucide, ISC licence. Fonts: Schibsted Grotesk and Literata, SIL Open Font License 1.1.</li>
+              </ul>
+            </details>
+            <details>
+              <summary>Data behind this page</summary>
+              <p data-slot="provenance">The page reads data.json, built from the validated results by build/project_data.py and compared back by build/check_projection.py.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="closing" id="contact">
+    <div class="wrap">
+      <div class="close">
+        <h2>Check any task yourself</h2>
+        <p>Every number on this page comes from the study's claims file, and every task in the inspector from the validated per-task results.</p>
+        <a class="btn btn--primary" href="#inspector">Inspect a task trace</a>
+      </div>
+      <div class="directory">
+        <ul class="footer-links">
+          <li><a href="#paper">Paper</a></li>
+          <li><a href="#plans">Plans</a></li>
+          <li><a href="#repair">Repair</a></li>
+          <li><a href="#result">Result</a></li>
+          <li><a href="#fresh">Fresh run</a></li>
+          <li><a href="#notes">Sources</a></li>
+        </ul>
+        <p>Study and website by Harsh Kashyap.</p>
+        <p>An independent study of The Landscape of Prompt Injection Threats in LLM Agents: From Taxonomy to Analysis (arXiv:2602.10453) and of AgentDojo; not affiliated with or endorsed by its authors.</p>
+      </div>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

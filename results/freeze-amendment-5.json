@@ -1,0 +1,12 @@
+{
+ "label": "amendment-5",
+ "sealed_at": "2026-12-13T11:31:22+0530",
+ "files": {
+  "AMENDMENT-5.md": "5b78d1b1b75a6e88c73d8e6713455c4f1b5bceb9b30e17372e35dc03ba910932",
+  "results/amendment-1-run-1/per-task.json": "288eb4aa3d2b8ccc5d93613b8778041d81e180a13d790d0dad302de8056379ed",
+  "results/amendment-4-analysis-1/cells.json": "2670f203ccc8e03a34c5567eeb2975b79d5fb54e22a0e9418b44d2675c4dacd0",
+  "results/labels-a1.json": "23cd3f1297f3990983339143c0e116185d3cf7b76325ce6439bf1ee1f970b660",
+  "scripts/analyze_amendment_5.py": "001692202724140b3468aa37ee9d1cc2ed25eec5b52b2eceed9ab82c54debb44",
+  "scripts/label_plan_a5.py": "4d46e9f4d4ef932cbb9732429fe9311227dc13c00e144f8564ceb26cb843a770"
+ }
+}

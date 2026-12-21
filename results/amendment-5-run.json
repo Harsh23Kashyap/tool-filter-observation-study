@@ -1,0 +1,20 @@
+{
+ "ran": true,
+ "label": "AMENDMENT-5.md (plan-dependence label on AgentDojo's reference solutions, benign D on it; CPU only)",
+ "command": "cd . && environment/.venv/bin/python -B scripts/analyze_amendment_5.py run . amendment-5-run-1",
+ "seal": "results/freeze-amendment-5.json",
+ "sealed_at": "2026-12-13T11:31:22+0530",
+ "started": "2026-12-13T11:31:22+0530",
+ "finished": "2026-12-13T11:32:17+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/amendment-5-run-1/labels-a5.json",
+  "results/amendment-5-run-1/amendment-5.json",
+  "results/amendment-5-run-1/progress.jsonl",
+  "results/logs/amendment-5-run-1.log"
+ ],
+ "receipts": 0,
+ "receipts_note": "no expensive call: the run calls no model and no network; ground_truth was called 22,433 times on perturbed environments in-process (16 raised)",
+ "primary_as_defined": "not estimable for both sources: 0 of 97 tasks are plan-dependent, so no suite has 5 tasks in both cells (AMENDMENT-5.md Endpoint and estimands)",
+ "first_output_kept": true
+}

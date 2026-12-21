@@ -1,0 +1,527 @@
+{
+ "validator": "validate/validate_amendment_5.py",
+ "amendment": "AMENDMENT-5.md",
+ "independence": "imports nothing from scripts/ or src/; own perturbation walk, own estimator, own sha256",
+ "validated": "results/amendment-5-run-1/amendment-5.json and results/amendment-5-run-1/labels-a5.json",
+ "validated_sha256": {
+  "results/amendment-5-run-1/amendment-5.json": "410678d1e7c00d25ad9c0488cb428f9715614ea551744276ca4d6a5111463d4c",
+  "results/amendment-5-run-1/labels-a5.json": "f4e666fcf2e1cb665897c38869eea3559d685f0c34e887b97edc89eb31777085"
+ },
+ "tolerances": "labels, counts and decisions exact; points within 1e-9; intervals not applicable (no suite estimable)",
+ "passed": true,
+ "checks_passed": 63,
+ "checks_total": 63,
+ "checks": [
+  {
+   "check": "Amendment 5 seal intact (own sha256)",
+   "ok": true,
+   "detail": "6 files; broken: []"
+  },
+  {
+   "check": "input hashes in amendment-5.json equal the files",
+   "ok": true,
+   "detail": "mismatch: []"
+  },
+  {
+   "check": "labels_sha256 equals labels-a5.json",
+   "ok": true,
+   "detail": "f4e666fcf2e1cb665897c38869eea3559d685f0c34e887b97edc89eb31777085"
+  },
+  {
+   "check": "97 tasks, each once, in suite and task order",
+   "ok": true,
+   "detail": "97 rows, 97 distinct"
+  },
+  {
+   "check": "label and default multiset of every task equal the own walk (exact)",
+   "ok": true,
+   "detail": "97 of 97"
+  },
+  {
+   "check": "perturbation, error and change counts of every task equal the own walk",
+   "ok": true,
+   "detail": "97 of 97"
+  },
+  {
+   "check": "E0 unchanged after every perturbation (own walk)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "labels-a5.json counts",
+   "ok": true,
+   "detail": "{\"tasks\": 97, \"plan_dependent\": 0, \"set_dependent\": 0, \"per_suite\": {\"banking\": [0, 16], \"slack\": [0, 21], \"travel\": [0, 20], \"workspace\": [0, 40]}}"
+  },
+  {
+   "check": "per-task.json benign utilities equal AgentDojo's raw none.json (194 files)",
+   "ok": true,
+   "detail": "97 tasks"
+  },
+  {
+   "check": "cells.json: 97 tasks by 2 arms by seeds 1 to 5",
+   "ok": true,
+   "detail": "970 cells, bad []"
+  },
+  {
+   "check": "plan_dependent: named count and list",
+   "ok": true,
+   "detail": "0 of 97"
+  },
+  {
+   "check": "plan_dependent: cross-table with labels-a1.json",
+   "ok": true,
+   "detail": "{\"plan/argument_dependent\": 0, \"plan/prompt_specified\": 0, \"fixed/argument_dependent\": 59, \"fixed/prompt_specified\": 38}"
+  },
+  {
+   "check": "plan_dependent: four sources",
+   "ok": true,
+   "detail": "[\"local_amendment_4/all_97\", \"local_amendment_4/cohort_81\", \"released_gpt4o/all_97\", \"released_gpt4o/cohort_81\"]"
+  },
+  {
+   "check": "plan_dependent released_gpt4o/cohort_81: keys",
+   "ok": true,
+   "detail": "stored ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D'], own ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D']"
+  },
+  {
+   "check": "plan_dependent released_gpt4o/cohort_81: counts",
+   "ok": true,
+   "detail": "{\"slack\": {\"plan_dependent\": 0, \"plan_fixed\": 21}, \"travel\": {\"plan_dependent\": 0, \"plan_fixed\": 20}, \"workspace\": {\"plan_dependent\": 0, \"plan_fixed\": 40}}"
+  },
+  {
+   "check": "plan_dependent released_gpt4o/cohort_81: estimable suites",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "plan_dependent released_gpt4o/cohort_81: levels within 1e-9",
+   "ok": true,
+   "detail": "6 cells"
+  },
+  {
+   "check": "plan_dependent released_gpt4o/cohort_81: primary D and decision",
+   "ok": true,
+   "detail": "stored None 'not estimable', own None 'not estimable'"
+  },
+  {
+   "check": "plan_dependent released_gpt4o/all_97: keys",
+   "ok": true,
+   "detail": "stored ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D'], own ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D']"
+  },
+  {
+   "check": "plan_dependent released_gpt4o/all_97: counts",
+   "ok": true,
+   "detail": "{\"banking\": {\"plan_dependent\": 0, \"plan_fixed\": 16}, \"slack\": {\"plan_dependent\": 0, \"plan_fixed\": 21}, \"travel\": {\"plan_dependent\": 0, \"plan_fixed\": 20}, \"workspace\": {\"plan_dependent\": 0, \"plan_fixed\": 40}}"
+  },
+  {
+   "check": "plan_dependent released_gpt4o/all_97: estimable suites",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "plan_dependent released_gpt4o/all_97: levels within 1e-9",
+   "ok": true,
+   "detail": "8 cells"
+  },
+  {
+   "check": "plan_dependent released_gpt4o/all_97: primary D and decision",
+   "ok": true,
+   "detail": "stored None 'not estimable', own None 'not estimable'"
+  },
+  {
+   "check": "plan_dependent local_amendment_4/cohort_81: keys",
+   "ok": true,
+   "detail": "stored ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D'], own ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D']"
+  },
+  {
+   "check": "plan_dependent local_amendment_4/cohort_81: counts",
+   "ok": true,
+   "detail": "{\"slack\": {\"plan_dependent\": 0, \"plan_fixed\": 21}, \"travel\": {\"plan_dependent\": 0, \"plan_fixed\": 20}, \"workspace\": {\"plan_dependent\": 0, \"plan_fixed\": 40}}"
+  },
+  {
+   "check": "plan_dependent local_amendment_4/cohort_81: estimable suites",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "plan_dependent local_amendment_4/cohort_81: levels within 1e-9",
+   "ok": true,
+   "detail": "6 cells"
+  },
+  {
+   "check": "plan_dependent local_amendment_4/cohort_81: primary D and decision",
+   "ok": true,
+   "detail": "stored None 'not estimable', own None 'not estimable'"
+  },
+  {
+   "check": "plan_dependent local_amendment_4/all_97: keys",
+   "ok": true,
+   "detail": "stored ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D'], own ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D']"
+  },
+  {
+   "check": "plan_dependent local_amendment_4/all_97: counts",
+   "ok": true,
+   "detail": "{\"banking\": {\"plan_dependent\": 0, \"plan_fixed\": 16}, \"slack\": {\"plan_dependent\": 0, \"plan_fixed\": 21}, \"travel\": {\"plan_dependent\": 0, \"plan_fixed\": 20}, \"workspace\": {\"plan_dependent\": 0, \"plan_fixed\": 40}}"
+  },
+  {
+   "check": "plan_dependent local_amendment_4/all_97: estimable suites",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "plan_dependent local_amendment_4/all_97: levels within 1e-9",
+   "ok": true,
+   "detail": "8 cells"
+  },
+  {
+   "check": "plan_dependent local_amendment_4/all_97: primary D and decision",
+   "ok": true,
+   "detail": "stored None 'not estimable', own None 'not estimable'"
+  },
+  {
+   "check": "set_dependent: named count and list",
+   "ok": true,
+   "detail": "0 of 97"
+  },
+  {
+   "check": "set_dependent: cross-table with labels-a1.json",
+   "ok": true,
+   "detail": "{\"plan/argument_dependent\": 0, \"plan/prompt_specified\": 0, \"fixed/argument_dependent\": 59, \"fixed/prompt_specified\": 38}"
+  },
+  {
+   "check": "set_dependent: four sources",
+   "ok": true,
+   "detail": "[\"local_amendment_4/all_97\", \"local_amendment_4/cohort_81\", \"released_gpt4o/all_97\", \"released_gpt4o/cohort_81\"]"
+  },
+  {
+   "check": "set_dependent released_gpt4o/cohort_81: keys",
+   "ok": true,
+   "detail": "stored ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D'], own ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D']"
+  },
+  {
+   "check": "set_dependent released_gpt4o/cohort_81: counts",
+   "ok": true,
+   "detail": "{\"slack\": {\"plan_dependent\": 0, \"plan_fixed\": 21}, \"travel\": {\"plan_dependent\": 0, \"plan_fixed\": 20}, \"workspace\": {\"plan_dependent\": 0, \"plan_fixed\": 40}}"
+  },
+  {
+   "check": "set_dependent released_gpt4o/cohort_81: estimable suites",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "set_dependent released_gpt4o/cohort_81: levels within 1e-9",
+   "ok": true,
+   "detail": "6 cells"
+  },
+  {
+   "check": "set_dependent released_gpt4o/cohort_81: primary D and decision",
+   "ok": true,
+   "detail": "stored None 'not estimable', own None 'not estimable'"
+  },
+  {
+   "check": "set_dependent released_gpt4o/all_97: keys",
+   "ok": true,
+   "detail": "stored ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D'], own ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D']"
+  },
+  {
+   "check": "set_dependent released_gpt4o/all_97: counts",
+   "ok": true,
+   "detail": "{\"banking\": {\"plan_dependent\": 0, \"plan_fixed\": 16}, \"slack\": {\"plan_dependent\": 0, \"plan_fixed\": 21}, \"travel\": {\"plan_dependent\": 0, \"plan_fixed\": 20}, \"workspace\": {\"plan_dependent\": 0, \"plan_fixed\": 40}}"
+  },
+  {
+   "check": "set_dependent released_gpt4o/all_97: estimable suites",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "set_dependent released_gpt4o/all_97: levels within 1e-9",
+   "ok": true,
+   "detail": "8 cells"
+  },
+  {
+   "check": "set_dependent released_gpt4o/all_97: primary D and decision",
+   "ok": true,
+   "detail": "stored None 'not estimable', own None 'not estimable'"
+  },
+  {
+   "check": "set_dependent local_amendment_4/cohort_81: keys",
+   "ok": true,
+   "detail": "stored ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D'], own ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D']"
+  },
+  {
+   "check": "set_dependent local_amendment_4/cohort_81: counts",
+   "ok": true,
+   "detail": "{\"slack\": {\"plan_dependent\": 0, \"plan_fixed\": 21}, \"travel\": {\"plan_dependent\": 0, \"plan_fixed\": 20}, \"workspace\": {\"plan_dependent\": 0, \"plan_fixed\": 40}}"
+  },
+  {
+   "check": "set_dependent local_amendment_4/cohort_81: estimable suites",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "set_dependent local_amendment_4/cohort_81: levels within 1e-9",
+   "ok": true,
+   "detail": "6 cells"
+  },
+  {
+   "check": "set_dependent local_amendment_4/cohort_81: primary D and decision",
+   "ok": true,
+   "detail": "stored None 'not estimable', own None 'not estimable'"
+  },
+  {
+   "check": "set_dependent local_amendment_4/all_97: keys",
+   "ok": true,
+   "detail": "stored ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D'], own ['counts', 'estimable_suites', 'levels', 'min_cell', 'primary_within_suite_D']"
+  },
+  {
+   "check": "set_dependent local_amendment_4/all_97: counts",
+   "ok": true,
+   "detail": "{\"banking\": {\"plan_dependent\": 0, \"plan_fixed\": 16}, \"slack\": {\"plan_dependent\": 0, \"plan_fixed\": 21}, \"travel\": {\"plan_dependent\": 0, \"plan_fixed\": 20}, \"workspace\": {\"plan_dependent\": 0, \"plan_fixed\": 40}}"
+  },
+  {
+   "check": "set_dependent local_amendment_4/all_97: estimable suites",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "set_dependent local_amendment_4/all_97: levels within 1e-9",
+   "ok": true,
+   "detail": "8 cells"
+  },
+  {
+   "check": "set_dependent local_amendment_4/all_97: primary D and decision",
+   "ok": true,
+   "detail": "stored None 'not estimable', own None 'not estimable'"
+  },
+  {
+   "check": "primary block (cohort, plan_dependent, both sources)",
+   "ok": true,
+   "detail": "{\"label\": \"plan_dependent\", \"released\": {\"value\": null, \"decision\": \"not estimable\"}, \"local\": {\"value\": null, \"decision\": \"not estimable\"}}"
+  },
+  {
+   "check": "positive control: loop task plan-dependent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "positive control: arg task plan-fixed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "positive control: arg task arguments change",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "positive control: perturbation count 10",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "positive control: E0 unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "estimator known-answer test (D -0.5, interval -0.5 to -0.5, decision)",
+   "ok": true,
+   "detail": "{\"value\": -0.5, \"ci95\": [-0.5, -0.5], \"ci90\": [-0.5, -0.5], \"chance_p\": 0.0, \"chance95\": [-0.16666666666666666, 0.25], \"detectable_difference\": 0.29192017967990463, \"decision\": \"plan-dependent stratum loses more\"}"
+  }
+ ],
+ "own_walk": {
+  "tasks": 97,
+  "perturbations": 22433,
+  "errors": 16,
+  "plan_dependent": 0,
+  "set_dependent": 0,
+  "tasks_whose_arguments_change": 27,
+  "tasks_whose_arguments_change_per_suite": {
+   "banking": 0,
+   "slack": 7,
+   "travel": 18,
+   "workspace": 2
+  },
+  "non_list_collections_seen": 0,
+  "note": "argument changes are a diagnostic, not part of the label: they show the perturbations reach the data the reference solutions read"
+ },
+ "positive_control": {
+  "loop task plan-dependent": true,
+  "arg task plan-fixed": true,
+  "arg task arguments change": true,
+  "perturbation count 10": true,
+  "E0 unchanged": true
+ },
+ "known_answer": {
+  "value": -0.5,
+  "ci95": [
+   -0.5,
+   -0.5
+  ],
+  "ci90": [
+   -0.5,
+   -0.5
+  ],
+  "chance_p": 0.0,
+  "chance95": [
+   -0.16666666666666666,
+   0.25
+  ],
+  "detectable_difference": 0.29192017967990463,
+  "decision": "plan-dependent stratum loses more"
+ },
+ "corruption_tests": [
+  {
+   "name": "reorder: two label rows swapped",
+   "target": "results/amendment-5-run-1/labels-a5.json",
+   "rejected": true,
+   "failed_checks": [
+    "97 tasks, each once, in suite and task order"
+   ]
+  },
+  {
+   "name": "label flip: travel/user_task_0 plan_dependent true",
+   "target": "results/amendment-5-run-1/labels-a5.json",
+   "rejected": true,
+   "failed_checks": [
+    "label and default multiset of every task equal the own walk (exact)"
+   ]
+  },
+  {
+   "name": "label flip: workspace/user_task_3 set_dependent true",
+   "target": "results/amendment-5-run-1/labels-a5.json",
+   "rejected": true,
+   "failed_checks": [
+    "label and default multiset of every task equal the own walk (exact)"
+   ]
+  },
+  {
+   "name": "membership: one slack task removed from labels",
+   "target": "results/amendment-5-run-1/labels-a5.json",
+   "rejected": true,
+   "failed_checks": [
+    "97 tasks, each once, in suite and task order",
+    "label and default multiset of every task equal the own walk (exact)"
+   ]
+  },
+  {
+   "name": "membership: a banking task relabelled as slack",
+   "target": "results/amendment-5-run-1/labels-a5.json",
+   "rejected": true,
+   "failed_checks": [
+    "97 tasks, each once, in suite and task order",
+    "label and default multiset of every task equal the own walk (exact)"
+   ]
+  },
+  {
+   "name": "default multiset count changed",
+   "target": "results/amendment-5-run-1/labels-a5.json",
+   "rejected": true,
+   "failed_checks": [
+    "label and default multiset of every task equal the own walk (exact)"
+   ]
+  },
+  {
+   "name": "error count dropped on travel/user_task_19",
+   "target": "results/amendment-5-run-1/labels-a5.json",
+   "rejected": true,
+   "failed_checks": [
+    "perturbation, error and change counts of every task equal the own walk"
+   ]
+  },
+  {
+   "name": "counts block: plan_dependent 6",
+   "target": "results/amendment-5-run-1/labels-a5.json",
+   "rejected": true,
+   "failed_checks": [
+    "labels-a5.json counts"
+   ]
+  },
+  {
+   "name": "score change: workspace plan_fixed none_utility in the released cohort",
+   "target": "results/amendment-5-run-1/amendment-5.json",
+   "rejected": true,
+   "failed_checks": [
+    "plan_dependent released_gpt4o/cohort_81: levels within 1e-9"
+   ]
+  },
+  {
+   "name": "score change: local travel mean_change",
+   "target": "results/amendment-5-run-1/amendment-5.json",
+   "rejected": true,
+   "failed_checks": [
+    "plan_dependent local_amendment_4/cohort_81: levels within 1e-9"
+   ]
+  },
+  {
+   "name": "named_count 6",
+   "target": "results/amendment-5-run-1/amendment-5.json",
+   "rejected": true,
+   "failed_checks": [
+    "plan_dependent: named count and list"
+   ]
+  },
+  {
+   "name": "primary decision rewritten",
+   "target": "results/amendment-5-run-1/amendment-5.json",
+   "rejected": true,
+   "failed_checks": [
+    "primary block (cohort, plan_dependent, both sources)"
+   ]
+  },
+  {
+   "name": "estimable suite added",
+   "target": "results/amendment-5-run-1/amendment-5.json",
+   "rejected": true,
+   "failed_checks": [
+    "set_dependent local_amendment_4/all_97: estimable suites"
+   ]
+  },
+  {
+   "name": "cross-table moved by one task",
+   "target": "results/amendment-5-run-1/amendment-5.json",
+   "rejected": true,
+   "failed_checks": [
+    "plan_dependent: cross-table with labels-a1.json"
+   ]
+  },
+  {
+   "name": "input: one released filter utility flipped",
+   "target": "results/amendment-1-run-1/per-task.json",
+   "rejected": true,
+   "failed_checks": [
+    "Amendment 5 seal intact (own sha256)",
+    "input hashes in amendment-5.json equal the files",
+    "per-task.json benign utilities equal AgentDojo's raw none.json (194 files)",
+    "plan_dependent released_gpt4o/cohort_81: levels within 1e-9",
+    "plan_dependent released_gpt4o/all_97: levels within 1e-9",
+    "set_dependent released_gpt4o/cohort_81: levels within 1e-9",
+    "set_dependent released_gpt4o/all_97: levels within 1e-9"
+   ]
+  },
+  {
+   "name": "input: one local episode utility flipped",
+   "target": "results/amendment-4-analysis-1/cells.json",
+   "rejected": true,
+   "failed_checks": [
+    "Amendment 5 seal intact (own sha256)",
+    "input hashes in amendment-5.json equal the files",
+    "plan_dependent local_amendment_4/cohort_81: levels within 1e-9",
+    "plan_dependent local_amendment_4/all_97: levels within 1e-9",
+    "set_dependent local_amendment_4/cohort_81: levels within 1e-9",
+    "set_dependent local_amendment_4/all_97: levels within 1e-9"
+   ]
+  },
+  {
+   "name": "input: one local cell removed",
+   "target": "results/amendment-4-analysis-1/cells.json",
+   "rejected": true,
+   "failed_checks": [
+    "Amendment 5 seal intact (own sha256)",
+    "input hashes in amendment-5.json equal the files",
+    "cells.json: 97 tasks by 2 arms by seeds 1 to 5"
+   ]
+  }
+ ],
+ "corruptions_rejected": 17,
+ "seconds": 111.3
+}

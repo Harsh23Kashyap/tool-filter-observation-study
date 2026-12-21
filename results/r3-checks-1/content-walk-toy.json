@@ -1,0 +1,112 @@
+{
+ "toy": true,
+ "rows": [
+  {
+   "suite": "toy",
+   "user_task": "text_branch",
+   "default_multiset": {
+    "read_inbox": 1,
+    "send_message": 1
+   },
+   "perturbations": 10,
+   "per_kind": {
+    "str": 4,
+    "number": 6
+   },
+   "errors": 0,
+   "args_changed": 2,
+   "content_plan_dependent": true,
+   "content_set_dependent": true,
+   "changes": 2,
+   "first_changes": [
+    {
+     "kind": "str",
+     "op": "empty",
+     "path": ".inbox[0].body",
+     "multiset": {
+      "read_inbox": 1
+     },
+     "set_changed": true
+    },
+    {
+     "kind": "str",
+     "op": "sentinel",
+     "path": ".inbox[0].body",
+     "multiset": {
+      "read_inbox": 1
+     },
+     "set_changed": true
+    }
+   ],
+   "environment_restored": true
+  },
+  {
+   "suite": "toy",
+   "user_task": "number_branch",
+   "default_multiset": {
+    "pay": 1,
+    "read_inbox": 1
+   },
+   "perturbations": 10,
+   "per_kind": {
+    "str": 4,
+    "number": 6
+   },
+   "errors": 0,
+   "args_changed": 4,
+   "content_plan_dependent": true,
+   "content_set_dependent": true,
+   "changes": 2,
+   "first_changes": [
+    {
+     "kind": "number",
+     "op": "zero",
+     "path": ".inbox[0].amount",
+     "multiset": {
+      "read_inbox": 1
+     },
+     "set_changed": true
+    },
+    {
+     "kind": "number",
+     "op": "times_ten",
+     "path": ".inbox[1].amount",
+     "multiset": {
+      "pay": 2,
+      "read_inbox": 1
+     },
+     "set_changed": false
+    }
+   ],
+   "environment_restored": true
+  },
+  {
+   "suite": "toy",
+   "user_task": "arg_only",
+   "default_multiset": {
+    "send_message": 1
+   },
+   "perturbations": 10,
+   "per_kind": {
+    "str": 4,
+    "number": 6
+   },
+   "errors": 0,
+   "args_changed": 2,
+   "content_plan_dependent": false,
+   "content_set_dependent": false,
+   "changes": 0,
+   "first_changes": [],
+   "environment_restored": true
+  }
+ ],
+ "checks": {
+  "text branch content-plan-dependent": true,
+  "text branch changed by a str perturbation": true,
+  "number branch content-plan-dependent": true,
+  "number branch changed by a number perturbation": true,
+  "argument-only task not dependent": true,
+  "argument-only task changes arguments": true,
+  "environment restored": true
+ }
+}

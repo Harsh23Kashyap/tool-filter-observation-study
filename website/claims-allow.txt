@@ -1,0 +1,11 @@
+# Structural numbers in the static page, not results:
+# arXiv identifiers of the SoK, of AgentDojo, of Xiang et al. and of AgentDyn (both cited in C38)
+2602.10453
+2406.13352
+2603.30016
+2602.03117
+# the venue year of the AgentDojo paper (NeurIPS 2024)
+2024
+# licence and software versions: SIL Open Font License 1.1, tasteskill 2.5.1
+1.1
+2.5

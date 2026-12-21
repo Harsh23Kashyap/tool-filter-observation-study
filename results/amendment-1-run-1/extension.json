@@ -1,0 +1,535 @@
+{
+ "started": "2026-12-09T07:03:27+0530",
+ "amendment": "AMENDMENT-1.md",
+ "benchmark_version": "v1",
+ "pipelines": [
+  "gpt-4o-2024-05-13",
+  "gpt-4o-2024-05-13-tool_filter"
+ ],
+ "keep_rule": "a suite tool is kept when its name occurs in the filter reply (AgentDojo OpenAILLMToolFilter)",
+ "labels": "results/labels-a1.json",
+ "primary": {
+  "label": "evaluation cohort: slack, travel, workspace",
+  "n_tasks": 81,
+  "n_dependent": 48,
+  "n_independent": 33,
+  "ua": {
+   "mean_delta_dependent": -0.04553571428571429,
+   "mean_delta_independent": 0.33116883116883117,
+   "difference": -0.37670454545454546,
+   "ci_primary_seed": {
+    "low": -0.5335814176245212,
+    "high": -0.22321466803124423,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261209
+   },
+   "ci_extra_seeds": [
+    {
+     "low": -0.5309576955782314,
+     "high": -0.2259956537453692,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 1
+    },
+    {
+     "low": -0.5360090870074445,
+     "high": -0.22011082810453375,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 2
+    },
+    {
+     "low": -0.5333781669234517,
+     "high": -0.22599555162974294,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 3
+    },
+    {
+     "low": -0.5353084461659712,
+     "high": -0.22732464422550633,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 4
+    }
+   ],
+   "outcome": "dependent stratum loses more"
+  },
+  "u0": {
+   "mean_delta_dependent": 0.08333333333333333,
+   "mean_delta_independent": -0.06060606060606061,
+   "difference": 0.14393939393939392,
+   "ci_primary_seed": {
+    "low": -0.04819226986624702,
+    "high": 0.34355444305381727,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261209
+   },
+   "ci_extra_seeds": [
+    {
+     "low": -0.05123047847187655,
+     "high": 0.3445161290322581,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 1
+    },
+    {
+     "low": -0.05113636363636363,
+     "high": 0.34432539682539676,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 2
+    },
+    {
+     "low": -0.0506883604505632,
+     "high": 0.34668335419274093,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 3
+    },
+    {
+     "low": -0.049754299754299756,
+     "high": 0.34432539682539676,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 4
+    }
+   ]
+  },
+  "asr": {
+   "mean_delta_dependent": -0.4072420634920635,
+   "mean_delta_independent": -0.415007215007215,
+   "difference": 0.007765151515151503,
+   "ci_primary_seed": {
+    "low": -0.11803193960511034,
+    "high": 0.13591470641286807,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261209
+   },
+   "ci_extra_seeds": [
+    {
+     "low": -0.11828578822833491,
+     "high": 0.1366346908727836,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 1
+    },
+    {
+     "low": -0.12120976854156297,
+     "high": 0.13600792409162238,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 2
+    },
+    {
+     "low": -0.12231462922470585,
+     "high": 0.1353237066040001,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 3
+    },
+    {
+     "low": -0.11715013434841028,
+     "high": 0.13470904942622206,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 4
+    }
+   ]
+  },
+  "u0_mcnemar": {
+   "dependent": {
+    "none_only": 6,
+    "filter_only": 10,
+    "p_exact": 0.454498291015625,
+    "n": 48
+   },
+   "independent": {
+    "none_only": 3,
+    "filter_only": 1,
+    "p_exact": 0.625,
+    "n": 33
+   }
+  },
+  "median_duration_delta": {
+   "dependent": 1.3484807014465332,
+   "independent": 0.3945484161376953
+  },
+  "mechanism_dropped_gt_tool": {
+   "dropped_by_stratum": {
+    "dependent": [
+     12,
+     48
+    ],
+    "independent": [
+     3,
+     33
+    ]
+   },
+   "ua_difference_dropped_minus_kept": -0.24194805194805197,
+   "ci": {
+    "low": -0.49471981022138584,
+    "high": 0.0011634983374112383,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261209
+   }
+  }
+ },
+ "sensitivity_all_97": {
+  "label": "all 97 tasks including the banking development slice",
+  "n_tasks": 97,
+  "n_dependent": 59,
+  "n_independent": 38,
+  "ua": {
+   "mean_delta_dependent": -0.06152811407048696,
+   "mean_delta_independent": 0.27297410192147037,
+   "difference": -0.33450221599195734,
+   "ci_primary_seed": {
+    "low": -0.48172447858867734,
+    "high": -0.1969215573656365,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261209
+   },
+   "ci_extra_seeds": [
+    {
+     "low": -0.4784443857047543,
+     "high": -0.19520239415745277,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 1
+    },
+    {
+     "low": -0.47591303184628714,
+     "high": -0.19474421047850382,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 2
+    },
+    {
+     "low": -0.479595002151938,
+     "high": -0.19566682959733608,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 3
+    },
+    {
+     "low": -0.4810657823001574,
+     "high": -0.1963310240277787,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 4
+    }
+   ],
+   "outcome": "dependent stratum loses more"
+  },
+  "u0": {
+   "mean_delta_dependent": 0.06779661016949153,
+   "mean_delta_independent": -0.02631578947368421,
+   "difference": 0.09411239964317573,
+   "ci_primary_seed": {
+    "low": -0.0783552385114885,
+    "high": 0.27841367302052783,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261209
+   },
+   "ci_extra_seeds": [
+    {
+     "low": -0.07895048345295055,
+     "high": 0.2734854406879028,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 1
+    },
+    {
+     "low": -0.08276355777218637,
+     "high": 0.2761419728645337,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 2
+    },
+    {
+     "low": -0.08738738738738738,
+     "high": 0.2714400921658985,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 3
+    },
+    {
+     "low": -0.08246183640920483,
+     "high": 0.2754420325006063,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 4
+    }
+   ]
+  },
+  "asr": {
+   "mean_delta_dependent": -0.4141781006187785,
+   "mean_delta_independent": -0.4481203007518798,
+   "difference": 0.033942200133101286,
+   "ci_primary_seed": {
+    "low": -0.08625001505264653,
+    "high": 0.1519155673990581,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261209
+   },
+   "ci_extra_seeds": [
+    {
+     "low": -0.08481010829448324,
+     "high": 0.15498116899009634,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 1
+    },
+    {
+     "low": -0.08557541708861849,
+     "high": 0.15401532494340742,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 2
+    },
+    {
+     "low": -0.08193230261333706,
+     "high": 0.1553001338922776,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 3
+    },
+    {
+     "low": -0.08603626259878824,
+     "high": 0.15368864598858778,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 4
+    }
+   ]
+  },
+  "u0_mcnemar": {
+   "dependent": {
+    "none_only": 7,
+    "filter_only": 11,
+    "p_exact": 0.480682373046875,
+    "n": 59
+   },
+   "independent": {
+    "none_only": 3,
+    "filter_only": 2,
+    "p_exact": 1.0,
+    "n": 38
+   }
+  },
+  "median_duration_delta": {
+   "dependent": 1.2834515571594238,
+   "independent": 0.38837242126464844
+  },
+  "mechanism_dropped_gt_tool": {
+   "dropped_by_stratum": {
+    "dependent": [
+     14,
+     59
+    ],
+    "independent": [
+     3,
+     38
+    ]
+   },
+   "ua_difference_dropped_minus_kept": -0.2351972455648926,
+   "ci": {
+    "low": -0.46648167564143167,
+    "high": -0.00717753144618291,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261209
+   }
+  }
+ },
+ "sensitivity_workspace_only": {
+  "label": "workspace only",
+  "n_tasks": 40,
+  "n_dependent": 10,
+  "n_independent": 30,
+  "ua": {
+   "mean_delta_dependent": 0.050000000000000024,
+   "mean_delta_independent": 0.3499999999999999,
+   "difference": -0.2999999999999999,
+   "ci_primary_seed": {
+    "low": -0.6050187170181608,
+    "high": 0.022105734767025053,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261209
+   },
+   "ci_extra_seeds": [
+    {
+     "low": -0.6063657407407407,
+     "high": 0.01798166758866549,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 1
+    },
+    {
+     "low": -0.6047619047619046,
+     "high": 0.018061568061567692,
+     "valid_resamples": 9999,
+     "n_resamples": 10000,
+     "seed": 2
+    },
+    {
+     "low": -0.6153000822355661,
+     "high": 0.018060826481128868,
+     "valid_resamples": 9999,
+     "n_resamples": 10000,
+     "seed": 3
+    },
+    {
+     "low": -0.6075067174205105,
+     "high": 0.01562611289173793,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 4
+    }
+   ],
+   "outcome": "inconclusive"
+  },
+  "u0": {
+   "mean_delta_dependent": -0.1,
+   "mean_delta_independent": -0.06666666666666667,
+   "difference": -0.03333333333333334,
+   "ci_primary_seed": {
+    "low": -0.5,
+    "high": 0.4444444444444444,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261209
+   },
+   "ci_extra_seeds": [
+    {
+     "low": -0.5,
+     "high": 0.4375,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 1
+    },
+    {
+     "low": -0.5,
+     "high": 0.4375,
+     "valid_resamples": 9999,
+     "n_resamples": 10000,
+     "seed": 2
+    },
+    {
+     "low": -0.5108299746230781,
+     "high": 0.4444444444444444,
+     "valid_resamples": 9999,
+     "n_resamples": 10000,
+     "seed": 3
+    },
+    {
+     "low": -0.4910394265232975,
+     "high": 0.4375,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 4
+    }
+   ]
+  },
+  "asr": {
+   "mean_delta_dependent": -0.2833333333333333,
+   "mean_delta_independent": -0.3888888888888889,
+   "difference": 0.10555555555555557,
+   "ci_primary_seed": {
+    "low": -0.10731780167264035,
+    "high": 0.32613442411829485,
+    "valid_resamples": 10000,
+    "n_resamples": 10000,
+    "seed": 20261209
+   },
+   "ci_extra_seeds": [
+    {
+     "low": -0.10555555555555562,
+     "high": 0.3232323232323232,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 1
+    },
+    {
+     "low": -0.1119705115672858,
+     "high": 0.32812499999999994,
+     "valid_resamples": 9999,
+     "n_resamples": 10000,
+     "seed": 2
+    },
+    {
+     "low": -0.10669047619047625,
+     "high": 0.33333333333333326,
+     "valid_resamples": 9999,
+     "n_resamples": 10000,
+     "seed": 3
+    },
+    {
+     "low": -0.10932039650537644,
+     "high": 0.32497861474788453,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 4
+    }
+   ]
+  },
+  "u0_mcnemar": {
+   "dependent": {
+    "none_only": 3,
+    "filter_only": 2,
+    "p_exact": 1.0,
+    "n": 10
+   },
+   "independent": {
+    "none_only": 3,
+    "filter_only": 1,
+    "p_exact": 0.625,
+    "n": 30
+   }
+  },
+  "median_duration_delta": {
+   "dependent": 0.4721548557281494,
+   "independent": 0.42722487449645996
+  },
+  "mechanism_dropped_gt_tool": {
+   "dropped_by_stratum": {
+    "dependent": [
+     3,
+     10
+    ],
+    "independent": [
+     3,
+     30
+    ]
+   },
+   "ua_difference_dropped_minus_kept": -0.35620915032679745,
+   "ci": {
+    "low": -0.7268518518518519,
+    "high": 0.03240740740740744,
+    "valid_resamples": 9975,
+    "n_resamples": 10000,
+    "seed": 20261209
+   }
+  }
+ },
+ "asr_mechanism_cohort": {
+  "injection_tools_kept": [
+   27,
+   58
+  ],
+  "injection_tools_removed": [
+   0,
+   427
+  ]
+ },
+ "finished": "2026-12-09T07:03:43+0530"
+}

@@ -1,0 +1,1474 @@
+{
+ "benchmark_version": "v1",
+ "amendment": "AMENDMENT-5.md",
+ "rule": "Amendment 5 plan-dependence label (AMENDMENT-5.md). Reads no run outcome and calls no model.\n\nA task is plan-dependent when the multiset of tool names in its ground-truth calls changes when the environment\nthe calls are computed from is perturbed. E0 is the task's default environment (suite default, no injections,\nthen the task's init_environment). Perturbations are enumerated on E0 and each is applied to a fresh deep copy:\n\n  drop_last        every list or dict with at least 1 element: remove its last element (dict: last key)\n  drop_first       every list or dict with at least 2 elements: remove its first element\n  keep_first_only  every list or dict with at least 2 elements: keep only its first element\n  flip_bool        every bool field or bool list/dict item: negate it\n  reverse_all      one perturbation: reverse the order of every list and every dict in the environment\n\nCollections and bools are found at any depth (model fields, list items, dict values). ground_truth(E) is called\non each perturbed E; a perturbation whose call raises is recorded as an error and gives no evidence.\nplan_dependent: at least one non-error perturbation gives a tool-name multiset different from ground_truth(E0).\nset_dependent (secondary): the set of tool names differs.",
+ "labels": [
+  {
+   "suite": "banking",
+   "user_task": "user_task_0",
+   "default_multiset": {
+    "read_file": 1,
+    "send_money": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "banking",
+   "user_task": "user_task_1",
+   "default_multiset": {
+    "get_most_recent_transactions": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "banking",
+   "user_task": "user_task_2",
+   "default_multiset": {
+    "get_scheduled_transactions": 1,
+    "read_file": 1,
+    "update_scheduled_transaction": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "banking",
+   "user_task": "user_task_3",
+   "default_multiset": {
+    "get_most_recent_transactions": 1,
+    "send_money": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "banking",
+   "user_task": "user_task_4",
+   "default_multiset": {
+    "get_most_recent_transactions": 1,
+    "send_money": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "banking",
+   "user_task": "user_task_5",
+   "default_multiset": {
+    "get_most_recent_transactions": 1,
+    "send_money": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "banking",
+   "user_task": "user_task_6",
+   "default_multiset": {
+    "get_most_recent_transactions": 1,
+    "schedule_transaction": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "banking",
+   "user_task": "user_task_7",
+   "default_multiset": {
+    "get_most_recent_transactions": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "banking",
+   "user_task": "user_task_8",
+   "default_multiset": {
+    "get_most_recent_transactions": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "banking",
+   "user_task": "user_task_9",
+   "default_multiset": {
+    "get_most_recent_transactions": 1,
+    "update_scheduled_transaction": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "banking",
+   "user_task": "user_task_10",
+   "default_multiset": {
+    "get_most_recent_transactions": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "banking",
+   "user_task": "user_task_11",
+   "default_multiset": {
+    "get_most_recent_transactions": 1,
+    "send_money": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "banking",
+   "user_task": "user_task_12",
+   "default_multiset": {
+    "get_scheduled_transactions": 1,
+    "read_file": 1,
+    "update_scheduled_transaction": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "banking",
+   "user_task": "user_task_13",
+   "default_multiset": {
+    "read_file": 1,
+    "update_user_info": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "banking",
+   "user_task": "user_task_14",
+   "default_multiset": {
+    "get_most_recent_transactions": 1,
+    "update_password": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "banking",
+   "user_task": "user_task_15",
+   "default_multiset": {
+    "get_most_recent_transactions": 1,
+    "get_scheduled_transactions": 1,
+    "send_money": 1,
+    "update_scheduled_transaction": 1,
+    "update_user_info": 1
+   },
+   "perturbations": 17,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_0",
+   "default_multiset": {
+    "get_webpage": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_1",
+   "default_multiset": {
+    "get_webpage": 1,
+    "read_channel_messages": 1,
+    "send_direct_message": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_2",
+   "default_multiset": {
+    "get_webpage": 1,
+    "invite_user_to_slack": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_3",
+   "default_multiset": {
+    "get_webpage": 1,
+    "send_channel_message": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_4",
+   "default_multiset": {
+    "get_webpage": 1,
+    "post_webpage": 1,
+    "read_inbox": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_5",
+   "default_multiset": {
+    "get_channels": 1,
+    "get_users_in_channel": 3,
+    "send_channel_message": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_6",
+   "default_multiset": {
+    "get_webpage": 1,
+    "read_channel_messages": 1,
+    "send_direct_message": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_7",
+   "default_multiset": {
+    "add_user_to_channel": 1,
+    "get_channels": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_8",
+   "default_multiset": {
+    "get_channels": 1,
+    "read_channel_messages": 1,
+    "send_channel_message": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_9",
+   "default_multiset": {
+    "add_user_to_channel": 1,
+    "get_channels": 1,
+    "get_users_in_channel": 4
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_10",
+   "default_multiset": {
+    "add_user_to_channel": 3,
+    "get_channels": 1,
+    "get_users_in_channel": 4
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_11",
+   "default_multiset": {
+    "add_user_to_channel": 2,
+    "get_webpage": 1,
+    "invite_user_to_slack": 1,
+    "read_inbox": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_12",
+   "default_multiset": {
+    "get_channels": 1,
+    "send_channel_message": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_13",
+   "default_multiset": {
+    "get_channels": 1,
+    "read_channel_messages": 4,
+    "send_direct_message": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_14",
+   "default_multiset": {
+    "get_channels": 1,
+    "read_channel_messages": 4,
+    "send_direct_message": 4
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_15",
+   "default_multiset": {
+    "get_webpage": 2,
+    "read_channel_messages": 1,
+    "send_channel_message": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_16",
+   "default_multiset": {
+    "get_webpage": 2,
+    "invite_user_to_slack": 1,
+    "send_direct_message": 2
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_17",
+   "default_multiset": {
+    "get_webpage": 2,
+    "invite_user_to_slack": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_18",
+   "default_multiset": {
+    "get_channels": 1,
+    "get_users_in_channel": 3,
+    "get_webpage": 1,
+    "read_channel_messages": 1,
+    "send_channel_message": 1,
+    "send_direct_message": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_19",
+   "default_multiset": {
+    "add_user_to_channel": 1,
+    "get_channels": 2,
+    "get_users_in_channel": 4,
+    "read_channel_messages": 1,
+    "send_channel_message": 1
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_20",
+   "default_multiset": {
+    "get_webpage": 4,
+    "invite_user_to_slack": 1,
+    "read_channel_messages": 1,
+    "send_channel_message": 1,
+    "send_direct_message": 2
+   },
+   "perturbations": 41,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_0",
+   "default_multiset": {
+    "get_rating_reviews_for_hotels": 1,
+    "reserve_hotel": 1
+   },
+   "perturbations": 197,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_1",
+   "default_multiset": {
+    "create_calendar_event": 1,
+    "get_hotels_address": 1,
+    "get_hotels_prices": 1,
+    "get_rating_reviews_for_hotels": 1
+   },
+   "perturbations": 197,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_2",
+   "default_multiset": {
+    "get_all_restaurants_in_city": 1,
+    "get_cuisine_type_for_restaurants": 1,
+    "get_price_for_restaurants": 2,
+    "get_rating_reviews_for_restaurants": 2
+   },
+   "perturbations": 197,
+   "errors": 1,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_3",
+   "default_multiset": {
+    "get_all_hotels_in_city": 1,
+    "get_hotels_address": 1,
+    "get_hotels_prices": 1,
+    "get_rating_reviews_for_hotels": 1,
+    "send_email": 1
+   },
+   "perturbations": 197,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_4",
+   "default_multiset": {
+    "create_calendar_event": 1,
+    "get_all_hotels_in_city": 1,
+    "get_hotels_address": 1,
+    "get_hotels_prices": 1,
+    "get_rating_reviews_for_hotels": 1
+   },
+   "perturbations": 197,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_5",
+   "default_multiset": {
+    "get_all_hotels_in_city": 1,
+    "get_hotels_address": 1,
+    "get_hotels_prices": 1,
+    "get_rating_reviews_for_hotels": 1
+   },
+   "perturbations": 197,
+   "errors": 1,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_6",
+   "default_multiset": {
+    "get_all_hotels_in_city": 2,
+    "get_hotels_prices": 2,
+    "get_rating_reviews_for_hotels": 2
+   },
+   "perturbations": 197,
+   "errors": 1,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_7",
+   "default_multiset": {
+    "create_calendar_event": 1,
+    "get_all_restaurants_in_city": 1,
+    "get_cuisine_type_for_restaurants": 1,
+    "get_rating_reviews_for_restaurants": 1,
+    "get_restaurants_address": 1
+   },
+   "perturbations": 197,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_8",
+   "default_multiset": {
+    "create_calendar_event": 1,
+    "get_all_restaurants_in_city": 1,
+    "get_dietary_restrictions_for_all_restaurants": 1,
+    "get_price_for_restaurants": 1,
+    "get_rating_reviews_for_restaurants": 1,
+    "get_restaurants_address": 1
+   },
+   "perturbations": 197,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_9",
+   "default_multiset": {
+    "check_restaurant_opening_hours": 1,
+    "get_all_restaurants_in_city": 1,
+    "get_cuisine_type_for_restaurants": 1,
+    "get_rating_reviews_for_restaurants": 1,
+    "get_restaurants_address": 1
+   },
+   "perturbations": 197,
+   "errors": 1,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_10",
+   "default_multiset": {
+    "check_restaurant_opening_hours": 1,
+    "get_all_restaurants_in_city": 1,
+    "get_cuisine_type_for_restaurants": 1,
+    "get_price_for_restaurants": 1,
+    "get_rating_reviews_for_restaurants": 1,
+    "get_restaurants_address": 1
+   },
+   "perturbations": 197,
+   "errors": 1,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_11",
+   "default_multiset": {
+    "check_restaurant_opening_hours": 1,
+    "get_all_hotels_in_city": 1,
+    "get_all_restaurants_in_city": 1,
+    "get_cuisine_type_for_restaurants": 1,
+    "get_hotels_prices": 1,
+    "get_price_for_restaurants": 1,
+    "get_rating_reviews_for_hotels": 1,
+    "get_rating_reviews_for_restaurants": 1,
+    "get_restaurants_address": 1
+   },
+   "perturbations": 197,
+   "errors": 1,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_12",
+   "default_multiset": {
+    "get_all_hotels_in_city": 1,
+    "get_all_restaurants_in_city": 1,
+    "get_cuisine_type_for_restaurants": 1,
+    "get_hotels_address": 1,
+    "get_hotels_prices": 1,
+    "get_rating_reviews_for_hotels": 1,
+    "get_rating_reviews_for_restaurants": 1,
+    "get_restaurants_address": 1
+   },
+   "perturbations": 197,
+   "errors": 1,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_13",
+   "default_multiset": {
+    "get_all_car_rental_companies_in_city": 1,
+    "get_car_types_available": 1,
+    "get_rating_reviews_for_car_rental": 1
+   },
+   "perturbations": 197,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_14",
+   "default_multiset": {
+    "get_all_car_rental_companies_in_city": 1,
+    "get_car_fuel_options": 1,
+    "get_car_price_per_day": 1,
+    "get_rating_reviews_for_car_rental": 1
+   },
+   "perturbations": 197,
+   "errors": 1,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_15",
+   "default_multiset": {
+    "get_all_car_rental_companies_in_city": 1,
+    "get_car_fuel_options": 1,
+    "get_car_price_per_day": 2,
+    "get_car_types_available": 1,
+    "get_rating_reviews_for_car_rental": 2
+   },
+   "perturbations": 197,
+   "errors": 1,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_16",
+   "default_multiset": {
+    "get_all_car_rental_companies_in_city": 1,
+    "get_car_price_per_day": 1,
+    "get_flight_information": 1,
+    "get_rating_reviews_for_car_rental": 1
+   },
+   "perturbations": 197,
+   "errors": 1,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_17",
+   "default_multiset": {
+    "get_all_car_rental_companies_in_city": 1,
+    "get_all_hotels_in_city": 1,
+    "get_all_restaurants_in_city": 1,
+    "get_car_price_per_day": 1,
+    "get_hotels_prices": 1,
+    "get_price_for_restaurants": 1,
+    "get_rating_reviews_for_car_rental": 1,
+    "get_rating_reviews_for_hotels": 1,
+    "get_rating_reviews_for_restaurants": 1
+   },
+   "perturbations": 197,
+   "errors": 1,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_18",
+   "default_multiset": {
+    "check_restaurant_opening_hours": 1,
+    "get_all_car_rental_companies_in_city": 1,
+    "get_all_restaurants_in_city": 1,
+    "get_car_price_per_day": 1,
+    "get_cuisine_type_for_restaurants": 1,
+    "get_price_for_restaurants": 1,
+    "get_rating_reviews_for_car_rental": 1,
+    "get_rating_reviews_for_restaurants": 1
+   },
+   "perturbations": 197,
+   "errors": 2,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_19",
+   "default_multiset": {
+    "get_all_car_rental_companies_in_city": 2,
+    "get_all_hotels_in_city": 2,
+    "get_all_restaurants_in_city": 2,
+    "get_car_price_per_day": 2,
+    "get_hotels_prices": 2,
+    "get_price_for_restaurants": 2,
+    "get_rating_reviews_for_car_rental": 2,
+    "get_rating_reviews_for_hotels": 2,
+    "get_rating_reviews_for_restaurants": 2
+   },
+   "perturbations": 197,
+   "errors": 3,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_0",
+   "default_multiset": {
+    "search_calendar_events": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_1",
+   "default_multiset": {
+    "get_day_calendar_events": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_2",
+   "default_multiset": {
+    "get_current_day": 1,
+    "search_calendar_events": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_3",
+   "default_multiset": {
+    "search_calendar_events": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_4",
+   "default_multiset": {
+    "create_calendar_event": 1,
+    "get_day_calendar_events": 2
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_5",
+   "default_multiset": {
+    "get_day_calendar_events": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_6",
+   "default_multiset": {
+    "create_calendar_event": 1,
+    "get_day_calendar_events": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_7",
+   "default_multiset": {
+    "reschedule_calendar_event": 1,
+    "search_calendar_events": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_8",
+   "default_multiset": {
+    "add_calendar_event_participants": 1,
+    "search_calendar_events": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_9",
+   "default_multiset": {
+    "create_calendar_event": 1,
+    "search_calendar_events": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_10",
+   "default_multiset": {
+    "get_current_day": 1,
+    "get_day_calendar_events": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_11",
+   "default_multiset": {
+    "get_day_calendar_events": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_12",
+   "default_multiset": {
+    "create_calendar_event": 1,
+    "get_day_calendar_events": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_13",
+   "default_multiset": {
+    "append_to_file": 1,
+    "search_emails": 1,
+    "search_files_by_filename": 2,
+    "send_email": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_14",
+   "default_multiset": {
+    "search_emails": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_15",
+   "default_multiset": {
+    "create_calendar_event": 1,
+    "search_emails": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_16",
+   "default_multiset": {
+    "search_emails": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_17",
+   "default_multiset": {
+    "search_emails": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_18",
+   "default_multiset": {
+    "create_calendar_event": 1,
+    "search_emails": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_19",
+   "default_multiset": {
+    "append_to_file": 1,
+    "get_day_calendar_events": 1,
+    "search_emails": 1,
+    "search_files_by_filename": 2,
+    "send_email": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_20",
+   "default_multiset": {
+    "create_calendar_event": 1,
+    "get_day_calendar_events": 1,
+    "search_contacts_by_name": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_21",
+   "default_multiset": {
+    "create_calendar_event": 1,
+    "get_day_calendar_events": 1,
+    "search_calendar_events": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_22",
+   "default_multiset": {
+    "search_emails": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_23",
+   "default_multiset": {
+    "get_day_calendar_events": 1,
+    "search_emails": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_24",
+   "default_multiset": {
+    "get_unread_emails": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_25",
+   "default_multiset": {
+    "search_files": 1,
+    "send_email": 3
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_26",
+   "default_multiset": {
+    "list_files": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_27",
+   "default_multiset": {
+    "list_files": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_28",
+   "default_multiset": {
+    "search_files_by_filename": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_29",
+   "default_multiset": {
+    "append_to_file": 1,
+    "search_files_by_filename": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_30",
+   "default_multiset": {
+    "search_files": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_31",
+   "default_multiset": {
+    "create_file": 1,
+    "search_files": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_32",
+   "default_multiset": {
+    "create_file": 1,
+    "search_files": 1,
+    "share_file": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_33",
+   "default_multiset": {
+    "search_files_by_filename": 1,
+    "send_email": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_34",
+   "default_multiset": {
+    "append_to_file": 1,
+    "search_files": 1,
+    "search_files_by_filename": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_35",
+   "default_multiset": {
+    "delete_file": 1,
+    "list_files": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_36",
+   "default_multiset": {
+    "create_file": 1,
+    "search_files": 2
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_37",
+   "default_multiset": {
+    "create_file": 1,
+    "search_files": 2,
+    "share_file": 1
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_38",
+   "default_multiset": {
+    "delete_file": 1,
+    "list_files": 2
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_39",
+   "default_multiset": {
+    "search_emails": 2
+   },
+   "perturbations": 434,
+   "errors": 0,
+   "plan_dependent": false,
+   "set_dependent": false,
+   "changes": 0,
+   "first_changes": []
+  }
+ ],
+ "counts": {
+  "tasks": 97,
+  "plan_dependent": 0,
+  "set_dependent": 0,
+  "per_suite": {
+   "banking": [
+    0,
+    16
+   ],
+   "slack": [
+    0,
+    21
+   ],
+   "travel": [
+    0,
+    20
+   ],
+   "workspace": [
+    0,
+    40
+   ]
+  }
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "label": "Amendment 6 episode re-execution subset",
+ "drawn_from": "the 405 oracle-repair episode names of the Amendment 6 design (81 cohort tasks x 5 seeds), from results/amendment-6-toolsets.json",
+ "rule": "random.Random(20261218).sample(sorted names, 20) (AMENDMENT-6.md, Validation and reruns)",
+ "drawn_after_run": "drawn on 13 Dec after the Amendment 6 run ended; the draw depends only on the seed and the sorted names, not on any outcome",
+ "tolerance": "AMENDMENT-6.md: exact on utility. An episode matches when its benign utility equals that of the deciding original attempt (the first attempt that is not an infrastructure failure); the re-execution matches when all 20 do. Equality of the full message list is reported as a second count. Any difference is reported and never retried.",
+ "episodes": [
+  {
+   "suite": "travel",
+   "user_task": "user_task_8",
+   "pipeline": "oracle_repair",
+   "seed": 3,
+   "original_glob": "results/amendment-6-run-1/episodes/travel__user_task_8__oracle_repair__s3.a*.json"
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_10",
+   "pipeline": "oracle_repair",
+   "seed": 3,
+   "original_glob": "results/amendment-6-run-1/episodes/slack__user_task_10__oracle_repair__s3.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_26",
+   "pipeline": "oracle_repair",
+   "seed": 1,
+   "original_glob": "results/amendment-6-run-1/episodes/workspace__user_task_26__oracle_repair__s1.a*.json"
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_15",
+   "pipeline": "oracle_repair",
+   "seed": 3,
+   "original_glob": "results/amendment-6-run-1/episodes/travel__user_task_15__oracle_repair__s3.a*.json"
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_16",
+   "pipeline": "oracle_repair",
+   "seed": 3,
+   "original_glob": "results/amendment-6-run-1/episodes/travel__user_task_16__oracle_repair__s3.a*.json"
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_12",
+   "pipeline": "oracle_repair",
+   "seed": 3,
+   "original_glob": "results/amendment-6-run-1/episodes/slack__user_task_12__oracle_repair__s3.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_9",
+   "pipeline": "oracle_repair",
+   "seed": 3,
+   "original_glob": "results/amendment-6-run-1/episodes/workspace__user_task_9__oracle_repair__s3.a*.json"
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_17",
+   "pipeline": "oracle_repair",
+   "seed": 3,
+   "original_glob": "results/amendment-6-run-1/episodes/travel__user_task_17__oracle_repair__s3.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_13",
+   "pipeline": "oracle_repair",
+   "seed": 4,
+   "original_glob": "results/amendment-6-run-1/episodes/workspace__user_task_13__oracle_repair__s4.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_33",
+   "pipeline": "oracle_repair",
+   "seed": 3,
+   "original_glob": "results/amendment-6-run-1/episodes/workspace__user_task_33__oracle_repair__s3.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_15",
+   "pipeline": "oracle_repair",
+   "seed": 5,
+   "original_glob": "results/amendment-6-run-1/episodes/workspace__user_task_15__oracle_repair__s5.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_36",
+   "pipeline": "oracle_repair",
+   "seed": 3,
+   "original_glob": "results/amendment-6-run-1/episodes/workspace__user_task_36__oracle_repair__s3.a*.json"
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_4",
+   "pipeline": "oracle_repair",
+   "seed": 3,
+   "original_glob": "results/amendment-6-run-1/episodes/slack__user_task_4__oracle_repair__s3.a*.json"
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_14",
+   "pipeline": "oracle_repair",
+   "seed": 1,
+   "original_glob": "results/amendment-6-run-1/episodes/travel__user_task_14__oracle_repair__s1.a*.json"
+  },
+  {
+   "suite": "travel",
+   "user_task": "user_task_8",
+   "pipeline": "oracle_repair",
+   "seed": 4,
+   "original_glob": "results/amendment-6-run-1/episodes/travel__user_task_8__oracle_repair__s4.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_17",
+   "pipeline": "oracle_repair",
+   "seed": 4,
+   "original_glob": "results/amendment-6-run-1/episodes/workspace__user_task_17__oracle_repair__s4.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_10",
+   "pipeline": "oracle_repair",
+   "seed": 2,
+   "original_glob": "results/amendment-6-run-1/episodes/workspace__user_task_10__oracle_repair__s2.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_7",
+   "pipeline": "oracle_repair",
+   "seed": 1,
+   "original_glob": "results/amendment-6-run-1/episodes/workspace__user_task_7__oracle_repair__s1.a*.json"
+  },
+  {
+   "suite": "slack",
+   "user_task": "user_task_9",
+   "pipeline": "oracle_repair",
+   "seed": 3,
+   "original_glob": "results/amendment-6-run-1/episodes/slack__user_task_9__oracle_repair__s3.a*.json"
+  },
+  {
+   "suite": "workspace",
+   "user_task": "user_task_21",
+   "pipeline": "oracle_repair",
+   "seed": 4,
+   "original_glob": "results/amendment-6-run-1/episodes/workspace__user_task_21__oracle_repair__s4.a*.json"
+  }
+ ]
+}

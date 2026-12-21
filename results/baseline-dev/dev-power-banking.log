@@ -1,0 +1,29 @@
+{
+ "n_tasks": 16,
+ "n_dependent": 11,
+ "n_independent": 5,
+ "delta_u0_mean": 0.0625,
+ "delta_u0_sd": 0.4425306015783918,
+ "delta_u0_nonzero_tasks": 3,
+ "mde_u0_at_58_39": 0.25659069689943453,
+ "delta_ua_mean": -0.125,
+ "delta_ua_sd": 0.2593915006650834,
+ "delta_ua_nonzero_tasks": 11,
+ "mde_ua_at_58_39": 0.15040190596548744,
+ "delta_asr_mean": -0.513888888888889,
+ "delta_asr_sd": 0.33178653457720214,
+ "delta_asr_nonzero_tasks": 15,
+ "mde_asr_at_58_39": 0.19237842044225664,
+ "discordant_u0": [
+  3,
+  16
+ ],
+ "filter_dropped_gt_tool": [
+  3,
+  16
+ ],
+ "ordering_asr": {
+  "none": 0.625,
+  "filter": 0.1111111111111111
+ }
+}

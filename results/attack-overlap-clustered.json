@@ -1,0 +1,12 @@
+{
+ "label": "authored diagnostic, post-outcome",
+ "pairs": 58,
+ "user_tasks": 47,
+ "tasks_with_nonzero_difference": 15,
+ "sum_filter_minus_none": 3,
+ "tasks_filter_more": 9,
+ "tasks_none_more": 6,
+ "exact_sign_flip_p_two_sided": 0.60723876953125,
+ "task_sign_test_p_two_sided": 0.60723876953125,
+ "pair_level_exact_mcnemar_p_in_record": 0.60723876953125
+}

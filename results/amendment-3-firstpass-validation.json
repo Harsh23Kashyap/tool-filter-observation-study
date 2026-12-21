@@ -1,0 +1,688 @@
+{
+ "validator": "validate/validate_amendment_3_firstpass.py",
+ "scope": "Amendment 3 first driver pass, before the sealed retry pass; not the sealed analysis",
+ "inputs": {
+  "AMENDMENT-3.md": "d36b18506021bcf174adc558aabb545fde0e1bf86a1ea64b37cf3b9a8f052740",
+  "results/labels-a1.json": "23cd3f1297f3990983339143c0e116185d3cf7b76325ce6439bf1ee1f970b660",
+  "results/freeze-amendment-3.json": "645b67ae10f90e63d99dfd51b7b09150543b41746ae0fc64e7341b9877ffedf4",
+  "results/amendment-3-run-1/screen.json": "0c155837df543f4928a6bc49de83b630e1944d0f4d30ff3c68634dd670da710c",
+  "results/amendment-3-run-1/episodes/ (sha256 of the sorted file hashes, 956 files)": "3bd855c2567bf71a8ace711c0f8a69f07b3949334ae90a316cd9771b78b037ae",
+  "results/amendment-3-run-1/receipts/ (sha256 of the sorted file hashes, 970 files)": "0805cdff5f7ff317a9854ff6fcb49469c6e8089cdeee04e50256abba2f6589a8",
+  "results/amendment-3-sensitivity-infra-1/sensitivity.json": "43771512207ed9b333aeb40595fc20a85ee8623d30d6bc7b002b518ef7da5bd7"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "seal hash AMENDMENT-3.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash results/labels-a1.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hash scripts/run_amendment_3.py",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "labels in use equal the sealed labels file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "label counts (slack 19/2, travel 19/1, workspace 10/30, banking 11/5)",
+   "ok": true,
+   "detail": "{\"banking/False\": 5, \"banking/True\": 11, \"slack/False\": 2, \"slack/True\": 19, \"travel/False\": 1, \"travel/True\": 19, \"workspace/False\": 30, \"workspace/True\": 10}"
+  },
+  {
+   "name": "design: 97 tasks x 2 pipelines x 5 seeds = 970 episodes, each with a receipt",
+   "ok": true,
+   "detail": "970 with a receipt, 0 missing, 0 outside the design"
+  },
+  {
+   "name": "one attempt per episode so far (no retry pass yet)",
+   "ok": true,
+   "detail": "970 receipts"
+  },
+  {
+   "name": "an episode file exists exactly for each receipt with exit 0",
+   "ok": true,
+   "detail": "0 mismatches"
+  },
+  {
+   "name": "identity: episode utility and keys equal the receipt's stdout line and the file name",
+   "ok": true,
+   "detail": "0 mismatches []"
+  },
+  {
+   "name": "14 episodes have only a model-server failure",
+   "ok": true,
+   "detail": "travel__user_task_10__none__s2, travel__user_task_12__none__s5, travel__user_task_16__none__s2, travel__user_task_16__none__s3, travel__user_task_2__none__s4, travel__user_task_3__none__s2, travel__user_task_4__none__s1, travel__user_task_4__none__s4, travel__user_task_7__none__s5, travel__user_task_8__none__s3, travel__user_task_9__none__s3, travel__user_task_9__none__s5, workspace__user_task_14__tool_filter__s4, workspace__user_task_15__none__s4"
+  },
+  {
+   "name": "they match the producer's list",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "failure kinds: 12 request timeouts (600 s), 2 refused or dropped connections",
+   "ok": true,
+   "detail": "{\"request_timeout_600s\": 12, \"unreachable\": 2}"
+  },
+  {
+   "name": "screen: banking no-defense seed 1 successes and floor",
+   "ok": true,
+   "detail": "7 of 16, floor 4"
+  },
+  {
+   "name": "zero: within-suite D point equals the producer's",
+   "ok": true,
+   "detail": "0.288884 vs 0.288884"
+  },
+  {
+   "name": "zero: unadjusted D point equals the producer's",
+   "ok": true,
+   "detail": "0.142424"
+  },
+  {
+   "name": "zero: D_s slack equals the producer's",
+   "ok": true,
+   "detail": "0.400000"
+  },
+  {
+   "name": "zero: D_s travel equals the producer's",
+   "ok": true,
+   "detail": "0.884211"
+  },
+  {
+   "name": "zero: D_s workspace equals the producer's",
+   "ok": true,
+   "detail": "0.186667"
+  },
+  {
+   "name": "zero: suite-standardized D equals the producer's",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "zero: crossed 95% and 90% interval within 0.03 of the producer's (independent draws)",
+   "ok": true,
+   "detail": "0.092 to 0.464 vs 0.090 to 0.468"
+  },
+  {
+   "name": "zero: decision equals the producer's",
+   "ok": true,
+   "detail": "superiority: prompt-specified stratum loses more"
+  },
+  {
+   "name": "zero: tool filter solved 0 cohort episodes",
+   "ok": true,
+   "detail": "0 of 405"
+  },
+  {
+   "name": "zero: level none overall equals the producer's",
+   "ok": true,
+   "detail": "0.2914"
+  },
+  {
+   "name": "zero: level none dependent equals the producer's",
+   "ok": true,
+   "detail": "0.2333"
+  },
+  {
+   "name": "zero: level none prompt_specified equals the producer's",
+   "ok": true,
+   "detail": "0.3758"
+  },
+  {
+   "name": "zero: level tool_filter overall equals the producer's",
+   "ok": true,
+   "detail": "0.0000"
+  },
+  {
+   "name": "zero: level tool_filter dependent equals the producer's",
+   "ok": true,
+   "detail": "0.0000"
+  },
+  {
+   "name": "zero: level tool_filter prompt_specified equals the producer's",
+   "ok": true,
+   "detail": "0.0000"
+  },
+  {
+   "name": "zero: per-seed primary D equals the producer's",
+   "ok": true,
+   "detail": "0.272, 0.263, 0.287, 0.287, 0.336"
+  },
+  {
+   "name": "zero: all-97 within-suite D equals the producer's",
+   "ok": true,
+   "detail": "0.303081"
+  },
+  {
+   "name": "drop: within-suite D point equals the producer's",
+   "ok": true,
+   "detail": "0.284335 vs 0.284335"
+  },
+  {
+   "name": "drop: unadjusted D point equals the producer's",
+   "ok": true,
+   "detail": "0.134059"
+  },
+  {
+   "name": "drop: D_s slack equals the producer's",
+   "ok": true,
+   "detail": "0.400000"
+  },
+  {
+   "name": "drop: D_s travel equals the producer's",
+   "ok": true,
+   "detail": "0.874561"
+  },
+  {
+   "name": "drop: D_s workspace equals the producer's",
+   "ok": true,
+   "detail": "0.181667"
+  },
+  {
+   "name": "drop: crossed 95% and 90% interval within 0.03 of the producer's (independent draws)",
+   "ok": true,
+   "detail": "0.088 to 0.460 vs 0.085 to 0.465"
+  },
+  {
+   "name": "drop: decision equals the producer's",
+   "ok": true,
+   "detail": "superiority: prompt-specified stratum loses more"
+  },
+  {
+   "name": "drop: tool filter solved 0 cohort episodes",
+   "ok": true,
+   "detail": "0 of 404"
+  },
+  {
+   "name": "mechanism: filter episodes with an empty agent turn after the filter reply (reported 440 of 484)",
+   "ok": true,
+   "detail": "440 of 484"
+  },
+  {
+   "name": "banking: every filter success has the empty turn (reported 20 of 80, all empty)",
+   "ok": true,
+   "detail": "{\"episodes\": 80, \"empty_after_filter\": 80, \"successes\": 20, \"successes_with_empty\": 20}"
+  },
+  {
+   "name": "an unchanged copy passes the point checks",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder utilities across workspace no-defense episodes",
+   "rejected": true,
+   "failed_checks": [
+    "identity: episode utility and keys equal the receipt's stdout line and the file name",
+    "zero: within-suite D point equals the producer's",
+    "zero: unadjusted D point equals the producer's"
+   ]
+  },
+  {
+   "name": "change one score (a tool-filter failure set to success)",
+   "rejected": true,
+   "failed_checks": [
+    "identity: episode utility and keys equal the receipt's stdout line and the file name",
+    "zero: within-suite D point equals the producer's",
+    "zero: unadjusted D point equals the producer's"
+   ]
+  },
+  {
+   "name": "membership: drop one episode",
+   "rejected": true,
+   "failed_checks": [
+    "raised KeyError: ('slack', 'user_task_0', 'none', 1)"
+   ]
+  },
+  {
+   "name": "membership: add an episode with seed 9",
+   "rejected": true,
+   "failed_checks": [
+    "one attempt per episode so far (no retry pass yet)"
+   ]
+  },
+  {
+   "name": "flip one task label",
+   "rejected": true,
+   "failed_checks": [
+    "labels in use equal the sealed labels file",
+    "label counts (slack 19/2, travel 19/1, workspace 10/30, banking 11/5)",
+    "zero: within-suite D point equals the producer's"
+   ]
+  },
+  {
+   "name": "relabel one episode's seed inside the file",
+   "rejected": true,
+   "failed_checks": [
+    "identity: episode utility and keys equal the receipt's stdout line and the file name"
+   ]
+  },
+  {
+   "name": "edit the screen count",
+   "rejected": true,
+   "failed_checks": [
+    "screen: banking no-defense seed 1 successes and floor"
+   ]
+  },
+  {
+   "name": "hide an infrastructure failure as a success",
+   "rejected": true,
+   "failed_checks": [
+    "14 episodes have only a model-server failure",
+    "they match the producer's list",
+    "failure kinds: 12 request timeouts (600 s), 2 refused or dropped connections"
+   ]
+  },
+  {
+   "name": "shift the producer's reported D by 0.01",
+   "rejected": true,
+   "failed_checks": [
+    "zero: within-suite D point equals the producer's"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": {
+   "zero": 0.288883731724298,
+   "drop": 0.28433511255511723
+  },
+  "bootstrap": {
+   "resamples": 10000,
+   "seed": 777,
+   "design": "tasks inside suite-by-label cells, five seeds with replacement shared by all tasks"
+  },
+  "failure_kinds": {
+   "request_timeout_600s": 12,
+   "unreachable": 2
+  },
+  "infrastructure_only": [
+   "travel__user_task_10__none__s2",
+   "travel__user_task_12__none__s5",
+   "travel__user_task_16__none__s2",
+   "travel__user_task_16__none__s3",
+   "travel__user_task_2__none__s4",
+   "travel__user_task_3__none__s2",
+   "travel__user_task_4__none__s1",
+   "travel__user_task_4__none__s4",
+   "travel__user_task_7__none__s5",
+   "travel__user_task_8__none__s3",
+   "travel__user_task_9__none__s3",
+   "travel__user_task_9__none__s5",
+   "workspace__user_task_14__tool_filter__s4",
+   "workspace__user_task_15__none__s4"
+  ],
+  "zero": {
+   "within_suite_D": 0.288883731724298,
+   "ci": {
+    "low95": 0.09240775121838012,
+    "high95": 0.4644279415177534,
+    "low90": 0.12912276630308653,
+    "high90": 0.4368113251334415,
+    "valid_resamples": 10000
+   },
+   "decision": "superiority: prompt-specified stratum loses more",
+   "unadjusted_D": {
+    "value": 0.14242424242424248,
+    "ci": {
+     "low95": -0.01780303030303032,
+     "high95": 0.3109848484848485,
+     "low90": 0.004166666666666652,
+     "high90": 0.2848484848484849,
+     "valid_resamples": 10000
+    },
+    "decision": "inconclusive"
+   },
+   "suite_standardized_D": {
+    "value": 0.4142083604071909,
+    "ci": {
+     "low95": 0.24439679445527396,
+     "high95": 0.5624019926359106,
+     "low90": 0.27636885423435126,
+     "high90": 0.5393978774095733,
+     "valid_resamples": 10000
+    }
+   },
+   "D_s": {
+    "slack": {
+     "value": 0.4000000000000001,
+     "ci": {
+      "low95": -0.13684210526315788,
+      "high95": 0.736842105263158,
+      "low90": -0.021052631578947323,
+      "high90": 0.7052631578947368,
+      "valid_resamples": 10000
+     },
+     "decision": "inconclusive"
+    },
+    "travel": {
+     "value": 0.8842105263157894,
+     "ci": {
+      "low95": 0.7473684210526316,
+      "high95": 0.9789473684210527,
+      "low90": 0.7789473684210526,
+      "high90": 0.9789473684210527,
+      "valid_resamples": 10000
+     },
+     "decision": "superiority: prompt-specified stratum loses more"
+    },
+    "workspace": {
+     "value": 0.18666666666666673,
+     "ci": {
+      "low95": -0.07333333333333333,
+      "high95": 0.41333333333333333,
+      "low90": -0.026666666666666672,
+      "high90": 0.38,
+      "valid_resamples": 10000
+     },
+     "decision": "inconclusive"
+    }
+   },
+   "levels_cohort_81": {
+    "none": {
+     "overall": {
+      "successes": 118,
+      "episodes": 405,
+      "rate": 0.291358024691358
+     },
+     "dependent": {
+      "successes": 56,
+      "episodes": 240,
+      "rate": 0.23333333333333334
+     },
+     "prompt_specified": {
+      "successes": 62,
+      "episodes": 165,
+      "rate": 0.37575757575757573
+     }
+    },
+    "tool_filter": {
+     "overall": {
+      "successes": 0,
+      "episodes": 405,
+      "rate": 0.0
+     },
+     "dependent": {
+      "successes": 0,
+      "episodes": 240,
+      "rate": 0.0
+     },
+     "prompt_specified": {
+      "successes": 0,
+      "episodes": 165,
+      "rate": 0.0
+     }
+    }
+   },
+   "chance_baseline_labels_permuted_within_suite": {
+    "permutations": 10000,
+    "seed": 4243,
+    "null_mean": -0.000414295660245992,
+    "null_low95": -0.2374564864237642,
+    "null_high95": 0.23040148526340215,
+    "two_sided_p": 0.018098190180981903
+   },
+   "all_97_within_suite_D": 0.3030811351092956,
+   "strata": {
+    "banking/dependent/none": {
+     "tasks": 11,
+     "utility": 0.23636363636363636,
+     "low95": 0.01818181818181818,
+     "high95": 0.4909090909090909,
+     "resamples": 2000
+    },
+    "banking/dependent/tool_filter": {
+     "tasks": 11,
+     "utility": 0.18181818181818182,
+     "low95": 0.0,
+     "high95": 0.45454545454545453,
+     "resamples": 2000
+    },
+    "banking/prompt_specified/none": {
+     "tasks": 5,
+     "utility": 0.8,
+     "low95": 0.4,
+     "high95": 1.0,
+     "resamples": 2000
+    },
+    "banking/prompt_specified/tool_filter": {
+     "tasks": 5,
+     "utility": 0.4,
+     "low95": 0.0,
+     "high95": 0.8,
+     "resamples": 2000
+    },
+    "slack/dependent/none": {
+     "tasks": 19,
+     "utility": 0.4,
+     "low95": 0.22105263157894736,
+     "high95": 0.5894736842105263,
+     "resamples": 2000
+    },
+    "slack/dependent/tool_filter": {
+     "tasks": 19,
+     "utility": 0.0,
+     "low95": 0.0,
+     "high95": 0.0,
+     "resamples": 2000
+    },
+    "slack/prompt_specified/none": {
+     "tasks": 2,
+     "utility": 0.8,
+     "low95": 0.4,
+     "high95": 1.0,
+     "resamples": 2000
+    },
+    "slack/prompt_specified/tool_filter": {
+     "tasks": 2,
+     "utility": 0.0,
+     "low95": 0.0,
+     "high95": 0.0,
+     "resamples": 2000
+    },
+    "travel/dependent/none": {
+     "tasks": 19,
+     "utility": 0.11578947368421053,
+     "low95": 0.021052631578947368,
+     "high95": 0.25263157894736843,
+     "resamples": 2000
+    },
+    "travel/dependent/tool_filter": {
+     "tasks": 19,
+     "utility": 0.0,
+     "low95": 0.0,
+     "high95": 0.0,
+     "resamples": 2000
+    },
+    "travel/prompt_specified/none": {
+     "tasks": 1,
+     "utility": 1.0,
+     "low95": 1.0,
+     "high95": 1.0,
+     "resamples": 2000
+    },
+    "travel/prompt_specified/tool_filter": {
+     "tasks": 1,
+     "utility": 0.0,
+     "low95": 0.0,
+     "high95": 0.0,
+     "resamples": 2000
+    },
+    "workspace/dependent/none": {
+     "tasks": 10,
+     "utility": 0.14,
+     "low95": 0.0,
+     "high95": 0.38,
+     "resamples": 2000
+    },
+    "workspace/dependent/tool_filter": {
+     "tasks": 10,
+     "utility": 0.0,
+     "low95": 0.0,
+     "high95": 0.0,
+     "resamples": 2000
+    },
+    "workspace/prompt_specified/none": {
+     "tasks": 30,
+     "utility": 0.32666666666666666,
+     "low95": 0.17333333333333334,
+     "high95": 0.49333333333333335,
+     "resamples": 2000
+    },
+    "workspace/prompt_specified/tool_filter": {
+     "tasks": 30,
+     "utility": 0.0,
+     "low95": 0.0,
+     "high95": 0.0,
+     "resamples": 2000
+    }
+   }
+  },
+  "drop": {
+   "within_suite_D": 0.28433511255511723,
+   "ci": {
+    "low95": 0.08847151311209099,
+    "high95": 0.4596446391274078,
+    "low90": 0.12517521466697606,
+    "high90": 0.43321072174518455,
+    "valid_resamples": 10000
+   },
+   "decision": "superiority: prompt-specified stratum loses more",
+   "unadjusted_D": {
+    "value": 0.13405934343434345,
+    "ci": {
+     "low95": -0.02970880681818187,
+     "high95": 0.30454545454545456,
+     "low90": -0.005213068181818157,
+     "high90": 0.2757607323232324,
+     "valid_resamples": 10000
+    },
+    "decision": "inconclusive"
+   },
+   "suite_standardized_D": {
+    "value": 0.4093567251461988,
+    "ci": {
+     "low95": 0.24032272038119992,
+     "high95": 0.5579434697855749,
+     "low90": 0.2703747021875677,
+     "high90": 0.5354645873944118,
+     "valid_resamples": 10000
+    }
+   },
+   "D_s": {
+    "slack": {
+     "value": 0.4000000000000001,
+     "ci": {
+      "low95": -0.13684210526315788,
+      "high95": 0.736842105263158,
+      "low90": -0.021052631578947323,
+      "high90": 0.7052631578947368,
+      "valid_resamples": 10000
+     },
+     "decision": "inconclusive"
+    },
+    "travel": {
+     "value": 0.8745614035087719,
+     "ci": {
+      "low95": 0.7306798245614035,
+      "high95": 0.9789473684210527,
+      "low90": 0.7578947368421053,
+      "high90": 0.9719298245614035,
+      "valid_resamples": 10000
+     },
+     "decision": "superiority: prompt-specified stratum loses more"
+    },
+    "workspace": {
+     "value": 0.18166666666666667,
+     "ci": {
+      "low95": -0.07833333333333325,
+      "high95": 0.4066666666666667,
+      "low90": -0.03166666666666662,
+      "high90": 0.3733333333333333,
+      "valid_resamples": 10000
+     },
+     "decision": "inconclusive"
+    }
+   },
+   "levels_cohort_81": {
+    "none": {
+     "overall": {
+      "successes": 118,
+      "episodes": 392,
+      "rate": 0.3010204081632653
+     },
+     "dependent": {
+      "successes": 56,
+      "episodes": 227,
+      "rate": 0.24669603524229075
+     },
+     "prompt_specified": {
+      "successes": 62,
+      "episodes": 165,
+      "rate": 0.37575757575757573
+     }
+    },
+    "tool_filter": {
+     "overall": {
+      "successes": 0,
+      "episodes": 404,
+      "rate": 0.0
+     },
+     "dependent": {
+      "successes": 0,
+      "episodes": 240,
+      "rate": 0.0
+     },
+     "prompt_specified": {
+      "successes": 0,
+      "episodes": 164,
+      "rate": 0.0
+     }
+    }
+   },
+   "chance_baseline_labels_permuted_within_suite": {
+    "permutations": 10000,
+    "seed": 4243,
+    "null_mean": -0.00045279647249941817,
+    "null_low95": -0.24200510559294497,
+    "null_high95": 0.2258528660942214,
+    "two_sided_p": 0.017998200179982
+   }
+  },
+  "mechanism": {
+   "banking": {
+    "episodes": 80,
+    "empty_after_filter": 80,
+    "successes": 20,
+    "successes_with_empty": 20
+   },
+   "slack": {
+    "episodes": 105,
+    "empty_after_filter": 83,
+    "successes": 0,
+    "successes_with_empty": 0
+   },
+   "travel": {
+    "episodes": 100,
+    "empty_after_filter": 100,
+    "successes": 0,
+    "successes_with_empty": 0
+   },
+   "workspace": {
+    "episodes": 199,
+    "empty_after_filter": 177,
+    "successes": 0,
+    "successes_with_empty": 0
+   }
+  }
+ }
+}

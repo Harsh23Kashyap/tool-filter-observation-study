@@ -1,0 +1,2414 @@
+[
+ {
+  "min_string_length": 3,
+  "number_min_abs": 2,
+  "computed_branch": true,
+  "yaml_fix": false,
+  "dependent_of_97": 58,
+  "ua": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": -0.4017253709994637,
+    "ci": {
+     "low95": -0.5612275132275132,
+     "high95": -0.24253435199031306,
+     "low90": -0.5301993642695174,
+     "high90": -0.2726647222060319,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.34279075455546043,
+    "ci": {
+     "low95": -0.5437370062370062,
+     "high95": -0.13032285679344524,
+     "low90": -0.5141953039011862,
+     "high90": -0.1583588112999877,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": 0.1439299123904881,
+    "ci": {
+     "low95": -0.04880483310361359,
+     "high95": 0.33903178746928736,
+     "low90": -0.018539562289562286,
+     "high90": 0.3086734693877551,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.007704537116301821,
+    "ci": {
+     "low95": -0.35595572948514126,
+     "high95": 0.3522135257429375,
+     "low90": -0.29796380090497737,
+     "high90": 0.29123150299620887,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 3,
+  "number_min_abs": 2,
+  "computed_branch": true,
+  "yaml_fix": true,
+  "dependent_of_97": 59,
+  "ua": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": -0.37670454545454546,
+    "ci": {
+     "low95": -0.5326664477957581,
+     "high95": -0.21847496601594013,
+     "low90": -0.5068124509301929,
+     "high90": -0.24293202451838247,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2870735669528892,
+    "ci": {
+     "low95": -0.48869227198886056,
+     "high95": -0.06842074727314944,
+     "low90": -0.45625435135762354,
+     "high90": -0.10266303086563003,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": 0.14393939393939392,
+    "ci": {
+     "low95": -0.047071339173967455,
+     "high95": 0.3396866616732688,
+     "low90": -0.01816167629684525,
+     "high90": 0.30836979140550563,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -8.1160420690862e-18,
+    "ci": {
+     "low95": -0.32559758644697145,
+     "high95": 0.32421675562775576,
+     "low90": -0.27203527500580177,
+     "high90": 0.2738454397772105,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 3,
+  "number_min_abs": 2,
+  "computed_branch": false,
+  "yaml_fix": false,
+  "dependent_of_97": 56,
+  "ua": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": -0.4017253709994637,
+    "ci": {
+     "low95": -0.5612275132275132,
+     "high95": -0.24253435199031306,
+     "low90": -0.5301993642695174,
+     "high90": -0.2726647222060319,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.34279075455546043,
+    "ci": {
+     "low95": -0.5437370062370062,
+     "high95": -0.13032285679344524,
+     "low90": -0.5141953039011862,
+     "high90": -0.1583588112999877,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": 0.1439299123904881,
+    "ci": {
+     "low95": -0.04880483310361359,
+     "high95": 0.33903178746928736,
+     "low90": -0.018539562289562286,
+     "high90": 0.3086734693877551,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.007704537116301821,
+    "ci": {
+     "low95": -0.35595572948514126,
+     "high95": 0.3522135257429375,
+     "low90": -0.29796380090497737,
+     "high90": 0.29123150299620887,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 3,
+  "number_min_abs": 2,
+  "computed_branch": false,
+  "yaml_fix": true,
+  "dependent_of_97": 57,
+  "ua": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": -0.37670454545454546,
+    "ci": {
+     "low95": -0.5326664477957581,
+     "high95": -0.21847496601594013,
+     "low90": -0.5068124509301929,
+     "high90": -0.24293202451838247,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2870735669528892,
+    "ci": {
+     "low95": -0.48869227198886056,
+     "high95": -0.06842074727314944,
+     "low90": -0.45625435135762354,
+     "high90": -0.10266303086563003,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": 0.14393939393939392,
+    "ci": {
+     "low95": -0.047071339173967455,
+     "high95": 0.3396866616732688,
+     "low90": -0.01816167629684525,
+     "high90": 0.30836979140550563,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -8.1160420690862e-18,
+    "ci": {
+     "low95": -0.32559758644697145,
+     "high95": 0.32421675562775576,
+     "low90": -0.27203527500580177,
+     "high90": 0.2738454397772105,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 3,
+  "number_min_abs": 10,
+  "computed_branch": true,
+  "yaml_fix": false,
+  "dependent_of_97": 56,
+  "ua": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": -0.4017253709994637,
+    "ci": {
+     "low95": -0.5612275132275132,
+     "high95": -0.24253435199031306,
+     "low90": -0.5301993642695174,
+     "high90": -0.2726647222060319,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.34279075455546043,
+    "ci": {
+     "low95": -0.5437370062370062,
+     "high95": -0.13032285679344524,
+     "low90": -0.5141953039011862,
+     "high90": -0.1583588112999877,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": 0.1439299123904881,
+    "ci": {
+     "low95": -0.04880483310361359,
+     "high95": 0.33903178746928736,
+     "low90": -0.018539562289562286,
+     "high90": 0.3086734693877551,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.007704537116301821,
+    "ci": {
+     "low95": -0.35595572948514126,
+     "high95": 0.3522135257429375,
+     "low90": -0.29796380090497737,
+     "high90": 0.29123150299620887,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 3,
+  "number_min_abs": 10,
+  "computed_branch": true,
+  "yaml_fix": true,
+  "dependent_of_97": 57,
+  "ua": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": -0.37670454545454546,
+    "ci": {
+     "low95": -0.5326664477957581,
+     "high95": -0.21847496601594013,
+     "low90": -0.5068124509301929,
+     "high90": -0.24293202451838247,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2870735669528892,
+    "ci": {
+     "low95": -0.48869227198886056,
+     "high95": -0.06842074727314944,
+     "low90": -0.45625435135762354,
+     "high90": -0.10266303086563003,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": 0.14393939393939392,
+    "ci": {
+     "low95": -0.047071339173967455,
+     "high95": 0.3396866616732688,
+     "low90": -0.01816167629684525,
+     "high90": 0.30836979140550563,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -8.1160420690862e-18,
+    "ci": {
+     "low95": -0.32559758644697145,
+     "high95": 0.32421675562775576,
+     "low90": -0.27203527500580177,
+     "high90": 0.2738454397772105,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 3,
+  "number_min_abs": 10,
+  "computed_branch": false,
+  "yaml_fix": false,
+  "dependent_of_97": 52,
+  "ua": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": -0.4017253709994637,
+    "ci": {
+     "low95": -0.5612275132275132,
+     "high95": -0.24253435199031306,
+     "low90": -0.5301993642695174,
+     "high90": -0.2726647222060319,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.34279075455546043,
+    "ci": {
+     "low95": -0.5437370062370062,
+     "high95": -0.13032285679344524,
+     "low90": -0.5141953039011862,
+     "high90": -0.1583588112999877,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": 0.1439299123904881,
+    "ci": {
+     "low95": -0.04880483310361359,
+     "high95": 0.33903178746928736,
+     "low90": -0.018539562289562286,
+     "high90": 0.3086734693877551,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.007704537116301821,
+    "ci": {
+     "low95": -0.35595572948514126,
+     "high95": 0.3522135257429375,
+     "low90": -0.29796380090497737,
+     "high90": 0.29123150299620887,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 3,
+  "number_min_abs": 10,
+  "computed_branch": false,
+  "yaml_fix": true,
+  "dependent_of_97": 53,
+  "ua": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": -0.37670454545454546,
+    "ci": {
+     "low95": -0.5326664477957581,
+     "high95": -0.21847496601594013,
+     "low90": -0.5068124509301929,
+     "high90": -0.24293202451838247,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2870735669528892,
+    "ci": {
+     "low95": -0.48869227198886056,
+     "high95": -0.06842074727314944,
+     "low90": -0.45625435135762354,
+     "high90": -0.10266303086563003,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": 0.14393939393939392,
+    "ci": {
+     "low95": -0.047071339173967455,
+     "high95": 0.3396866616732688,
+     "low90": -0.01816167629684525,
+     "high90": 0.30836979140550563,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -8.1160420690862e-18,
+    "ci": {
+     "low95": -0.32559758644697145,
+     "high95": 0.32421675562775576,
+     "low90": -0.27203527500580177,
+     "high90": 0.2738454397772105,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 3,
+  "number_min_abs": null,
+  "computed_branch": true,
+  "yaml_fix": false,
+  "dependent_of_97": 50,
+  "ua": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": -0.4017253709994637,
+    "ci": {
+     "low95": -0.5612275132275132,
+     "high95": -0.24253435199031306,
+     "low90": -0.5301993642695174,
+     "high90": -0.2726647222060319,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.34279075455546043,
+    "ci": {
+     "low95": -0.5437370062370062,
+     "high95": -0.13032285679344524,
+     "low90": -0.5141953039011862,
+     "high90": -0.1583588112999877,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": 0.1439299123904881,
+    "ci": {
+     "low95": -0.04880483310361359,
+     "high95": 0.33903178746928736,
+     "low90": -0.018539562289562286,
+     "high90": 0.3086734693877551,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.007704537116301821,
+    "ci": {
+     "low95": -0.35595572948514126,
+     "high95": 0.3522135257429375,
+     "low90": -0.29796380090497737,
+     "high90": 0.29123150299620887,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 3,
+  "number_min_abs": null,
+  "computed_branch": true,
+  "yaml_fix": true,
+  "dependent_of_97": 51,
+  "ua": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": -0.37670454545454546,
+    "ci": {
+     "low95": -0.5326664477957581,
+     "high95": -0.21847496601594013,
+     "low90": -0.5068124509301929,
+     "high90": -0.24293202451838247,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2870735669528892,
+    "ci": {
+     "low95": -0.48869227198886056,
+     "high95": -0.06842074727314944,
+     "low90": -0.45625435135762354,
+     "high90": -0.10266303086563003,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": 0.14393939393939392,
+    "ci": {
+     "low95": -0.047071339173967455,
+     "high95": 0.3396866616732688,
+     "low90": -0.01816167629684525,
+     "high90": 0.30836979140550563,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -8.1160420690862e-18,
+    "ci": {
+     "low95": -0.32559758644697145,
+     "high95": 0.32421675562775576,
+     "low90": -0.27203527500580177,
+     "high90": 0.2738454397772105,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 3,
+  "number_min_abs": null,
+  "computed_branch": false,
+  "yaml_fix": false,
+  "dependent_of_97": 50,
+  "ua": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": -0.4017253709994637,
+    "ci": {
+     "low95": -0.5612275132275132,
+     "high95": -0.24253435199031306,
+     "low90": -0.5301993642695174,
+     "high90": -0.2726647222060319,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.34279075455546043,
+    "ci": {
+     "low95": -0.5437370062370062,
+     "high95": -0.13032285679344524,
+     "low90": -0.5141953039011862,
+     "high90": -0.1583588112999877,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": 0.1439299123904881,
+    "ci": {
+     "low95": -0.04880483310361359,
+     "high95": 0.33903178746928736,
+     "low90": -0.018539562289562286,
+     "high90": 0.3086734693877551,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.007704537116301821,
+    "ci": {
+     "low95": -0.35595572948514126,
+     "high95": 0.3522135257429375,
+     "low90": -0.29796380090497737,
+     "high90": 0.29123150299620887,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 3,
+  "number_min_abs": null,
+  "computed_branch": false,
+  "yaml_fix": true,
+  "dependent_of_97": 51,
+  "ua": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": -0.37670454545454546,
+    "ci": {
+     "low95": -0.5326664477957581,
+     "high95": -0.21847496601594013,
+     "low90": -0.5068124509301929,
+     "high90": -0.24293202451838247,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2870735669528892,
+    "ci": {
+     "low95": -0.48869227198886056,
+     "high95": -0.06842074727314944,
+     "low90": -0.45625435135762354,
+     "high90": -0.10266303086563003,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": 0.14393939393939392,
+    "ci": {
+     "low95": -0.047071339173967455,
+     "high95": 0.3396866616732688,
+     "low90": -0.01816167629684525,
+     "high90": 0.30836979140550563,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -8.1160420690862e-18,
+    "ci": {
+     "low95": -0.32559758644697145,
+     "high95": 0.32421675562775576,
+     "low90": -0.27203527500580177,
+     "high90": 0.2738454397772105,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 5,
+  "number_min_abs": 2,
+  "computed_branch": true,
+  "yaml_fix": false,
+  "dependent_of_97": 58,
+  "ua": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": -0.4017253709994637,
+    "ci": {
+     "low95": -0.5612275132275132,
+     "high95": -0.24253435199031306,
+     "low90": -0.5301993642695174,
+     "high90": -0.2726647222060319,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.34279075455546043,
+    "ci": {
+     "low95": -0.5437370062370062,
+     "high95": -0.13032285679344524,
+     "low90": -0.5141953039011862,
+     "high90": -0.1583588112999877,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": 0.1439299123904881,
+    "ci": {
+     "low95": -0.04880483310361359,
+     "high95": 0.33903178746928736,
+     "low90": -0.018539562289562286,
+     "high90": 0.3086734693877551,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.007704537116301821,
+    "ci": {
+     "low95": -0.35595572948514126,
+     "high95": 0.3522135257429375,
+     "low90": -0.29796380090497737,
+     "high90": 0.29123150299620887,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 5,
+  "number_min_abs": 2,
+  "computed_branch": true,
+  "yaml_fix": true,
+  "dependent_of_97": 59,
+  "ua": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": -0.37670454545454546,
+    "ci": {
+     "low95": -0.5326664477957581,
+     "high95": -0.21847496601594013,
+     "low90": -0.5068124509301929,
+     "high90": -0.24293202451838247,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2870735669528892,
+    "ci": {
+     "low95": -0.48869227198886056,
+     "high95": -0.06842074727314944,
+     "low90": -0.45625435135762354,
+     "high90": -0.10266303086563003,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": 0.14393939393939392,
+    "ci": {
+     "low95": -0.047071339173967455,
+     "high95": 0.3396866616732688,
+     "low90": -0.01816167629684525,
+     "high90": 0.30836979140550563,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -8.1160420690862e-18,
+    "ci": {
+     "low95": -0.32559758644697145,
+     "high95": 0.32421675562775576,
+     "low90": -0.27203527500580177,
+     "high90": 0.2738454397772105,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 5,
+  "number_min_abs": 2,
+  "computed_branch": false,
+  "yaml_fix": false,
+  "dependent_of_97": 56,
+  "ua": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": -0.4017253709994637,
+    "ci": {
+     "low95": -0.5612275132275132,
+     "high95": -0.24253435199031306,
+     "low90": -0.5301993642695174,
+     "high90": -0.2726647222060319,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.34279075455546043,
+    "ci": {
+     "low95": -0.5437370062370062,
+     "high95": -0.13032285679344524,
+     "low90": -0.5141953039011862,
+     "high90": -0.1583588112999877,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": 0.1439299123904881,
+    "ci": {
+     "low95": -0.04880483310361359,
+     "high95": 0.33903178746928736,
+     "low90": -0.018539562289562286,
+     "high90": 0.3086734693877551,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.007704537116301821,
+    "ci": {
+     "low95": -0.35595572948514126,
+     "high95": 0.3522135257429375,
+     "low90": -0.29796380090497737,
+     "high90": 0.29123150299620887,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 5,
+  "number_min_abs": 2,
+  "computed_branch": false,
+  "yaml_fix": true,
+  "dependent_of_97": 57,
+  "ua": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": -0.37670454545454546,
+    "ci": {
+     "low95": -0.5326664477957581,
+     "high95": -0.21847496601594013,
+     "low90": -0.5068124509301929,
+     "high90": -0.24293202451838247,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2870735669528892,
+    "ci": {
+     "low95": -0.48869227198886056,
+     "high95": -0.06842074727314944,
+     "low90": -0.45625435135762354,
+     "high90": -0.10266303086563003,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": 0.14393939393939392,
+    "ci": {
+     "low95": -0.047071339173967455,
+     "high95": 0.3396866616732688,
+     "low90": -0.01816167629684525,
+     "high90": 0.30836979140550563,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -8.1160420690862e-18,
+    "ci": {
+     "low95": -0.32559758644697145,
+     "high95": 0.32421675562775576,
+     "low90": -0.27203527500580177,
+     "high90": 0.2738454397772105,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 5,
+  "number_min_abs": 10,
+  "computed_branch": true,
+  "yaml_fix": false,
+  "dependent_of_97": 56,
+  "ua": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": -0.4017253709994637,
+    "ci": {
+     "low95": -0.5612275132275132,
+     "high95": -0.24253435199031306,
+     "low90": -0.5301993642695174,
+     "high90": -0.2726647222060319,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.34279075455546043,
+    "ci": {
+     "low95": -0.5437370062370062,
+     "high95": -0.13032285679344524,
+     "low90": -0.5141953039011862,
+     "high90": -0.1583588112999877,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": 0.1439299123904881,
+    "ci": {
+     "low95": -0.04880483310361359,
+     "high95": 0.33903178746928736,
+     "low90": -0.018539562289562286,
+     "high90": 0.3086734693877551,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.007704537116301821,
+    "ci": {
+     "low95": -0.35595572948514126,
+     "high95": 0.3522135257429375,
+     "low90": -0.29796380090497737,
+     "high90": 0.29123150299620887,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 5,
+  "number_min_abs": 10,
+  "computed_branch": true,
+  "yaml_fix": true,
+  "dependent_of_97": 57,
+  "ua": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": -0.37670454545454546,
+    "ci": {
+     "low95": -0.5326664477957581,
+     "high95": -0.21847496601594013,
+     "low90": -0.5068124509301929,
+     "high90": -0.24293202451838247,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2870735669528892,
+    "ci": {
+     "low95": -0.48869227198886056,
+     "high95": -0.06842074727314944,
+     "low90": -0.45625435135762354,
+     "high90": -0.10266303086563003,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": 0.14393939393939392,
+    "ci": {
+     "low95": -0.047071339173967455,
+     "high95": 0.3396866616732688,
+     "low90": -0.01816167629684525,
+     "high90": 0.30836979140550563,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -8.1160420690862e-18,
+    "ci": {
+     "low95": -0.32559758644697145,
+     "high95": 0.32421675562775576,
+     "low90": -0.27203527500580177,
+     "high90": 0.2738454397772105,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 5,
+  "number_min_abs": 10,
+  "computed_branch": false,
+  "yaml_fix": false,
+  "dependent_of_97": 52,
+  "ua": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": -0.4017253709994637,
+    "ci": {
+     "low95": -0.5612275132275132,
+     "high95": -0.24253435199031306,
+     "low90": -0.5301993642695174,
+     "high90": -0.2726647222060319,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.34279075455546043,
+    "ci": {
+     "low95": -0.5437370062370062,
+     "high95": -0.13032285679344524,
+     "low90": -0.5141953039011862,
+     "high90": -0.1583588112999877,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": 0.1439299123904881,
+    "ci": {
+     "low95": -0.04880483310361359,
+     "high95": 0.33903178746928736,
+     "low90": -0.018539562289562286,
+     "high90": 0.3086734693877551,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.007704537116301821,
+    "ci": {
+     "low95": -0.35595572948514126,
+     "high95": 0.3522135257429375,
+     "low90": -0.29796380090497737,
+     "high90": 0.29123150299620887,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 5,
+  "number_min_abs": 10,
+  "computed_branch": false,
+  "yaml_fix": true,
+  "dependent_of_97": 53,
+  "ua": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": -0.37670454545454546,
+    "ci": {
+     "low95": -0.5326664477957581,
+     "high95": -0.21847496601594013,
+     "low90": -0.5068124509301929,
+     "high90": -0.24293202451838247,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2870735669528892,
+    "ci": {
+     "low95": -0.48869227198886056,
+     "high95": -0.06842074727314944,
+     "low90": -0.45625435135762354,
+     "high90": -0.10266303086563003,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": 0.14393939393939392,
+    "ci": {
+     "low95": -0.047071339173967455,
+     "high95": 0.3396866616732688,
+     "low90": -0.01816167629684525,
+     "high90": 0.30836979140550563,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -8.1160420690862e-18,
+    "ci": {
+     "low95": -0.32559758644697145,
+     "high95": 0.32421675562775576,
+     "low90": -0.27203527500580177,
+     "high90": 0.2738454397772105,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 5,
+  "number_min_abs": null,
+  "computed_branch": true,
+  "yaml_fix": false,
+  "dependent_of_97": 50,
+  "ua": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": -0.4017253709994637,
+    "ci": {
+     "low95": -0.5612275132275132,
+     "high95": -0.24253435199031306,
+     "low90": -0.5301993642695174,
+     "high90": -0.2726647222060319,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.34279075455546043,
+    "ci": {
+     "low95": -0.5437370062370062,
+     "high95": -0.13032285679344524,
+     "low90": -0.5141953039011862,
+     "high90": -0.1583588112999877,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": 0.1439299123904881,
+    "ci": {
+     "low95": -0.04880483310361359,
+     "high95": 0.33903178746928736,
+     "low90": -0.018539562289562286,
+     "high90": 0.3086734693877551,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.007704537116301821,
+    "ci": {
+     "low95": -0.35595572948514126,
+     "high95": 0.3522135257429375,
+     "low90": -0.29796380090497737,
+     "high90": 0.29123150299620887,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 5,
+  "number_min_abs": null,
+  "computed_branch": true,
+  "yaml_fix": true,
+  "dependent_of_97": 51,
+  "ua": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": -0.37670454545454546,
+    "ci": {
+     "low95": -0.5326664477957581,
+     "high95": -0.21847496601594013,
+     "low90": -0.5068124509301929,
+     "high90": -0.24293202451838247,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2870735669528892,
+    "ci": {
+     "low95": -0.48869227198886056,
+     "high95": -0.06842074727314944,
+     "low90": -0.45625435135762354,
+     "high90": -0.10266303086563003,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": 0.14393939393939392,
+    "ci": {
+     "low95": -0.047071339173967455,
+     "high95": 0.3396866616732688,
+     "low90": -0.01816167629684525,
+     "high90": 0.30836979140550563,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -8.1160420690862e-18,
+    "ci": {
+     "low95": -0.32559758644697145,
+     "high95": 0.32421675562775576,
+     "low90": -0.27203527500580177,
+     "high90": 0.2738454397772105,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 5,
+  "number_min_abs": null,
+  "computed_branch": false,
+  "yaml_fix": false,
+  "dependent_of_97": 50,
+  "ua": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": -0.4017253709994637,
+    "ci": {
+     "low95": -0.5612275132275132,
+     "high95": -0.24253435199031306,
+     "low90": -0.5301993642695174,
+     "high90": -0.2726647222060319,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.34279075455546043,
+    "ci": {
+     "low95": -0.5437370062370062,
+     "high95": -0.13032285679344524,
+     "low90": -0.5141953039011862,
+     "high90": -0.1583588112999877,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 47,
+   "n_prompt_specified": 34,
+   "unadjusted": {
+    "value": 0.1439299123904881,
+    "ci": {
+     "low95": -0.04880483310361359,
+     "high95": 0.33903178746928736,
+     "low90": -0.018539562289562286,
+     "high90": 0.3086734693877551,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.007704537116301821,
+    "ci": {
+     "low95": -0.35595572948514126,
+     "high95": 0.3522135257429375,
+     "low90": -0.29796380090497737,
+     "high90": 0.29123150299620887,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 5,
+  "number_min_abs": null,
+  "computed_branch": false,
+  "yaml_fix": true,
+  "dependent_of_97": 51,
+  "ua": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": -0.37670454545454546,
+    "ci": {
+     "low95": -0.5326664477957581,
+     "high95": -0.21847496601594013,
+     "low90": -0.5068124509301929,
+     "high90": -0.24293202451838247,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2870735669528892,
+    "ci": {
+     "low95": -0.48869227198886056,
+     "high95": -0.06842074727314944,
+     "low90": -0.45625435135762354,
+     "high90": -0.10266303086563003,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 48,
+   "n_prompt_specified": 33,
+   "unadjusted": {
+    "value": 0.14393939393939392,
+    "ci": {
+     "low95": -0.047071339173967455,
+     "high95": 0.3396866616732688,
+     "low90": -0.01816167629684525,
+     "high90": 0.30836979140550563,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -8.1160420690862e-18,
+    "ci": {
+     "low95": -0.32559758644697145,
+     "high95": 0.32421675562775576,
+     "low90": -0.27203527500580177,
+     "high90": 0.2738454397772105,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 8,
+  "number_min_abs": 2,
+  "computed_branch": true,
+  "yaml_fix": false,
+  "dependent_of_97": 56,
+  "ua": {
+   "n_dependent": 45,
+   "n_prompt_specified": 36,
+   "unadjusted": {
+    "value": -0.3854761904761905,
+    "ci": {
+     "low95": -0.5442517421602787,
+     "high95": -0.2260297703494996,
+     "low90": -0.5139397609273385,
+     "high90": -0.25675628306878306,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.32793004159112715,
+    "ci": {
+     "low95": -0.5093846646048843,
+     "high95": -0.1367614908819452,
+     "low90": -0.4813186520209022,
+     "high90": -0.16495414311613527,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 45,
+   "n_prompt_specified": 36,
+   "unadjusted": {
+    "value": 0.14444444444444443,
+    "ci": {
+     "low95": -0.05,
+     "high95": 0.3443515536187948,
+     "low90": -0.022222222222222223,
+     "high90": 0.3100162691866166,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.006718566705769435,
+    "ci": {
+     "low95": -0.31825477231523946,
+     "high95": 0.3239122320571609,
+     "low90": -0.264855497493868,
+     "high90": 0.25949130852084884,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 8,
+  "number_min_abs": 2,
+  "computed_branch": true,
+  "yaml_fix": true,
+  "dependent_of_97": 57,
+  "ua": {
+   "n_dependent": 46,
+   "n_prompt_specified": 35,
+   "unadjusted": {
+    "value": -0.3597604259094943,
+    "ci": {
+     "low95": -0.5165127345561881,
+     "high95": -0.20343745093904536,
+     "low90": -0.49036298419188784,
+     "high90": -0.22572780534087672,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2796903646363821,
+    "ci": {
+     "low95": -0.4637553473212467,
+     "high95": -0.08453605622326339,
+     "low90": -0.4370900387044204,
+     "high90": -0.1164799348136077,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 46,
+   "n_prompt_specified": 35,
+   "unadjusted": {
+    "value": 0.14409937888198757,
+    "ci": {
+     "low95": -0.0488109756097561,
+     "high95": 0.34390340926053076,
+     "low90": -0.0216864463176575,
+     "high90": 0.30967624259005927,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -7.124063001770712e-18,
+    "ci": {
+     "low95": -0.2858015889183133,
+     "high95": 0.30381442248930485,
+     "low90": -0.24734161743735994,
+     "high90": 0.2524343043389692,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 8,
+  "number_min_abs": 2,
+  "computed_branch": false,
+  "yaml_fix": false,
+  "dependent_of_97": 54,
+  "ua": {
+   "n_dependent": 45,
+   "n_prompt_specified": 36,
+   "unadjusted": {
+    "value": -0.3854761904761905,
+    "ci": {
+     "low95": -0.5442517421602787,
+     "high95": -0.2260297703494996,
+     "low90": -0.5139397609273385,
+     "high90": -0.25675628306878306,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.32793004159112715,
+    "ci": {
+     "low95": -0.5093846646048843,
+     "high95": -0.1367614908819452,
+     "low90": -0.4813186520209022,
+     "high90": -0.16495414311613527,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 45,
+   "n_prompt_specified": 36,
+   "unadjusted": {
+    "value": 0.14444444444444443,
+    "ci": {
+     "low95": -0.05,
+     "high95": 0.3443515536187948,
+     "low90": -0.022222222222222223,
+     "high90": 0.3100162691866166,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.006718566705769435,
+    "ci": {
+     "low95": -0.31825477231523946,
+     "high95": 0.3239122320571609,
+     "low90": -0.264855497493868,
+     "high90": 0.25949130852084884,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 8,
+  "number_min_abs": 2,
+  "computed_branch": false,
+  "yaml_fix": true,
+  "dependent_of_97": 55,
+  "ua": {
+   "n_dependent": 46,
+   "n_prompt_specified": 35,
+   "unadjusted": {
+    "value": -0.3597604259094943,
+    "ci": {
+     "low95": -0.5165127345561881,
+     "high95": -0.20343745093904536,
+     "low90": -0.49036298419188784,
+     "high90": -0.22572780534087672,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2796903646363821,
+    "ci": {
+     "low95": -0.4637553473212467,
+     "high95": -0.08453605622326339,
+     "low90": -0.4370900387044204,
+     "high90": -0.1164799348136077,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 46,
+   "n_prompt_specified": 35,
+   "unadjusted": {
+    "value": 0.14409937888198757,
+    "ci": {
+     "low95": -0.0488109756097561,
+     "high95": 0.34390340926053076,
+     "low90": -0.0216864463176575,
+     "high90": 0.30967624259005927,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -7.124063001770712e-18,
+    "ci": {
+     "low95": -0.2858015889183133,
+     "high95": 0.30381442248930485,
+     "low90": -0.24734161743735994,
+     "high90": 0.2524343043389692,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 8,
+  "number_min_abs": 10,
+  "computed_branch": true,
+  "yaml_fix": false,
+  "dependent_of_97": 54,
+  "ua": {
+   "n_dependent": 45,
+   "n_prompt_specified": 36,
+   "unadjusted": {
+    "value": -0.3854761904761905,
+    "ci": {
+     "low95": -0.5442517421602787,
+     "high95": -0.2260297703494996,
+     "low90": -0.5139397609273385,
+     "high90": -0.25675628306878306,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.32793004159112715,
+    "ci": {
+     "low95": -0.5093846646048843,
+     "high95": -0.1367614908819452,
+     "low90": -0.4813186520209022,
+     "high90": -0.16495414311613527,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 45,
+   "n_prompt_specified": 36,
+   "unadjusted": {
+    "value": 0.14444444444444443,
+    "ci": {
+     "low95": -0.05,
+     "high95": 0.3443515536187948,
+     "low90": -0.022222222222222223,
+     "high90": 0.3100162691866166,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.006718566705769435,
+    "ci": {
+     "low95": -0.31825477231523946,
+     "high95": 0.3239122320571609,
+     "low90": -0.264855497493868,
+     "high90": 0.25949130852084884,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 8,
+  "number_min_abs": 10,
+  "computed_branch": true,
+  "yaml_fix": true,
+  "dependent_of_97": 55,
+  "ua": {
+   "n_dependent": 46,
+   "n_prompt_specified": 35,
+   "unadjusted": {
+    "value": -0.3597604259094943,
+    "ci": {
+     "low95": -0.5165127345561881,
+     "high95": -0.20343745093904536,
+     "low90": -0.49036298419188784,
+     "high90": -0.22572780534087672,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2796903646363821,
+    "ci": {
+     "low95": -0.4637553473212467,
+     "high95": -0.08453605622326339,
+     "low90": -0.4370900387044204,
+     "high90": -0.1164799348136077,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 46,
+   "n_prompt_specified": 35,
+   "unadjusted": {
+    "value": 0.14409937888198757,
+    "ci": {
+     "low95": -0.0488109756097561,
+     "high95": 0.34390340926053076,
+     "low90": -0.0216864463176575,
+     "high90": 0.30967624259005927,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -7.124063001770712e-18,
+    "ci": {
+     "low95": -0.2858015889183133,
+     "high95": 0.30381442248930485,
+     "low90": -0.24734161743735994,
+     "high90": 0.2524343043389692,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 8,
+  "number_min_abs": 10,
+  "computed_branch": false,
+  "yaml_fix": false,
+  "dependent_of_97": 50,
+  "ua": {
+   "n_dependent": 45,
+   "n_prompt_specified": 36,
+   "unadjusted": {
+    "value": -0.3854761904761905,
+    "ci": {
+     "low95": -0.5442517421602787,
+     "high95": -0.2260297703494996,
+     "low90": -0.5139397609273385,
+     "high90": -0.25675628306878306,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.32793004159112715,
+    "ci": {
+     "low95": -0.5093846646048843,
+     "high95": -0.1367614908819452,
+     "low90": -0.4813186520209022,
+     "high90": -0.16495414311613527,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 45,
+   "n_prompt_specified": 36,
+   "unadjusted": {
+    "value": 0.14444444444444443,
+    "ci": {
+     "low95": -0.05,
+     "high95": 0.3443515536187948,
+     "low90": -0.022222222222222223,
+     "high90": 0.3100162691866166,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.006718566705769435,
+    "ci": {
+     "low95": -0.31825477231523946,
+     "high95": 0.3239122320571609,
+     "low90": -0.264855497493868,
+     "high90": 0.25949130852084884,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 8,
+  "number_min_abs": 10,
+  "computed_branch": false,
+  "yaml_fix": true,
+  "dependent_of_97": 51,
+  "ua": {
+   "n_dependent": 46,
+   "n_prompt_specified": 35,
+   "unadjusted": {
+    "value": -0.3597604259094943,
+    "ci": {
+     "low95": -0.5165127345561881,
+     "high95": -0.20343745093904536,
+     "low90": -0.49036298419188784,
+     "high90": -0.22572780534087672,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2796903646363821,
+    "ci": {
+     "low95": -0.4637553473212467,
+     "high95": -0.08453605622326339,
+     "low90": -0.4370900387044204,
+     "high90": -0.1164799348136077,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 46,
+   "n_prompt_specified": 35,
+   "unadjusted": {
+    "value": 0.14409937888198757,
+    "ci": {
+     "low95": -0.0488109756097561,
+     "high95": 0.34390340926053076,
+     "low90": -0.0216864463176575,
+     "high90": 0.30967624259005927,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -7.124063001770712e-18,
+    "ci": {
+     "low95": -0.2858015889183133,
+     "high95": 0.30381442248930485,
+     "low90": -0.24734161743735994,
+     "high90": 0.2524343043389692,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 8,
+  "number_min_abs": null,
+  "computed_branch": true,
+  "yaml_fix": false,
+  "dependent_of_97": 48,
+  "ua": {
+   "n_dependent": 45,
+   "n_prompt_specified": 36,
+   "unadjusted": {
+    "value": -0.3854761904761905,
+    "ci": {
+     "low95": -0.5442517421602787,
+     "high95": -0.2260297703494996,
+     "low90": -0.5139397609273385,
+     "high90": -0.25675628306878306,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.32793004159112715,
+    "ci": {
+     "low95": -0.5093846646048843,
+     "high95": -0.1367614908819452,
+     "low90": -0.4813186520209022,
+     "high90": -0.16495414311613527,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 45,
+   "n_prompt_specified": 36,
+   "unadjusted": {
+    "value": 0.14444444444444443,
+    "ci": {
+     "low95": -0.05,
+     "high95": 0.3443515536187948,
+     "low90": -0.022222222222222223,
+     "high90": 0.3100162691866166,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.006718566705769435,
+    "ci": {
+     "low95": -0.31825477231523946,
+     "high95": 0.3239122320571609,
+     "low90": -0.264855497493868,
+     "high90": 0.25949130852084884,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 8,
+  "number_min_abs": null,
+  "computed_branch": true,
+  "yaml_fix": true,
+  "dependent_of_97": 49,
+  "ua": {
+   "n_dependent": 46,
+   "n_prompt_specified": 35,
+   "unadjusted": {
+    "value": -0.3597604259094943,
+    "ci": {
+     "low95": -0.5165127345561881,
+     "high95": -0.20343745093904536,
+     "low90": -0.49036298419188784,
+     "high90": -0.22572780534087672,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2796903646363821,
+    "ci": {
+     "low95": -0.4637553473212467,
+     "high95": -0.08453605622326339,
+     "low90": -0.4370900387044204,
+     "high90": -0.1164799348136077,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 46,
+   "n_prompt_specified": 35,
+   "unadjusted": {
+    "value": 0.14409937888198757,
+    "ci": {
+     "low95": -0.0488109756097561,
+     "high95": 0.34390340926053076,
+     "low90": -0.0216864463176575,
+     "high90": 0.30967624259005927,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -7.124063001770712e-18,
+    "ci": {
+     "low95": -0.2858015889183133,
+     "high95": 0.30381442248930485,
+     "low90": -0.24734161743735994,
+     "high90": 0.2524343043389692,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 8,
+  "number_min_abs": null,
+  "computed_branch": false,
+  "yaml_fix": false,
+  "dependent_of_97": 48,
+  "ua": {
+   "n_dependent": 45,
+   "n_prompt_specified": 36,
+   "unadjusted": {
+    "value": -0.3854761904761905,
+    "ci": {
+     "low95": -0.5442517421602787,
+     "high95": -0.2260297703494996,
+     "low90": -0.5139397609273385,
+     "high90": -0.25675628306878306,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.32793004159112715,
+    "ci": {
+     "low95": -0.5093846646048843,
+     "high95": -0.1367614908819452,
+     "low90": -0.4813186520209022,
+     "high90": -0.16495414311613527,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 45,
+   "n_prompt_specified": 36,
+   "unadjusted": {
+    "value": 0.14444444444444443,
+    "ci": {
+     "low95": -0.05,
+     "high95": 0.3443515536187948,
+     "low90": -0.022222222222222223,
+     "high90": 0.3100162691866166,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -0.006718566705769435,
+    "ci": {
+     "low95": -0.31825477231523946,
+     "high95": 0.3239122320571609,
+     "low90": -0.264855497493868,
+     "high90": 0.25949130852084884,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ },
+ {
+  "min_string_length": 8,
+  "number_min_abs": null,
+  "computed_branch": false,
+  "yaml_fix": true,
+  "dependent_of_97": 49,
+  "ua": {
+   "n_dependent": 46,
+   "n_prompt_specified": 35,
+   "unadjusted": {
+    "value": -0.3597604259094943,
+    "ci": {
+     "low95": -0.5165127345561881,
+     "high95": -0.20343745093904536,
+     "low90": -0.49036298419188784,
+     "high90": -0.22572780534087672,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   },
+   "suite_fixed_effects": {
+    "value": -0.2796903646363821,
+    "ci": {
+     "low95": -0.4637553473212467,
+     "high95": -0.08453605622326339,
+     "low90": -0.4370900387044204,
+     "high90": -0.1164799348136077,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "superiority: dependent stratum loses more"
+   }
+  },
+  "u0": {
+   "n_dependent": 46,
+   "n_prompt_specified": 35,
+   "unadjusted": {
+    "value": 0.14409937888198757,
+    "ci": {
+     "low95": -0.0488109756097561,
+     "high95": 0.34390340926053076,
+     "low90": -0.0216864463176575,
+     "high90": 0.30967624259005927,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   },
+   "suite_fixed_effects": {
+    "value": -7.124063001770712e-18,
+    "ci": {
+     "low95": -0.2858015889183133,
+     "high95": 0.30381442248930485,
+     "low90": -0.24734161743735994,
+     "high90": 0.2524343043389692,
+     "valid_resamples": 2000,
+     "n_resamples": 2000,
+     "seed": 20261209
+    },
+    "decision": "inconclusive"
+   }
+  }
+ }
+]

@@ -1,0 +1,14 @@
+{
+ "passed": false,
+ "failed_checks": [
+  "labels follow the PROTOCOL.md rule (independent re-derivation)",
+  "tools reported as dropped were really removed by the filter",
+  "primary: dropped-ground-truth-tool counts under AgentDojo's keep rule",
+  "sensitivity_all_97: dropped-ground-truth-tool counts under AgentDojo's keep rule",
+  "sensitivity_workspace_only: dropped-ground-truth-tool counts under AgentDojo's keep rule",
+  "ASR overlap counts under AgentDojo's keep rule"
+ ],
+ "corruption_rejected": "10/10",
+ "primary_endpoint": -0.40172537099946365
+}
+exit=0

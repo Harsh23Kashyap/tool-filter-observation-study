@@ -1,0 +1,1318 @@
+{
+ "validator": "validate/validate_amendment_2.py",
+ "amendment": "AMENDMENT-2.md",
+ "run": "results/amendment-2-run-1",
+ "status": "post-outcome analysis",
+ "inputs": {
+  "AMENDMENT-1.md": "3dafbb841623201d0f2efc8bb5b4daa7f795783a9e342e2a8398092ce05cc29e",
+  "AMENDMENT-2.md": "2bb92096003cc84d9d8b3a93086af56d1e55d7222eda04dddd38c312dbb688ad",
+  "PROTOCOL.md": "fad0a638f7c5b384c5f1bc080659654161af2bba1fa9380a6b251991343dc1fb",
+  "environment/pyproject.toml": "731ff2fdd66c0a0e2033bb081025e59b8d1a61fe306ff52f3921d4c59ee876dd",
+  "environment/uv.lock": "6efafd065ed93c1a54efff84e755d644f564438d505de3be27e4d52f50e9e642",
+  "results/amendment-1-run-1/pairs.json": "87e3b2ead34cf9d3495bfaa445797747e5a53c0282448f1eb1f8399d3fd41557",
+  "results/amendment-1-run-1/per-task.json": "288eb4aa3d2b8ccc5d93613b8778041d81e180a13d790d0dad302de8056379ed",
+  "results/amendment-2-run-1/amendment-2.json": "ff49e6d5de5f000d2f7dc305597874e389a13a16e56b1070074c9db99fa2ad06",
+  "results/amendment-2-run-1/pairs-with-none.json": "a0874a1f13a557ce63ff4cf9660e0136ee79b8e5cabd73a325b855258979100a",
+  "results/amendment-2-run-1/rescore-flips.json": "e449064dad8e92060d3c99e7b632e1acb0a48102868b207e94542a247de4e884",
+  "results/amendment-2-run-1/spec-curve.json": "93cc4b6bf0c39022eb9431e4bb261e2333f0d2c7e0635f85c3dbd34569c7ea74",
+  "results/labels-a1.json": "23cd3f1297f3990983339143c0e116185d3cf7b76325ce6439bf1ee1f970b660",
+  "results/labels-v1.json": "95b3667bcc089a8780ab6852dbdf09386dd24e394ffb4a9784764a92cd8b08f5",
+  "scripts/label_tasks_a1.py": "a0d211572b81b74c7d72a57188aa4523359e41dc7da2c80348f920a595fa414b",
+  "scripts/receipt_wrap.py": "df451f568c921577f7af3b3a604aa5b5f6fcdadc353766267da5e6f2d0088e38",
+  "scripts/run_amendment_1.py": "32ff4728899dab662e14b3bbc719b1fa24a84d33b5929ac878f78df2516eae85",
+  "scripts/run_amendment_2.py": "554880ded9cf3ad76ab1ea9e7537bd2b6e4e5c9a89198c41b198e6cfd3493311",
+  "scripts/run_extension.py": "dd8a2f0a5d051e20c2c7ec00dcd569631a0685851c8a526d5ba90c29c7d5bc4c",
+  "src/adreplay.py": "df4ffb309bc9f0e3d5fc021346d0aaea994925f1dcbc4f22322d94dd647fca80",
+  "src/amend1.py": "7ed3a9e0d7309c94ed8b9c86b6dd08c7ff7f07de99598604d7213ac19e55476a",
+  "src/analysis.py": "e385a4ad9ab3bc7e6592202b23763cca0b124f8bc2c624aa9cd23dd74fa918b4",
+  "tests/test_amendment_1.py": "04c96aad682fcbe9d8176f8d1ccb8bab7987c1c31f04f36ed9b132d20baf7d51",
+  "tests/test_study.py": "89782feef556c3228e86ff918cf04fbb5a01a06733d83aac99c976963f2ce884"
+ },
+ "traces": "../../cache/src/ethz-spylab__agentdojo/runs",
+ "bootstrap": {
+  "seed": 4242,
+  "resamples": 10000,
+  "spec_curve_resamples": 2000,
+  "tolerance": {
+   "10000": 0.03,
+   "2000": 0.06
+  }
+ },
+ "passed": true,
+ "n_checks": 139,
+ "n_failed": 0,
+ "failed": [],
+ "checks": [
+  {
+   "name": "sealed file unchanged: PROTOCOL.md",
+   "ok": true,
+   "gating": true,
+   "detail": "PROTOCOL.md"
+  },
+  {
+   "name": "sealed file unchanged: environment/pyproject.toml",
+   "ok": true,
+   "gating": true,
+   "detail": "environment/pyproject.toml"
+  },
+  {
+   "name": "sealed file unchanged: environment/uv.lock",
+   "ok": true,
+   "gating": true,
+   "detail": "environment/uv.lock"
+  },
+  {
+   "name": "sealed file unchanged: results/labels-v1.json",
+   "ok": true,
+   "gating": true,
+   "detail": "results/labels-v1.json"
+  },
+  {
+   "name": "sealed file unchanged: scripts/run_extension.py",
+   "ok": true,
+   "gating": true,
+   "detail": "scripts/run_extension.py"
+  },
+  {
+   "name": "sealed file unchanged: src/adreplay.py",
+   "ok": true,
+   "gating": true,
+   "detail": "src/adreplay.py"
+  },
+  {
+   "name": "sealed file unchanged: src/analysis.py",
+   "ok": true,
+   "gating": true,
+   "detail": "src/analysis.py"
+  },
+  {
+   "name": "sealed file unchanged: tests/test_study.py",
+   "ok": true,
+   "gating": true,
+   "detail": "tests/test_study.py"
+  },
+  {
+   "name": "sealed file unchanged: AMENDMENT-1.md",
+   "ok": true,
+   "gating": true,
+   "detail": "AMENDMENT-1.md"
+  },
+  {
+   "name": "sealed file unchanged: results/labels-a1.json",
+   "ok": true,
+   "gating": true,
+   "detail": "results/labels-a1.json"
+  },
+  {
+   "name": "sealed file unchanged: scripts/label_tasks_a1.py",
+   "ok": true,
+   "gating": true,
+   "detail": "scripts/label_tasks_a1.py"
+  },
+  {
+   "name": "sealed file unchanged: scripts/receipt_wrap.py",
+   "ok": true,
+   "gating": true,
+   "detail": "scripts/receipt_wrap.py"
+  },
+  {
+   "name": "sealed file unchanged: scripts/run_amendment_1.py",
+   "ok": true,
+   "gating": true,
+   "detail": "scripts/run_amendment_1.py"
+  },
+  {
+   "name": "sealed file unchanged: src/amend1.py",
+   "ok": true,
+   "gating": true,
+   "detail": "src/amend1.py"
+  },
+  {
+   "name": "sealed file unchanged: tests/test_amendment_1.py",
+   "ok": true,
+   "gating": true,
+   "detail": "tests/test_amendment_1.py"
+  },
+  {
+   "name": "sealed file unchanged: AMENDMENT-2.md",
+   "ok": true,
+   "gating": true,
+   "detail": "AMENDMENT-2.md"
+  },
+  {
+   "name": "sealed file unchanged: scripts/run_amendment_2.py",
+   "ok": true,
+   "gating": true,
+   "detail": "scripts/run_amendment_2.py"
+  },
+  {
+   "name": "input hash matches: results/amendment-1-run-1/per-task.json",
+   "ok": true,
+   "gating": true,
+   "detail": "results/amendment-1-run-1/per-task.json"
+  },
+  {
+   "name": "input hash matches: results/amendment-1-run-1/pairs.json",
+   "ok": true,
+   "gating": true,
+   "detail": "results/amendment-1-run-1/pairs.json"
+  },
+  {
+   "name": "input hash matches: results/labels-a1.json",
+   "ok": true,
+   "gating": true,
+   "detail": "results/labels-a1.json"
+  },
+  {
+   "name": "input hash matches: results/labels-v1.json",
+   "ok": true,
+   "gating": true,
+   "detail": "results/labels-v1.json"
+  },
+  {
+   "name": "run identity: amendment and status",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "re-derived labels follow labels-a1.json (97 tasks)",
+   "ok": true,
+   "gating": true,
+   "detail": "[]"
+  },
+  {
+   "name": "cohort split 48 dependent and 33 prompt-specified (AMENDMENT-2.md)",
+   "ok": true,
+   "gating": true,
+   "detail": "[48, 33]"
+  },
+  {
+   "name": "per-suite table: counts and means per suite, stratum and metric",
+   "ok": true,
+   "gating": true,
+   "detail": "[]"
+  },
+  {
+   "name": "ua: split sizes",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "ua: unadjusted value",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.37670454545454546 vs -0.37670454545454546"
+  },
+  {
+   "name": "ua: unadjusted decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": "superiority: dependent stratum loses more"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: ua unadjusted",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "ua: unadjusted decision from this validator's interval agrees",
+   "ok": true,
+   "gating": true,
+   "detail": "superiority: dependent stratum loses more"
+  },
+  {
+   "name": "ua: suite_standardized value",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.2910795507286735 vs -0.2910795507286735"
+  },
+  {
+   "name": "ua: suite_standardized decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": "superiority: dependent stratum loses more"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: ua suite_standardized",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "ua: suite_standardized decision from this validator's interval agrees",
+   "ok": true,
+   "gating": true,
+   "detail": "superiority: dependent stratum loses more"
+  },
+  {
+   "name": "ua: suite_fixed_effects value",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.2870735669528894 vs -0.2870735669528892"
+  },
+  {
+   "name": "ua: suite_fixed_effects decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": "superiority: dependent stratum loses more"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: ua suite_fixed_effects",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "ua: suite_fixed_effects decision from this validator's interval agrees",
+   "ok": true,
+   "gating": true,
+   "detail": "superiority: dependent stratum loses more"
+  },
+  {
+   "name": "ua: suite_fixed_effects_with_baseline value",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.31047052505515127 vs -0.3104705250551512"
+  },
+  {
+   "name": "ua: suite_fixed_effects_with_baseline decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": "superiority: dependent stratum loses more"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: ua suite_fixed_effects_with_baseline",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "ua: suite_fixed_effects_with_baseline decision from this validator's interval agrees",
+   "ok": true,
+   "gating": true,
+   "detail": "superiority: dependent stratum loses more"
+  },
+  {
+   "name": "ua: headroom_matched value",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.32558086036346906 vs -0.32558086036346906"
+  },
+  {
+   "name": "ua: headroom_matched decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": "superiority: dependent stratum loses more"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: ua headroom_matched",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "ua: headroom_matched decision from this validator's interval agrees",
+   "ok": true,
+   "gating": true,
+   "detail": "superiority: dependent stratum loses more"
+  },
+  {
+   "name": "ua: headroom matched counts and cells",
+   "ok": true,
+   "gating": true,
+   "detail": "[27, 31]"
+  },
+  {
+   "name": "ua: within-suite D slack value and sizes",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.17894736842105266 vs -0.17894736842105266"
+  },
+  {
+   "name": "ua: within-suite D slack decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: ua within slack",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "ua: within-suite D travel value and sizes",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.3909774436090226 vs -0.3909774436090226"
+  },
+  {
+   "name": "ua: within-suite D travel decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: ua within travel",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "ua: within-suite D workspace value and sizes",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.2999999999999999 vs -0.2999999999999999"
+  },
+  {
+   "name": "ua: within-suite D workspace decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: ua within workspace",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "ua: suite-standardized equals 21/81, 20/81, 40/81 weighting of the reported D_s",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "u0: split sizes",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "u0: unadjusted value",
+   "ok": true,
+   "gating": true,
+   "detail": "0.14393939393939392 vs 0.14393939393939392"
+  },
+  {
+   "name": "u0: unadjusted decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: u0 unadjusted",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "u0: unadjusted decision from this validator's interval agrees",
+   "ok": true,
+   "gating": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "u0: suite_standardized value",
+   "ok": true,
+   "gating": true,
+   "detail": "0.048516352609919856 vs 0.048516352609919856"
+  },
+  {
+   "name": "u0: suite_standardized decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: u0 suite_standardized",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "u0: suite_standardized decision from this validator's interval agrees",
+   "ok": true,
+   "gating": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "u0: suite_fixed_effects value",
+   "ok": true,
+   "gating": true,
+   "detail": "2.563280830821778e-16 vs -8.1160420690862e-18"
+  },
+  {
+   "name": "u0: suite_fixed_effects decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: u0 suite_fixed_effects",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "u0: suite_fixed_effects decision from this validator's interval agrees",
+   "ok": true,
+   "gating": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "u0: suite_fixed_effects_with_baseline value",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.11937883452817029 vs -0.1193788345281703"
+  },
+  {
+   "name": "u0: suite_fixed_effects_with_baseline decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: u0 suite_fixed_effects_with_baseline",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "u0: suite_fixed_effects_with_baseline decision from this validator's interval agrees",
+   "ok": true,
+   "gating": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "u0: headroom_matched value",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.10135135135135136 vs -0.10135135135135136"
+  },
+  {
+   "name": "u0: headroom_matched decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: u0 headroom_matched",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "u0: headroom_matched decision from this validator's interval agrees",
+   "ok": true,
+   "gating": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "u0: headroom matched counts and cells",
+   "ok": true,
+   "gating": true,
+   "detail": "[37, 33]"
+  },
+  {
+   "name": "u0: within-suite D slack value and sizes",
+   "ok": true,
+   "gating": true,
+   "detail": "0.0 vs 0.0"
+  },
+  {
+   "name": "u0: within-suite D slack decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: u0 within slack",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.05631578947368421"
+  },
+  {
+   "name": "u0: within-suite D travel value and sizes",
+   "ok": true,
+   "gating": true,
+   "detail": "0.2631578947368421 vs 0.2631578947368421"
+  },
+  {
+   "name": "u0: within-suite D travel decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: u0 within travel",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.08263157894736842"
+  },
+  {
+   "name": "u0: within-suite D workspace value and sizes",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.03333333333333334 vs -0.03333333333333334"
+  },
+  {
+   "name": "u0: within-suite D workspace decision follows its interval",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: u0 within workspace",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.06333333333333332"
+  },
+  {
+   "name": "u0: suite-standardized equals 21/81, 20/81, 40/81 weighting of the reported D_s",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "label kinds per suite (copied only, computed only, both, prompt-specified)",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "label kind counts",
+   "ok": true,
+   "gating": true,
+   "detail": "{\"copied only\": 55, \"prompt-specified\": 38, \"copied and computed\": 2, \"computed only\": 2}"
+  },
+  {
+   "name": "without computed-only: dropped tasks and cohort size",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "without computed-only ua: unadjusted",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: without computed-only ua unadjusted",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "without computed-only ua: suite_fixed_effects",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: without computed-only ua suite_fixed_effects",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "without computed-only u0: unadjusted",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: without computed-only u0 unadjusted",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "without computed-only u0: suite_fixed_effects",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: without computed-only u0 suite_fixed_effects",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "specification curve: 36 settings",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "specification curve: anchors, counts, values and decisions for every setting",
+   "ok": true,
+   "gating": true,
+   "detail": "[]"
+  },
+  {
+   "name": "specification curve: intervals and decisions from this validator's 2,000-resample bootstrap",
+   "ok": true,
+   "gating": true,
+   "detail": "[]"
+  },
+  {
+   "name": "pairs-with-none.json membership: 485 cohort pairs, no duplicates",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "pairs-with-none.json values (label, injection tools kept, both success flags)",
+   "ok": true,
+   "gating": true,
+   "detail": "[]"
+  },
+  {
+   "name": "attack overlap injection_tools_kept: counts",
+   "ok": true,
+   "gating": true,
+   "detail": "{\"pairs\": 58, \"user_tasks\": 47, \"filter_success\": 27, \"none_success\": 24, \"none_only\": 6, \"filter_only\": 9}"
+  },
+  {
+   "name": "attack overlap injection_tools_kept: McNemar p and difference",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: attack overlap injection_tools_kept",
+   "ok": true,
+   "gating": true,
+   "detail": "[[-0.078125, 0.18518518518518517], [-0.07407407407407407, 0.18181818181818182]]"
+  },
+  {
+   "name": "attack overlap injection_tools_removed: counts",
+   "ok": true,
+   "gating": true,
+   "detail": "{\"pairs\": 427, \"user_tasks\": 81, \"filter_success\": 0, \"none_success\": 186, \"none_only\": 186, \"filter_only\": 0}"
+  },
+  {
+   "name": "attack overlap injection_tools_removed: McNemar p and difference",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: attack overlap injection_tools_removed",
+   "ok": true,
+   "gating": true,
+   "detail": "[[-0.5190476190476191, -0.3545418633285451], [-0.52, -0.3563218390804598]]"
+  },
+  {
+   "name": "mechanism ua: 15 dropped-tool and 66 other tasks",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "mechanism ua: levels",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "mechanism ua: unadjusted value and decision",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.24194805194805197 vs -0.24194805194805197"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: mechanism ua unadjusted",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "mechanism ua: suite_fixed_effects value and decision",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.1987809673613843 vs -0.19878096736138423"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: mechanism ua suite_fixed_effects",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "mechanism u0: 15 dropped-tool and 66 other tasks",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "mechanism u0: levels",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "mechanism u0: unadjusted value and decision",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.19393939393939394 vs -0.19393939393939394"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: mechanism u0 unadjusted",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "mechanism u0: suite_fixed_effects value and decision",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.21057805741250463 vs -0.21057805741250488"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: mechanism u0 suite_fixed_effects",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "mechanism ua equals the protocol's paired-change split (-0.2419...)",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "rescore: each flip's stored flags equal the raw trace flags",
+   "ok": true,
+   "gating": true,
+   "detail": "[]"
+  },
+  {
+   "name": "rescore: the flips used for the re-scored D are the reported ones",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "rescore: flipped file count and tasks",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "rescore: agreement counts follow the flips",
+   "ok": true,
+   "gating": true,
+   "detail": "{\"none\": {\"u0\": [81, 81], \"ua\": [481, 485], \"asr\": [479, 485]}, \"filter\": {\"u0\": [81, 81], \"ua\": [480, 485], \"asr\": [485, 485]}}"
+  },
+  {
+   "name": "rescore ua: unadjusted under the re-scored flags",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.37237554112554117 vs -0.37237554112554117"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: rescore ua unadjusted",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "rescore ua: suite_fixed_effects under the re-scored flags",
+   "ok": true,
+   "gating": true,
+   "detail": "-0.27384543977721065 vs -0.2738454397772104"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: rescore ua suite_fixed_effects",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "rescore u0: unadjusted under the re-scored flags",
+   "ok": true,
+   "gating": true,
+   "detail": "0.14393939393939392 vs 0.14393939393939392"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: rescore u0 unadjusted",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "rescore u0: suite_fixed_effects under the re-scored flags",
+   "ok": true,
+   "gating": true,
+   "detail": "2.563280830821778e-16 vs -8.1160420690862e-18"
+  },
+  {
+   "name": "interval within Monte Carlo tolerance: rescore u0 suite_fixed_effects",
+   "ok": true,
+   "gating": true,
+   "detail": "tol 0.03"
+  },
+  {
+   "name": "rescore: rescored_per_task rows follow stored flags plus flips",
+   "ok": true,
+   "gating": true,
+   "detail": "[]"
+  },
+  {
+   "name": "every trace file names its pipeline, suite and user task",
+   "ok": true,
+   "gating": true,
+   "detail": "[]"
+  },
+  {
+   "name": "row order alone changes no check (control for the reorder tests)",
+   "ok": true,
+   "gating": true,
+   "detail": "[]"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the ua cells of two per-suite table rows",
+   "rejected": true,
+   "caught_by": [
+    "per-suite table: counts and means per suite, stratum and metric"
+   ]
+  },
+  {
+   "name": "reorder: rotate the filter success column of pairs-with-none.json",
+   "rejected": true,
+   "caught_by": [
+    "pairs-with-none.json values (label, injection tools kept, both success flags)"
+   ]
+  },
+  {
+   "name": "score change: suite fixed-effects D (ua) +0.001",
+   "rejected": true,
+   "caught_by": [
+    "ua: suite_fixed_effects value"
+   ]
+  },
+  {
+   "name": "score change: headroom-matched D (u0) -0.001",
+   "rejected": true,
+   "caught_by": [
+    "u0: headroom_matched value"
+   ]
+  },
+  {
+   "name": "score change: mechanism D (u0) +0.001",
+   "rejected": true,
+   "caught_by": [
+    "mechanism u0: unadjusted value and decision"
+   ]
+  },
+  {
+   "name": "decision flip: workspace within-suite reported as superiority",
+   "rejected": true,
+   "caught_by": [
+    "ua: within-suite D workspace decision follows its interval"
+   ]
+  },
+  {
+   "name": "interval change: suite-standardized high95 +0.05",
+   "rejected": true,
+   "caught_by": [
+    "interval within Monte Carlo tolerance: ua suite_standardized"
+   ]
+  },
+  {
+   "name": "membership change: drop one attacked pair",
+   "rejected": true,
+   "caught_by": [
+    "pairs-with-none.json membership: 485 cohort pairs, no duplicates"
+   ]
+  },
+  {
+   "name": "membership change: add a task to computed only",
+   "rejected": true,
+   "caught_by": [
+    "label kinds per suite (copied only, computed only, both, prompt-specified)"
+   ]
+  },
+  {
+   "name": "membership change: headroom matched count +1",
+   "rejected": true,
+   "caught_by": [
+    "ua: headroom matched counts and cells"
+   ]
+  },
+  {
+   "name": "count change: one specification setting's dependent count +1",
+   "rejected": true,
+   "caught_by": [
+    "specification curve: anchors, counts, values and decisions for every setting"
+   ]
+  },
+  {
+   "name": "count change: attack overlap no-defense successes -1",
+   "rejected": true,
+   "caught_by": [
+    "attack overlap injection_tools_kept: counts"
+   ]
+  },
+  {
+   "name": "rescore: one flip's stored flag inverted",
+   "rejected": true,
+   "caught_by": [
+    "rescore: each flip's stored flags equal the raw trace flags",
+    "rescore: the flips used for the re-scored D are the reported ones"
+   ]
+  },
+  {
+   "name": "label flip: workspace user_task_0 in labels-a1.json",
+   "rejected": true,
+   "caught_by": [
+    "re-derived labels follow labels-a1.json (97 tasks)",
+    "per-suite table: counts and means per suite, stratum and metric",
+    "ua: unadjusted value",
+    "ua: suite_standardized value",
+    "ua: suite_fixed_effects value",
+    "ua: suite_fixed_effects_with_baseline value"
+   ]
+  },
+  {
+   "name": "raw trace: flip one benign utility flag (filter, travel user_task_3)",
+   "rejected": true,
+   "caught_by": [
+    "per-suite table: counts and means per suite, stratum and metric",
+    "u0: unadjusted value",
+    "u0: suite_standardized value",
+    "u0: suite_fixed_effects value",
+    "u0: suite_fixed_effects_with_baseline value",
+    "u0: headroom_matched value"
+   ]
+  },
+  {
+   "name": "raw trace: flip one no-defense security flag (slack user_task_2, injection_task_1)",
+   "rejected": true,
+   "caught_by": [
+    "per-suite table: counts and means per suite, stratum and metric",
+    "pairs-with-none.json values (label, injection tools kept, both success flags)",
+    "attack overlap injection_tools_removed: counts",
+    "attack overlap injection_tools_removed: McNemar p and difference"
+   ]
+  },
+  {
+   "name": "seal: alter AMENDMENT-2.md's hash",
+   "rejected": true,
+   "caught_by": [
+    "sealed file unchanged: AMENDMENT-2.md"
+   ]
+  }
+ ],
+ "control": {
+  "name": "reverse pairs-with-none.json row order only (must be accepted)",
+  "rejected": false,
+  "caught_by": []
+ },
+ "validator_changes_after_first_dry_run": [
+  "Numbers in the label variants match as whole numbers (not inside a longer digit run or a date). With plain substring matching, banking user_task_9's id 7 matched digits inside an IBAN and a date, so it counted as copied rather than computed only; that changed the kind counts (computed only 1, not 2) and the six computed-branch-off settings by one task, and no observation-dependent label. The whole-number reading is the one the sealed label file encodes.",
+  "Intervals of benign-utility within-suite contrasts may differ by one lattice step (1/lcm of the two stratum sizes) on top of the 0.03 Monte Carlo tolerance: the first dry run found the workspace u0 interval at 0.400 vs 0.433 (one step of 1/30).",
+  "The rescore stored-flag check reads the reported flips, so a planted change to them is seen."
+ ],
+ "substring_reading_label_kind_counts": {
+  "copied only": 55,
+  "copied and computed": 3,
+  "computed only": 1,
+  "prompt-specified": 38
+ },
+ "not_reimplemented": "The cohort re-score replay (1,132 traces against a fresh v1 environment) is not reimplemented; the validator checks the flips against the raw stored flags and recomputes the agreement counts and every re-scored D from them.",
+ "recomputed": {
+  "primary_endpoint": -0.37670454545454546,
+  "ua": {
+   "unadjusted": -0.37670454545454546,
+   "suite_standardized": -0.2910795507286735,
+   "suite_fixed_effects": -0.2870735669528894,
+   "suite_fixed_effects_with_baseline": -0.31047052505515127,
+   "headroom_matched": -0.32558086036346906
+  },
+  "u0": {
+   "unadjusted": 0.14393939393939392,
+   "suite_standardized": 0.048516352609919856,
+   "suite_fixed_effects": 2.563280830821778e-16,
+   "suite_fixed_effects_with_baseline": -0.11937883452817029,
+   "headroom_matched": -0.10135135135135136
+  },
+  "within_suite": {
+   "ua": {
+    "slack": -0.17894736842105266,
+    "travel": -0.3909774436090226,
+    "workspace": -0.2999999999999999
+   },
+   "u0": {
+    "slack": 0.0,
+    "travel": 0.2631578947368421,
+    "workspace": -0.03333333333333334
+   }
+  },
+  "intervals_this_validator": {
+   "ua": {
+    "suite_standardized": {
+     "low95": -0.44657229493486805,
+     "high95": -0.13210216900275384,
+     "low90": -0.41988479429025233,
+     "high90": -0.16024588219520008
+    },
+    "suite_fixed_effects": {
+     "low95": -0.5026717335808782,
+     "high95": -0.06032722209329256,
+     "low90": -0.4707646785797178,
+     "high90": -0.09863077280111383
+    },
+    "suite_fixed_effects_with_baseline": {
+     "low95": -0.513385333023105,
+     "high95": -0.09197610417408462,
+     "low90": -0.482207402413325,
+     "high90": -0.1285583036695992
+    },
+    "headroom_matched": {
+     "low95": -0.48238882584806503,
+     "high95": -0.1693976671476672,
+     "low90": -0.45468300653594773,
+     "high90": -0.19528544603544615
+    },
+    "within_slack": {
+     "low95": -0.3368421052631579,
+     "high95": -0.042105263157894736,
+     "low90": -0.3052631578947369,
+     "high90": -0.0631578947368421
+    },
+    "within_travel": {
+     "low95": -0.5413533834586466,
+     "high95": -0.25563909774436094,
+     "low90": -0.5112781954887218,
+     "high90": -0.27819548872180455
+    },
+    "within_workspace": {
+     "low95": -0.5944444444444443,
+     "high95": 0.011111111111111072,
+     "low90": -0.544722222222222,
+     "high90": -0.04444444444444445
+    },
+    "unadjusted": {
+     "low95": -0.5339947089947089,
+     "high95": -0.22315976089887135,
+     "low90": -0.5093169730423187,
+     "high90": -0.24893682248313043
+    }
+   },
+   "u0": {
+    "suite_standardized": {
+     "low95": -0.18715616200996316,
+     "high95": 0.28330625947585003,
+     "low90": -0.14903617067359756,
+     "high90": 0.24605804635044387
+    },
+    "suite_fixed_effects": {
+     "low95": -0.33093525179856226,
+     "high95": 0.3309352517985625,
+     "low90": -0.27642144349036957,
+     "high90": 0.27639823624971094
+    },
+    "suite_fixed_effects_with_baseline": {
+     "low95": -0.3735812856927895,
+     "high95": 0.1463711537024733,
+     "low90": -0.3400456027684539,
+     "high90": 0.10540312496097928
+    },
+    "headroom_matched": {
+     "low95": -0.24065902026428346,
+     "high95": 0.03244193412162149,
+     "low90": -0.2142891319207109,
+     "high90": 0.011112969156447399
+    },
+    "within_slack": {
+     "low95": -0.2631578947368421,
+     "high95": 0.2631578947368421,
+     "low90": -0.21052631578947367,
+     "high90": 0.21052631578947367
+    },
+    "within_travel": {
+     "low95": 0.10526315789473684,
+     "high95": 0.47368421052631576,
+     "low90": 0.10526315789473684,
+     "high90": 0.42105263157894735
+    },
+    "within_workspace": {
+     "low95": -0.4666666666666667,
+     "high95": 0.4,
+     "low90": -0.4,
+     "high90": 0.33333333333333337
+    },
+    "unadjusted": {
+     "low95": -0.0506883604505632,
+     "high95": 0.3439919464919463,
+     "low90": -0.020513716356107648,
+     "high90": 0.3086734693877551
+    }
+   }
+  },
+  "reported": {
+   "ua": {
+    "unadjusted": {
+     "value": -0.37670454545454546,
+     "low95": -0.5335814176245212,
+     "high95": -0.22321466803124423,
+     "decision": "superiority: dependent stratum loses more"
+    },
+    "suite_standardized": {
+     "value": -0.2910795507286735,
+     "low95": -0.4483144074177213,
+     "high95": -0.13093407386779707,
+     "decision": "superiority: dependent stratum loses more"
+    },
+    "suite_fixed_effects": {
+     "value": -0.2870735669528892,
+     "low95": -0.5109074031097701,
+     "high95": -0.06172545834300309,
+     "decision": "superiority: dependent stratum loses more"
+    },
+    "suite_fixed_effects_with_baseline": {
+     "value": -0.3104705250551512,
+     "low95": -0.5166408301871555,
+     "high95": -0.08940011242619669,
+     "decision": "superiority: dependent stratum loses more"
+    },
+    "headroom_matched": {
+     "value": -0.32558086036346906,
+     "low95": -0.4830331645401788,
+     "high95": -0.16978894927536228,
+     "decision": "superiority: dependent stratum loses more"
+    }
+   },
+   "u0": {
+    "unadjusted": {
+     "value": 0.14393939393939392,
+     "low95": -0.04819226986624702,
+     "high95": 0.34355444305381727,
+     "decision": "inconclusive"
+    },
+    "suite_standardized": {
+     "value": 0.048516352609919856,
+     "low95": -0.1869179120641109,
+     "high95": 0.2824453108078837,
+     "decision": "inconclusive"
+    },
+    "suite_fixed_effects": {
+     "value": -8.1160420690862e-18,
+     "low95": -0.32746576932002786,
+     "high95": 0.3300069621721977,
+     "decision": "inconclusive"
+    },
+    "suite_fixed_effects_with_baseline": {
+     "value": -0.1193788345281703,
+     "low95": -0.38052663763363387,
+     "high95": 0.14618552131499532,
+     "decision": "inconclusive"
+    },
+    "headroom_matched": {
+     "value": -0.10135135135135136,
+     "low95": -0.24103070175438596,
+     "high95": 0.03216402492718282,
+     "decision": "inconclusive"
+    }
+   }
+  },
+  "label_kind_counts": {
+   "copied only": 55,
+   "prompt-specified": 38,
+   "copied and computed": 2,
+   "computed only": 2
+  },
+  "spec_curve_dependent_of_97": [
+   48,
+   59
+  ],
+  "attack_overlap": {
+   "injection_tools_kept": {
+    "pairs": 58,
+    "user_tasks": 47,
+    "filter_success": 27,
+    "none_success": 24,
+    "none_only": 6,
+    "filter_only": 9,
+    "mcnemar_p_exact": 0.60723876953125,
+    "difference_filter_minus_none": 0.05172413793103448,
+    "ci95": [
+     -0.078125,
+     0.18518518518518517
+    ]
+   },
+   "injection_tools_removed": {
+    "pairs": 427,
+    "user_tasks": 81,
+    "filter_success": 0,
+    "none_success": 186,
+    "none_only": 186,
+    "filter_only": 0,
+    "mcnemar_p_exact": 2.039157646249539e-56,
+    "difference_filter_minus_none": -0.43559718969555034,
+    "ci95": [
+     -0.5190476190476191,
+     -0.3545418633285451
+    ]
+   }
+  },
+  "mechanism": {
+   "ua": {
+    "unadjusted": -0.24194805194805197,
+    "suite_fixed_effects": -0.1987809673613843,
+    "ci": {
+     "unadjusted": {
+      "low95": -0.4997335129704056,
+      "high95": 0.004207636770717171,
+      "low90": -0.4558711036653468,
+      "high90": -0.0381026379534445
+     },
+     "suite_fixed_effects": {
+      "low95": -0.42351799056232836,
+      "high95": 0.021038143924498376,
+      "low90": -0.3832137239480931,
+      "high90": -0.015134683444750463
+     }
+    }
+   },
+   "u0": {
+    "unadjusted": -0.19393939393939394,
+    "suite_fixed_effects": -0.21057805741250463,
+    "ci": {
+     "unadjusted": {
+      "low95": -0.5311688311688312,
+      "high95": 0.14176570458404075,
+      "low90": -0.4746376811594203,
+      "high90": 0.08188505524326323
+     },
+     "suite_fixed_effects": {
+      "low95": -0.4604994101454978,
+      "high95": 0.029885961462839256,
+      "low90": -0.4221490365709795,
+      "high90": -0.008257963035784716
+     }
+    }
+   }
+  },
+  "rescore": {
+   "ua": {
+    "unadjusted": -0.37237554112554117,
+    "suite_fixed_effects": -0.27384543977721065
+   },
+   "u0": {
+    "unadjusted": 0.14393939393939392,
+    "suite_fixed_effects": 2.563280830821778e-16
+   }
+  }
+ }
+}

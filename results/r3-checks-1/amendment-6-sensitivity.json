@@ -1,0 +1,111 @@
+{
+ "label": "post-outcome sensitivity checks (fix round 3, ruling 2); not sealed",
+ "rule": "Amendment 6 sensitivity checks (fix round 3, ruling 2). Post-outcome, not sealed. Calls no model.\n\nFrom stored files only:\n  1. Timeout bounds: pairs decided by a model-call or worker timeout are utility 0 under the sealed rule. Recompute\n     the recovered share and oracle repair minus no defense with every timeout pair of one arm set to 1, the bound\n     that most hurts each estimate, and with every pair that timed out in any arm dropped.\n  2. Filter draws: whether the Amendment 4 filter kept the same tools for all five seeds of a task.\n  3. Resampling sensitivity: the sealed crossed bootstrap against task-cluster resampling (whole tasks with all five\n     seeds, inside suite-by-label cells, and unstratified) and seed-only resampling, 10,000 resamples each.",
+ "timeouts": {
+  "per_arm_pairs": {
+   "none": 12,
+   "tool_filter": 0,
+   "oracle_repair": 1
+  },
+  "per_arm_status": {
+   "none": {
+    "episode": 393,
+    "model_call_timeout": 12
+   },
+   "tool_filter": {
+    "episode": 405
+   },
+   "oracle_repair": {
+    "episode": 404,
+    "model_call_timeout": 1
+   }
+  },
+  "sealed": {
+   "recovered_share": 1.339622641509434,
+   "oracle_minus_none": 0.04444444444444445
+  },
+  "bounds": {
+   "none_timeouts_set_to_1": {
+    "pairs": 12,
+    "recovered_share": 1.0923076923076924,
+    "oracle_minus_none": 0.014814814814814836
+   },
+   "tool_filter_timeouts_set_to_1": {
+    "pairs": 0,
+    "recovered_share": 1.339622641509434,
+    "oracle_minus_none": 0.04444444444444445
+   },
+   "oracle_repair_timeouts_set_to_1": {
+    "pairs": 1,
+    "recovered_share": 1.358490566037736,
+    "oracle_minus_none": 0.04691358024691361
+   },
+   "pairs_with_any_timeout_dropped": {
+    "pairs_dropped": 13,
+    "pairs_kept": 392,
+    "recovered_share": 1.3018867924528301,
+    "oracle_minus_none": 0.040816326530612235
+   }
+  }
+ },
+ "filter_draws": {
+  "tasks": 81,
+  "tasks_by_distinct_kept_sets": {
+   "1": 81
+  },
+  "one_draw_per_task": true,
+  "note": "the Amendment 4 filter ran at temperature 0.0 once per episode; when every task has 1 distinct kept set, its five seeds share one tool set, so seeds do not resample the filter"
+ },
+ "resampling": {
+  "sealed_crossed": {
+   "recovered_share": {
+    "low95": 0.8042490118577074,
+    "high95": 2.6177521008403355,
+    "valid_resamples": 9998
+   },
+   "oracle_minus_none": {
+    "low95": -0.03209876543209875,
+    "high95": 0.12345679012345678,
+    "valid_resamples": 10000
+   }
+  },
+  "task_cluster_stratified": {
+   "recovered_share": {
+    "low95": 0.9333108108108106,
+    "high95": 1.9500304878048778,
+    "valid_resamples": 10000
+   },
+   "oracle_minus_none": {
+    "low95": -0.00987654320987652,
+    "high95": 0.10123456790123458,
+    "valid_resamples": 10000
+   }
+  },
+  "task_cluster_unstratified": {
+   "recovered_share": {
+    "low95": 0.891304347826087,
+    "high95": 2.1250000000000004,
+    "valid_resamples": 10000
+   },
+   "oracle_minus_none": {
+    "low95": -0.01728395061728394,
+    "high95": 0.10617283950617284,
+    "valid_resamples": 10000
+   }
+  },
+  "seeds_only": {
+   "recovered_share": {
+    "low95": 1.0151515151515154,
+    "high95": 1.9210526315789473,
+    "valid_resamples": 10000
+   },
+   "oracle_minus_none": {
+    "low95": 0.002469135802469158,
+    "high95": 0.0888888888888889,
+    "valid_resamples": 10000
+   }
+  },
+  "n_resamples": 10000,
+  "seed": 20261313
+ }
+}

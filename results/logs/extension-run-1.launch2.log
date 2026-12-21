@@ -1,0 +1,47 @@
+
+{"started": "2026-12-09T06:21:46+0530", "finished": "2026-12-09T06:22:07+0530", "returncode": 0, "timed_out": false, "seconds": 21.152}
+{
+ "mean_delta_dependent": -0.06068895643363729,
+ "mean_delta_independent": 0.3410364145658264,
+ "difference": -0.4017253709994637,
+ "ci_primary_seed": {
+  "low": -0.5579030599040858,
+  "high": -0.2505079652634002,
+  "valid_resamples": 10000,
+  "n_resamples": 10000,
+  "seed": 20261209
+ },
+ "ci_extra_seeds": [
+  {
+   "low": -0.5516723033910534,
+   "high": -0.2510049189751399,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 1
+  },
+  {
+   "low": -0.5584628868683336,
+   "high": -0.24956092206271666,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 2
+  },
+  {
+   "low": -0.5569102390038023,
+   "high": -0.25356746031746036,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 3
+  },
+  {
+   "low": -0.5560002573645866,
+   "high": -0.25364899576852024,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 4
+  }
+ ],
+ "outcome": "dependent stratum loses more"
+}
+
+exit=0

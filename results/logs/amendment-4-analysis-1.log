@@ -1,0 +1,1 @@
+{"primary_within_suite_D": {"value": 0.10758876769552098, "ci": {"low95": -0.07881294964028777, "high95": 0.27955674170341144, "low90": -0.04377813877929914, "high90": 0.252557437920631, "valid_resamples": 10000, "n_resamples": 10000, "seed": 20261214}, "decision": "inconclusive"}}

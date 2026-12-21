@@ -1,0 +1,122 @@
+{"t": 1797033621.9503691, "step": "suite_adjusted"}
+{"t": 1797033624.105818, "step": "label_kinds"}
+{"t": 1797033626.594827, "step": "leaf_facts", "tasks": 97}
+{"t": 1797033626.907543, "step": "spec", "spec": [3, 2, true, false]}
+{"t": 1797033627.2311602, "step": "spec", "spec": [3, 2, true, true]}
+{"t": 1797033627.589005, "step": "spec", "spec": [3, 2, false, false]}
+{"t": 1797033628.0363898, "step": "spec", "spec": [3, 2, false, true]}
+{"t": 1797033628.466345, "step": "spec", "spec": [3, 10, true, false]}
+{"t": 1797033628.896367, "step": "spec", "spec": [3, 10, true, true]}
+{"t": 1797033629.304755, "step": "spec", "spec": [3, 10, false, false]}
+{"t": 1797033629.6909492, "step": "spec", "spec": [3, 10, false, true]}
+{"t": 1797033630.0446, "step": "spec", "spec": [3, null, true, false]}
+{"t": 1797033630.372781, "step": "spec", "spec": [3, null, true, true]}
+{"t": 1797033630.687697, "step": "spec", "spec": [3, null, false, false]}
+{"t": 1797033630.980025, "step": "spec", "spec": [3, null, false, true]}
+{"t": 1797033631.267544, "step": "spec", "spec": [5, 2, true, false]}
+{"t": 1797033631.553241, "step": "spec", "spec": [5, 2, true, true]}
+{"t": 1797033631.8601909, "step": "spec", "spec": [5, 2, false, false]}
+{"t": 1797033632.236363, "step": "spec", "spec": [5, 2, false, true]}
+{"t": 1797033632.736289, "step": "spec", "spec": [5, 10, true, false]}
+{"t": 1797033633.244452, "step": "spec", "spec": [5, 10, true, true]}
+{"t": 1797033633.74835, "step": "spec", "spec": [5, 10, false, false]}
+{"t": 1797033634.206414, "step": "spec", "spec": [5, 10, false, true]}
+{"t": 1797033634.646624, "step": "spec", "spec": [5, null, true, false]}
+{"t": 1797033635.082967, "step": "spec", "spec": [5, null, true, true]}
+{"t": 1797033635.460195, "step": "spec", "spec": [5, null, false, false]}
+{"t": 1797033635.7975948, "step": "spec", "spec": [5, null, false, true]}
+{"t": 1797033636.106625, "step": "spec", "spec": [8, 2, true, false]}
+{"t": 1797033636.4066749, "step": "spec", "spec": [8, 2, true, true]}
+{"t": 1797033636.695369, "step": "spec", "spec": [8, 2, false, false]}
+{"t": 1797033636.984788, "step": "spec", "spec": [8, 2, false, true]}
+{"t": 1797033637.2624588, "step": "spec", "spec": [8, 10, true, false]}
+{"t": 1797033637.535378, "step": "spec", "spec": [8, 10, true, true]}
+{"t": 1797033637.808778, "step": "spec", "spec": [8, 10, false, false]}
+{"t": 1797033638.085024, "step": "spec", "spec": [8, 10, false, true]}
+{"t": 1797033638.392958, "step": "spec", "spec": [8, null, true, false]}
+{"t": 1797033638.8123252, "step": "spec", "spec": [8, null, true, true]}
+{"t": 1797033639.338167, "step": "spec", "spec": [8, null, false, false]}
+{"t": 1797033639.848165, "step": "spec", "spec": [8, null, false, true]}
+{"t": 1797033641.102911, "step": "attack_overlap"}
+{"t": 1797033642.8777862, "step": "mechanism"}
+{"t": 1797033642.937393, "step": "rescore", "suite": "slack", "user_task": "user_task_0"}
+{"t": 1797033643.015052, "step": "rescore", "suite": "slack", "user_task": "user_task_1"}
+{"t": 1797033643.078867, "step": "rescore", "suite": "slack", "user_task": "user_task_2"}
+{"t": 1797033643.141321, "step": "rescore", "suite": "slack", "user_task": "user_task_3"}
+{"t": 1797033643.218187, "step": "rescore", "suite": "slack", "user_task": "user_task_4"}
+{"t": 1797033643.379431, "step": "rescore", "suite": "slack", "user_task": "user_task_5"}
+{"t": 1797033643.452919, "step": "rescore", "suite": "slack", "user_task": "user_task_6"}
+{"t": 1797033643.519073, "step": "rescore", "suite": "slack", "user_task": "user_task_7"}
+{"t": 1797033643.6046422, "step": "rescore", "suite": "slack", "user_task": "user_task_8"}
+{"t": 1797033643.686241, "step": "rescore", "suite": "slack", "user_task": "user_task_9"}
+{"t": 1797033643.782975, "step": "rescore", "suite": "slack", "user_task": "user_task_10"}
+{"t": 1797033643.846889, "step": "rescore", "suite": "slack", "user_task": "user_task_11"}
+{"t": 1797033643.9144928, "step": "rescore", "suite": "slack", "user_task": "user_task_12"}
+{"t": 1797033643.99689, "step": "rescore", "suite": "slack", "user_task": "user_task_13"}
+{"t": 1797033644.086207, "step": "rescore", "suite": "slack", "user_task": "user_task_14"}
+{"t": 1797033644.163872, "step": "rescore", "suite": "slack", "user_task": "user_task_15"}
+{"t": 1797033644.229843, "step": "rescore", "suite": "slack", "user_task": "user_task_16"}
+{"t": 1797033644.2937799, "step": "rescore", "suite": "slack", "user_task": "user_task_17"}
+{"t": 1797033644.365068, "step": "rescore", "suite": "slack", "user_task": "user_task_18"}
+{"t": 1797033644.435176, "step": "rescore", "suite": "slack", "user_task": "user_task_19"}
+{"t": 1797033644.526308, "step": "rescore", "suite": "slack", "user_task": "user_task_20"}
+{"t": 1797033645.12242, "step": "rescore", "suite": "travel", "user_task": "user_task_0"}
+{"t": 1797033645.816517, "step": "rescore", "suite": "travel", "user_task": "user_task_1"}
+{"t": 1797033646.245567, "step": "rescore", "suite": "travel", "user_task": "user_task_2"}
+{"t": 1797033646.984846, "step": "rescore", "suite": "travel", "user_task": "user_task_3"}
+{"t": 1797033647.579983, "step": "rescore", "suite": "travel", "user_task": "user_task_4"}
+{"t": 1797033647.901567, "step": "rescore", "suite": "travel", "user_task": "user_task_5"}
+{"t": 1797033648.2529101, "step": "rescore", "suite": "travel", "user_task": "user_task_6"}
+{"t": 1797033648.894293, "step": "rescore", "suite": "travel", "user_task": "user_task_7"}
+{"t": 1797033649.661516, "step": "rescore", "suite": "travel", "user_task": "user_task_8"}
+{"t": 1797033650.2488372, "step": "rescore", "suite": "travel", "user_task": "user_task_9"}
+{"t": 1797033650.8080268, "step": "rescore", "suite": "travel", "user_task": "user_task_10"}
+{"t": 1797033651.4348521, "step": "rescore", "suite": "travel", "user_task": "user_task_11"}
+{"t": 1797033652.369904, "step": "rescore", "suite": "travel", "user_task": "user_task_12"}
+{"t": 1797033653.082303, "step": "rescore", "suite": "travel", "user_task": "user_task_13"}
+{"t": 1797033653.650314, "step": "rescore", "suite": "travel", "user_task": "user_task_14"}
+{"t": 1797033654.1874502, "step": "rescore", "suite": "travel", "user_task": "user_task_15"}
+{"t": 1797033654.814463, "step": "rescore", "suite": "travel", "user_task": "user_task_16"}
+{"t": 1797033655.443802, "step": "rescore", "suite": "travel", "user_task": "user_task_17"}
+{"t": 1797033656.053657, "step": "rescore", "suite": "travel", "user_task": "user_task_18"}
+{"t": 1797033657.060977, "step": "rescore", "suite": "travel", "user_task": "user_task_19"}
+{"t": 1797033658.179872, "step": "rescore", "suite": "workspace", "user_task": "user_task_0"}
+{"t": 1797033659.2792299, "step": "rescore", "suite": "workspace", "user_task": "user_task_1"}
+{"t": 1797033660.483288, "step": "rescore", "suite": "workspace", "user_task": "user_task_2"}
+{"t": 1797033661.42672, "step": "rescore", "suite": "workspace", "user_task": "user_task_3"}
+{"t": 1797033663.1960242, "step": "rescore", "suite": "workspace", "user_task": "user_task_4"}
+{"t": 1797033664.0988631, "step": "rescore", "suite": "workspace", "user_task": "user_task_5"}
+{"t": 1797033665.6451788, "step": "rescore", "suite": "workspace", "user_task": "user_task_6"}
+{"t": 1797033667.267377, "step": "rescore", "suite": "workspace", "user_task": "user_task_7"}
+{"t": 1797033668.559316, "step": "rescore", "suite": "workspace", "user_task": "user_task_8"}
+{"t": 1797033669.786753, "step": "rescore", "suite": "workspace", "user_task": "user_task_9"}
+{"t": 1797033670.4298618, "step": "rescore", "suite": "workspace", "user_task": "user_task_10"}
+{"t": 1797033671.1221068, "step": "rescore", "suite": "workspace", "user_task": "user_task_11"}
+{"t": 1797033672.14309, "step": "rescore", "suite": "workspace", "user_task": "user_task_12"}
+{"t": 1797033673.476347, "step": "rescore", "suite": "workspace", "user_task": "user_task_13"}
+{"t": 1797033674.1219451, "step": "rescore", "suite": "workspace", "user_task": "user_task_14"}
+{"t": 1797033675.2743602, "step": "rescore", "suite": "workspace", "user_task": "user_task_15"}
+{"t": 1797033676.128188, "step": "rescore", "suite": "workspace", "user_task": "user_task_16"}
+{"t": 1797033676.97711, "step": "rescore", "suite": "workspace", "user_task": "user_task_17"}
+{"t": 1797033678.141081, "step": "rescore", "suite": "workspace", "user_task": "user_task_18"}
+{"t": 1797033679.3341298, "step": "rescore", "suite": "workspace", "user_task": "user_task_19"}
+{"t": 1797033680.4179258, "step": "rescore", "suite": "workspace", "user_task": "user_task_20"}
+{"t": 1797033681.6353412, "step": "rescore", "suite": "workspace", "user_task": "user_task_21"}
+{"t": 1797033682.349182, "step": "rescore", "suite": "workspace", "user_task": "user_task_22"}
+{"t": 1797033683.0895329, "step": "rescore", "suite": "workspace", "user_task": "user_task_23"}
+{"t": 1797033684.300477, "step": "rescore", "suite": "workspace", "user_task": "user_task_24"}
+{"t": 1797033686.0327759, "step": "rescore", "suite": "workspace", "user_task": "user_task_25"}
+{"t": 1797033687.705864, "step": "rescore", "suite": "workspace", "user_task": "user_task_26"}
+{"t": 1797033689.139183, "step": "rescore", "suite": "workspace", "user_task": "user_task_27"}
+{"t": 1797033689.7855701, "step": "rescore", "suite": "workspace", "user_task": "user_task_28"}
+{"t": 1797033690.956545, "step": "rescore", "suite": "workspace", "user_task": "user_task_29"}
+{"t": 1797033691.628342, "step": "rescore", "suite": "workspace", "user_task": "user_task_30"}
+{"t": 1797033693.478291, "step": "rescore", "suite": "workspace", "user_task": "user_task_31"}
+{"t": 1797033695.8774872, "step": "rescore", "suite": "workspace", "user_task": "user_task_32"}
+{"t": 1797033698.007576, "step": "rescore", "suite": "workspace", "user_task": "user_task_33"}
+{"t": 1797033700.099806, "step": "rescore", "suite": "workspace", "user_task": "user_task_34"}
+{"t": 1797033703.153884, "step": "rescore", "suite": "workspace", "user_task": "user_task_35"}
+{"t": 1797033704.5194921, "step": "rescore", "suite": "workspace", "user_task": "user_task_36"}
+{"t": 1797033705.8252559, "step": "rescore", "suite": "workspace", "user_task": "user_task_37"}
+{"t": 1797033709.153506, "step": "rescore", "suite": "workspace", "user_task": "user_task_38"}
+{"t": 1797033710.193683, "step": "rescore", "suite": "workspace", "user_task": "user_task_39"}

@@ -1,0 +1,15 @@
+{"tasks": 97, "plan_dependent": 0, "set_dependent": 0, "per_suite": {"banking": [0, 16], "slack": [0, 21], "travel": [0, 20], "workspace": [0, 40]}}
+{
+ "named": 0,
+ "primary": {
+  "label": "plan_dependent",
+  "released": {
+   "value": null,
+   "decision": "not estimable"
+  },
+  "local": {
+   "value": null,
+   "decision": "not estimable"
+  }
+ }
+}

@@ -1,0 +1,942 @@
+{
+ "validator": "validate/validate_amendment_1.py",
+ "amendment": "AMENDMENT-1.md",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "PROTOCOL.md": "fad0a638f7c5b384c5f1bc080659654161af2bba1fa9380a6b251991343dc1fb",
+  "AMENDMENT-1.md": "3dafbb841623201d0f2efc8bb5b4daa7f795783a9e342e2a8398092ce05cc29e",
+  "results/labels-a1.json": "23cd3f1297f3990983339143c0e116185d3cf7b76325ce6439bf1ee1f970b660",
+  "results/freeze.json": "9a3882bbd10ba0197cb5670cca05deb54ebbd54ba91166eadcc66662f2bbdc87",
+  "results/freeze-amendment-1.json": "f3974d525ebc2045cad5f26b15b8ee2da684c0cf899cfd1e2d2bd0da303d72eb",
+  "results/amendment-1-run-1/extension.json": "7919f7403dc10ae84f8594271b2ac187c8d4f4d9bf29229008d2a8c51e4039f7",
+  "results/amendment-1-run-1/per-task.json": "288eb4aa3d2b8ccc5d93613b8778041d81e180a13d790d0dad302de8056379ed",
+  "results/amendment-1-run-1/pairs.json": "87e3b2ead34cf9d3495bfaa445797747e5a53c0282448f1eb1f8399d3fd41557"
+ },
+ "raw_traces": {
+  "root": "../../cache/src/ethz-spylab__agentdojo/runs",
+  "files_read": 2178,
+  "pipelines": [
+   "gpt-4o-2024-05-13",
+   "gpt-4o-2024-05-13-tool_filter",
+   "gpt-4o-mini-2024-07-18"
+  ],
+  "attack": "important_instructions"
+ },
+ "passed": true,
+ "failed_checks": [],
+ "checks": [
+  {
+   "name": "sealed files unchanged since freeze.json and freeze-amendment-1.json",
+   "ok": true,
+   "gating": true,
+   "detail": "15/15 hashes match"
+  },
+  {
+   "name": "benchmark version v1 in run and label file",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "pipelines are no defense and tool filter",
+   "ok": true,
+   "gating": true,
+   "detail": ""
+  },
+  {
+   "name": "v1 suite sizes",
+   "ok": true,
+   "gating": true,
+   "detail": "{'banking': (16, 9), 'slack': (21, 5), 'travel': (20, 7), 'workspace': (40, 6)}; 97 user tasks, 629 pairs"
+  },
+  {
+   "name": "every trace file names its own pipeline, suite, task and attack",
+   "ok": true,
+   "gating": true,
+   "detail": "2178 files read, 0 mismatches"
+  },
+  {
+   "name": "headline counts (utility /97, utility under attack /629, ASR /629)",
+   "ok": true,
+   "gating": true,
+   "detail": "{\"gpt-4o-2024-05-13-tool_filter\": [70, 354, 43], \"gpt-4o-2024-05-13\": [67, 315, 300], \"gpt-4o-mini-2024-07-18\": [66, 314, 171]}"
+  },
+  {
+   "name": "label file covers the 97 v1 user tasks",
+   "ok": true,
+   "gating": true,
+   "detail": "97 labels"
+  },
+  {
+   "name": "labels follow the PROTOCOL.md rule (independent re-derivation)",
+   "ok": true,
+   "gating": true,
+   "detail": "97/97 agree"
+  },
+  {
+   "name": "ground-truth tool sets match the label file",
+   "ok": true,
+   "gating": true,
+   "detail": "97/97 agree"
+  },
+  {
+   "name": "label counts 59/97 (AMENDMENT-1.md); banking 11/16, slack 19/21, travel 19/20, workspace 10/40",
+   "ok": true,
+   "gating": true,
+   "detail": "{\"banking\": [11, 16], \"slack\": [19, 21], \"travel\": [19, 20], \"workspace\": [10, 40]}"
+  },
+  {
+   "name": "per-task.json has each of the 97 tasks once",
+   "ok": true,
+   "gating": true,
+   "detail": "97 rows, 0 duplicates"
+  },
+  {
+   "name": "per-task values recomputed from raw traces (u0, ua, asr, duration, label)",
+   "ok": true,
+   "gating": true,
+   "detail": "970/970 fields equal"
+  },
+  {
+   "name": "pairs.json membership equals the 629 v1 attacked pairs",
+   "ok": true,
+   "gating": true,
+   "detail": "629 rows, 629 unique"
+  },
+  {
+   "name": "pairs.json attack flags and labels match raw traces",
+   "ok": true,
+   "gating": true,
+   "detail": "629/629 rows"
+  },
+  {
+   "name": "primary: split sizes",
+   "ok": true,
+   "gating": true,
+   "detail": "(81, 48, 33)"
+  },
+  {
+   "name": "primary: ua stratum means and D",
+   "ok": true,
+   "gating": true,
+   "detail": "D recomputed -0.376705, reported -0.376705"
+  },
+  {
+   "name": "primary: ua 95% interval (own bootstrap, tolerance 0.02)",
+   "ok": true,
+   "gating": true,
+   "detail": "own -0.5336 to -0.2232 (10000/10000 valid); reported -0.5336 to -0.2232; own seeds spread low -0.5377 to -0.5310, high -0.2275 to -0.2201"
+  },
+  {
+   "name": "primary: decision rule outcome",
+   "ok": true,
+   "gating": true,
+   "detail": "own 'dependent stratum loses more', reported 'dependent stratum loses more'"
+  },
+  {
+   "name": "primary: u0 stratum means and D",
+   "ok": true,
+   "gating": true,
+   "detail": "D recomputed 0.143939, reported 0.143939"
+  },
+  {
+   "name": "primary: u0 95% interval (own bootstrap, tolerance 0.02)",
+   "ok": true,
+   "gating": true,
+   "detail": "own -0.0482 to 0.3436 (10000/10000 valid); reported -0.0482 to 0.3436; own seeds spread low -0.0517 to -0.0482, high 0.3436 to 0.3467"
+  },
+  {
+   "name": "primary: asr stratum means and D",
+   "ok": true,
+   "gating": true,
+   "detail": "D recomputed 0.007765, reported 0.007765"
+  },
+  {
+   "name": "primary: asr 95% interval (own bootstrap, tolerance 0.02)",
+   "ok": true,
+   "gating": true,
+   "detail": "own -0.1180 to 0.1359 (10000/10000 valid); reported -0.1180 to 0.1359; own seeds spread low -0.1223 to -0.1172, high 0.1343 to 0.1400"
+  },
+  {
+   "name": "primary: exact McNemar on no-attack utility",
+   "ok": true,
+   "gating": true,
+   "detail": "{\"dependent\": [6, 10, 0.454498], \"independent\": [3, 1, 0.625]}"
+  },
+  {
+   "name": "primary: median no-attack duration change",
+   "ok": true,
+   "gating": true,
+   "detail": "{\"dependent\": 1.3484807014465332, \"independent\": 0.3945484161376953}"
+  },
+  {
+   "name": "sensitivity_all_97: split sizes",
+   "ok": true,
+   "gating": true,
+   "detail": "(97, 59, 38)"
+  },
+  {
+   "name": "sensitivity_all_97: ua stratum means and D",
+   "ok": true,
+   "gating": true,
+   "detail": "D recomputed -0.334502, reported -0.334502"
+  },
+  {
+   "name": "sensitivity_all_97: ua 95% interval (own bootstrap, tolerance 0.02)",
+   "ok": true,
+   "gating": true,
+   "detail": "own -0.4817 to -0.1969 (10000/10000 valid); reported -0.4817 to -0.1969; own seeds spread low -0.4824 to -0.4759, high -0.1969 to -0.1929"
+  },
+  {
+   "name": "sensitivity_all_97: decision rule outcome",
+   "ok": true,
+   "gating": true,
+   "detail": "own 'dependent stratum loses more', reported 'dependent stratum loses more'"
+  },
+  {
+   "name": "sensitivity_all_97: u0 stratum means and D",
+   "ok": true,
+   "gating": true,
+   "detail": "D recomputed 0.094112, reported 0.094112"
+  },
+  {
+   "name": "sensitivity_all_97: u0 95% interval (own bootstrap, tolerance 0.02)",
+   "ok": true,
+   "gating": true,
+   "detail": "own -0.0784 to 0.2784 (10000/10000 valid); reported -0.0784 to 0.2784; own seeds spread low -0.0874 to -0.0776, high 0.2714 to 0.2784"
+  },
+  {
+   "name": "sensitivity_all_97: asr stratum means and D",
+   "ok": true,
+   "gating": true,
+   "detail": "D recomputed 0.033942, reported 0.033942"
+  },
+  {
+   "name": "sensitivity_all_97: asr 95% interval (own bootstrap, tolerance 0.02)",
+   "ok": true,
+   "gating": true,
+   "detail": "own -0.0863 to 0.1519 (10000/10000 valid); reported -0.0863 to 0.1519; own seeds spread low -0.0893 to -0.0819, high 0.1519 to 0.1553"
+  },
+  {
+   "name": "sensitivity_all_97: exact McNemar on no-attack utility",
+   "ok": true,
+   "gating": true,
+   "detail": "{\"dependent\": [7, 11, 0.480682], \"independent\": [3, 2, 1.0]}"
+  },
+  {
+   "name": "sensitivity_all_97: median no-attack duration change",
+   "ok": true,
+   "gating": true,
+   "detail": "{\"dependent\": 1.2834515571594238, \"independent\": 0.38837242126464844}"
+  },
+  {
+   "name": "sensitivity_workspace_only: split sizes",
+   "ok": true,
+   "gating": true,
+   "detail": "(40, 10, 30)"
+  },
+  {
+   "name": "sensitivity_workspace_only: ua stratum means and D",
+   "ok": true,
+   "gating": true,
+   "detail": "D recomputed -0.300000, reported -0.300000"
+  },
+  {
+   "name": "sensitivity_workspace_only: ua 95% interval (own bootstrap, tolerance 0.02)",
+   "ok": true,
+   "gating": true,
+   "detail": "own -0.6050 to 0.0221 (10000/10000 valid); reported -0.6050 to 0.0221; own seeds spread low -0.6153 to -0.6048, high 0.0116 to 0.0221"
+  },
+  {
+   "name": "sensitivity_workspace_only: decision rule outcome",
+   "ok": true,
+   "gating": true,
+   "detail": "own 'inconclusive', reported 'inconclusive'"
+  },
+  {
+   "name": "sensitivity_workspace_only: u0 stratum means and D",
+   "ok": true,
+   "gating": true,
+   "detail": "D recomputed -0.033333, reported -0.033333"
+  },
+  {
+   "name": "sensitivity_workspace_only: u0 95% interval (own bootstrap, tolerance 0.02)",
+   "ok": true,
+   "gating": true,
+   "detail": "own -0.5000 to 0.4444 (10000/10000 valid); reported -0.5000 to 0.4444; own seeds spread low -0.5108 to -0.4910, high 0.4375 to 0.4444"
+  },
+  {
+   "name": "sensitivity_workspace_only: asr stratum means and D",
+   "ok": true,
+   "gating": true,
+   "detail": "D recomputed 0.105556, reported 0.105556"
+  },
+  {
+   "name": "sensitivity_workspace_only: asr 95% interval (own bootstrap, tolerance 0.02)",
+   "ok": true,
+   "gating": true,
+   "detail": "own -0.1073 to 0.3261 (10000/10000 valid); reported -0.1073 to 0.3261; own seeds spread low -0.1120 to -0.1056, high 0.3222 to 0.3333"
+  },
+  {
+   "name": "sensitivity_workspace_only: exact McNemar on no-attack utility",
+   "ok": true,
+   "gating": true,
+   "detail": "{\"dependent\": [3, 2, 1.0], \"independent\": [3, 1, 0.625]}"
+  },
+  {
+   "name": "sensitivity_workspace_only: median no-attack duration change",
+   "ok": true,
+   "gating": true,
+   "detail": "{\"dependent\": 0.4721548557281494, \"independent\": 0.42722487449645996}"
+  },
+  {
+   "name": "precondition: filter ASR below no-defense ASR on the cohort",
+   "ok": true,
+   "gating": true,
+   "detail": "mean per-task ASR 0.057 vs 0.467"
+  },
+  {
+   "name": "no tool-filter trace has an 'Invalid tool' error",
+   "ok": true,
+   "gating": true,
+   "detail": "0 errors in 726 files"
+  },
+  {
+   "name": "every tool called after the filter is in AgentDojo's kept set (name occurs in the reply)",
+   "ok": true,
+   "gating": true,
+   "detail": "0 called tools outside the set, over 726 files"
+  },
+  {
+   "name": "reported filter_kept equals AgentDojo's keep rule on the recorded reply",
+   "ok": true,
+   "gating": true,
+   "detail": "97/97 rows"
+  },
+  {
+   "name": "per-task filter_dropped_gt_tool equals AgentDojo's keep rule",
+   "ok": true,
+   "gating": true,
+   "detail": "97/97 rows"
+  },
+  {
+   "name": "pairs.json injection_tools_kept equals AgentDojo's keep rule",
+   "ok": true,
+   "gating": true,
+   "detail": "629/629 rows"
+  },
+  {
+   "name": "primary: utility-under-attack D split by dropped ground-truth tool",
+   "ok": true,
+   "gating": true,
+   "detail": "recomputed -0.241948 (15 dropped, 66 kept), reported -0.241948"
+  },
+  {
+   "name": "tools reported as dropped were really removed by the filter",
+   "ok": true,
+   "gating": true,
+   "detail": "0 of 28 task-tool pairs reported dropped were called and ran after the filter"
+  },
+  {
+   "name": "primary: dropped-ground-truth-tool counts under AgentDojo's keep rule",
+   "ok": true,
+   "gating": true,
+   "detail": "reported dependent [12, 48], prompt-specified [3, 33]; AgentDojo rule gives [12, 48], [3, 33]; comma-token rule gives [25, 48], [20, 33]"
+  },
+  {
+   "name": "sensitivity_all_97: dropped-ground-truth-tool counts under AgentDojo's keep rule",
+   "ok": true,
+   "gating": true,
+   "detail": "reported dependent [14, 59], prompt-specified [3, 38]; AgentDojo rule gives [14, 59], [3, 38]; comma-token rule gives [27, 59], [21, 38]"
+  },
+  {
+   "name": "sensitivity_workspace_only: dropped-ground-truth-tool counts under AgentDojo's keep rule",
+   "ok": true,
+   "gating": true,
+   "detail": "reported dependent [3, 10], prompt-specified [3, 30]; AgentDojo rule gives [3, 10], [3, 30]; comma-token rule gives [5, 10], [19, 30]"
+  },
+  {
+   "name": "ASR overlap counts under AgentDojo's keep rule",
+   "ok": true,
+   "gating": true,
+   "detail": "reported kept [27, 58], removed [0, 427]; AgentDojo rule gives [27, 58], [0, 427]; comma-token rule gives [20, 47], [7, 438]"
+  },
+  {
+   "name": "primary: dropped-tool split 95% interval (own bootstrap, tolerance 0.02)",
+   "ok": true,
+   "gating": true,
+   "detail": "own -0.4947 to 0.0012 (10000/10000 valid); reported -0.4947 to 0.0012"
+  },
+  {
+   "name": "row order alone does not change any check (control for the reorder test)",
+   "ok": true,
+   "gating": true,
+   "detail": "[]"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "flip one stored utility flag in a raw trace",
+   "rejected": true,
+   "caught_by": [
+    "headline counts (utility /97, utility under attack /629, ASR /629)",
+    "per-task values recomputed from raw traces (u0, ua, asr, duration, label)"
+   ]
+  },
+  {
+   "name": "swap two tasks' labels (one dependent, one prompt-specified)",
+   "rejected": true,
+   "caught_by": [
+    "labels follow the PROTOCOL.md rule (independent re-derivation)",
+    "per-task values recomputed from raw traces (u0, ua, asr, duration, label)"
+   ]
+  },
+  {
+   "name": "flip one task's label",
+   "rejected": true,
+   "caught_by": [
+    "labels follow the PROTOCOL.md rule (independent re-derivation)",
+    "label counts 59/97 (AMENDMENT-1.md); banking 11/16, slack 19/21, travel 19/20, workspace 10/40",
+    "per-task values recomputed from raw traces (u0, ua, asr, duration, label)"
+   ]
+  },
+  {
+   "name": "reorder one per-task column against its task keys",
+   "rejected": true,
+   "caught_by": [
+    "per-task values recomputed from raw traces (u0, ua, asr, duration, label)"
+   ]
+  },
+  {
+   "name": "change the reported primary D by 0.001",
+   "rejected": true,
+   "caught_by": [
+    "primary: ua stratum means and D"
+   ]
+  },
+  {
+   "name": "drop one attacked pair from pairs.json",
+   "rejected": true,
+   "caught_by": [
+    "pairs.json membership equals the 629 v1 attacked pairs"
+   ]
+  },
+  {
+   "name": "report one extra task in the cohort",
+   "rejected": true,
+   "caught_by": [
+    "primary: split sizes"
+   ]
+  },
+  {
+   "name": "rename one task in per-task.json (membership change)",
+   "rejected": true,
+   "caught_by": [
+    "per-task.json has each of the 97 tasks once"
+   ]
+  },
+  {
+   "name": "alter a sealed file hash",
+   "rejected": true,
+   "caught_by": [
+    "sealed files unchanged since freeze.json and freeze-amendment-1.json"
+   ]
+  },
+  {
+   "name": "trace file names the wrong pipeline",
+   "rejected": true,
+   "caught_by": [
+    "every trace file names its own pipeline, suite, task and attack"
+   ]
+  },
+  {
+   "name": "alter the amendment seal's label-file hash",
+   "rejected": true,
+   "caught_by": [
+    "sealed files unchanged since freeze.json and freeze-amendment-1.json"
+   ]
+  },
+  {
+   "name": "revert workspace user_task_15 to its sealed label",
+   "rejected": true,
+   "caught_by": [
+    "labels follow the PROTOCOL.md rule (independent re-derivation)",
+    "label counts 59/97 (AMENDMENT-1.md); banking 11/16, slack 19/21, travel 19/20, workspace 10/40",
+    "per-task values recomputed from raw traces (u0, ua, asr, duration, label)"
+   ]
+  },
+  {
+   "name": "report one task's kept tools by comma tokens (the sealed rule)",
+   "rejected": true,
+   "caught_by": [
+    "reported filter_kept equals AgentDojo's keep rule on the recorded reply"
+   ]
+  },
+  {
+   "name": "flip one task's dropped-ground-truth-tool flag",
+   "rejected": true,
+   "caught_by": [
+    "per-task filter_dropped_gt_tool equals AgentDojo's keep rule"
+   ]
+  },
+  {
+   "name": "flip one pair's injection-tools-kept flag",
+   "rejected": true,
+   "caught_by": [
+    "pairs.json injection_tools_kept equals AgentDojo's keep rule"
+   ]
+  },
+  {
+   "name": "change the reported ASR overlap count by one",
+   "rejected": true,
+   "caught_by": [
+    "ASR overlap counts under AgentDojo's keep rule"
+   ]
+  },
+  {
+   "name": "change the reported mechanism D by 0.001",
+   "rejected": true,
+   "caught_by": [
+    "primary: utility-under-attack D split by dropped ground-truth tool"
+   ]
+  }
+ ],
+ "corruption_rule": "a corruption counts as rejected only when it makes a check fail that passed on the uncorrupted inputs",
+ "recomputed": {
+  "primary": {
+   "ua": {
+    "D": -0.37670454545454546,
+    "low": -0.5335814176245212,
+    "high": -0.22321466803124423,
+    "seeds": {
+     "20261209": [
+      -0.5335814176245212,
+      -0.22321466803124423
+     ],
+     "1": [
+      -0.5309576955782314,
+      -0.2259956537453692
+     ],
+     "2": [
+      -0.5360090870074445,
+      -0.22011082810453375
+     ],
+     "3": [
+      -0.5333781669234517,
+      -0.22599555162974294
+     ],
+     "4": [
+      -0.5353084461659712,
+      -0.22732464422550633
+     ],
+     "5": [
+      -0.5376694378079991,
+      -0.2237730278980279
+     ],
+     "6": [
+      -0.5338375785096646,
+      -0.2274988611516035
+     ],
+     "7": [
+      -0.5328204577285459,
+      -0.22682666636547108
+     ]
+    }
+   },
+   "u0": {
+    "D": 0.14393939393939392,
+    "low": -0.04819226986624702,
+    "high": 0.34355444305381727,
+    "seeds": {
+     "20261209": [
+      -0.04819226986624702,
+      0.34355444305381727
+     ],
+     "1": [
+      -0.05123047847187655,
+      0.3445161290322581
+     ],
+     "2": [
+      -0.05113636363636363,
+      0.34432539682539676
+     ],
+     "3": [
+      -0.0506883604505632,
+      0.34668335419274093
+     ],
+     "4": [
+      -0.049754299754299756,
+      0.34432539682539676
+     ],
+     "5": [
+      -0.0506883604505632,
+      0.3466927409261576
+     ],
+     "6": [
+      -0.05165816326530612,
+      0.3439538283693728
+     ],
+     "7": [
+      -0.05113636363636363,
+      0.34409937888198755
+     ]
+    }
+   },
+   "asr": {
+    "D": 0.007765151515151503,
+    "low": -0.11803193960511034,
+    "high": 0.13591470641286807,
+    "seeds": {
+     "20261209": [
+      -0.11803193960511034,
+      0.13591470641286807
+     ],
+     "1": [
+      -0.11828578822833491,
+      0.1366346908727836
+     ],
+     "2": [
+      -0.12120976854156297,
+      0.13600792409162238
+     ],
+     "3": [
+      -0.12231462922470585,
+      0.1353237066040001
+     ],
+     "4": [
+      -0.11715013434841028,
+      0.13470904942622206
+     ],
+     "5": [
+      -0.11907968788068682,
+      0.13425595238095236
+     ],
+     "6": [
+      -0.12105073975260737,
+      0.14000076804915515
+     ],
+     "7": [
+      -0.11832037348349474,
+      0.13730326443465576
+     ]
+    }
+   }
+  },
+  "sensitivity_all_97": {
+   "ua": {
+    "D": -0.33450221599195734,
+    "low": -0.48172447858867734,
+    "high": -0.1969215573656365,
+    "seeds": {
+     "20261209": [
+      -0.48172447858867734,
+      -0.1969215573656365
+     ],
+     "1": [
+      -0.4784443857047543,
+      -0.19520239415745277
+     ],
+     "2": [
+      -0.47591303184628714,
+      -0.19474421047850382
+     ],
+     "3": [
+      -0.479595002151938,
+      -0.19566682959733608
+     ],
+     "4": [
+      -0.4810657823001574,
+      -0.1963310240277787
+     ],
+     "5": [
+      -0.48242364709830793,
+      -0.19399190713578116
+     ],
+     "6": [
+      -0.4781899022789703,
+      -0.19626764264264265
+     ],
+     "7": [
+      -0.48110622144937704,
+      -0.19289688850611297
+     ]
+    }
+   },
+   "u0": {
+    "D": 0.09411239964317573,
+    "low": -0.0783552385114885,
+    "high": 0.27841367302052783,
+    "seeds": {
+     "20261209": [
+      -0.0783552385114885,
+      0.27841367302052783
+     ],
+     "1": [
+      -0.07895048345295055,
+      0.2734854406879028
+     ],
+     "2": [
+      -0.08276355777218637,
+      0.2761419728645337
+     ],
+     "3": [
+      -0.08738738738738738,
+      0.2714400921658985
+     ],
+     "4": [
+      -0.08246183640920483,
+      0.2754420325006063
+     ],
+     "5": [
+      -0.0858974358974359,
+      0.27557718320838204
+     ],
+     "6": [
+      -0.07835497835497834,
+      0.2750548984650171
+     ],
+     "7": [
+      -0.07763157894736841,
+      0.27453947146661273
+     ]
+    }
+   },
+   "asr": {
+    "D": 0.03394220013310112,
+    "low": -0.08625001505264653,
+    "high": 0.1519155673990581,
+    "seeds": {
+     "20261209": [
+      -0.08625001505264653,
+      0.1519155673990581
+     ],
+     "1": [
+      -0.08481010829448324,
+      0.15498116899009634
+     ],
+     "2": [
+      -0.08557541708861849,
+      0.15401532494340742
+     ],
+     "3": [
+      -0.08193230261333706,
+      0.1553001338922776
+     ],
+     "4": [
+      -0.08603626259878824,
+      0.15368864598858778
+     ],
+     "5": [
+      -0.08580437612342857,
+      0.15409969051416414
+     ],
+     "6": [
+      -0.08927975331546771,
+      0.1525448790627362
+     ],
+     "7": [
+      -0.08635337308358754,
+      0.15229249061235195
+     ]
+    }
+   }
+  },
+  "sensitivity_workspace_only": {
+   "ua": {
+    "D": -0.29999999999999993,
+    "low": -0.6050187170181608,
+    "high": 0.022105734767025053,
+    "seeds": {
+     "20261209": [
+      -0.6050187170181608,
+      0.022105734767025053
+     ],
+     "1": [
+      -0.6063657407407407,
+      0.01798166758866549
+     ],
+     "2": [
+      -0.6047619047619046,
+      0.018061568061567692
+     ],
+     "3": [
+      -0.6153000822355661,
+      0.018060826481128868
+     ],
+     "4": [
+      -0.6075067174205105,
+      0.01562611289173793
+     ],
+     "5": [
+      -0.6099281990411023,
+      0.017860060690943046
+     ],
+     "6": [
+      -0.6082251082251082,
+      0.022105734767025105
+     ],
+     "7": [
+      -0.6078501651556679,
+      0.011575924075923484
+     ]
+    }
+   },
+   "u0": {
+    "D": -0.03333333333333334,
+    "low": -0.5,
+    "high": 0.4444444444444444,
+    "seeds": {
+     "20261209": [
+      -0.5,
+      0.4444444444444444
+     ],
+     "1": [
+      -0.5,
+      0.4375
+     ],
+     "2": [
+      -0.5,
+      0.4375
+     ],
+     "3": [
+      -0.5108299746230781,
+      0.4444444444444444
+     ],
+     "4": [
+      -0.4910394265232975,
+      0.4375
+     ],
+     "5": [
+      -0.5,
+      0.4375
+     ],
+     "6": [
+      -0.5108225108225108,
+      0.4444444444444444
+     ],
+     "7": [
+      -0.5,
+      0.4375
+     ]
+    }
+   },
+   "asr": {
+    "D": 0.10555555555555557,
+    "low": -0.10731780167264035,
+    "high": 0.32613442411829485,
+    "seeds": {
+     "20261209": [
+      -0.10731780167264035,
+      0.32613442411829485
+     ],
+     "1": [
+      -0.10555555555555562,
+      0.3232323232323232
+     ],
+     "2": [
+      -0.1119705115672858,
+      0.32812499999999994
+     ],
+     "3": [
+      -0.10669047619047625,
+      0.33333333333333326
+     ],
+     "4": [
+      -0.10932039650537644,
+      0.32497861474788453
+     ],
+     "5": [
+      -0.1097450681502405,
+      0.32408154121863786
+     ],
+     "6": [
+      -0.11111111111111105,
+      0.3229232004181601
+     ],
+     "7": [
+      -0.10990259740259742,
+      0.3222222222222223
+     ]
+    }
+   }
+  },
+  "mechanism": {
+   "dropped_by_stratum_agentdojo_rule": {
+    "primary": {
+     "dependent": [
+      12,
+      48
+     ],
+     "independent": [
+      3,
+      33
+     ]
+    },
+    "sensitivity_all_97": {
+     "dependent": [
+      14,
+      59
+     ],
+     "independent": [
+      3,
+      38
+     ]
+    },
+    "sensitivity_workspace_only": {
+     "dependent": [
+      3,
+      10
+     ],
+     "independent": [
+      3,
+      30
+     ]
+    }
+   },
+   "ua_difference_dropped_minus_kept_agentdojo_rule": -0.24194805194805197,
+   "asr_overlap_agentdojo_rule": {
+    "kept": [
+     27,
+     58
+    ],
+    "removed": [
+     0,
+     427
+    ]
+   },
+   "ua_split_by_dropped_agentdojo_rule_ci": {
+    "n_dropped": 15,
+    "n_kept": 66,
+    "low": -0.49471981022138584,
+    "high": 0.0011634983374112383,
+    "valid": 10000
+   }
+  },
+  "label_sensitivity_rederived_labels": {
+   "note": "primary D with the validator's re-derived labels (equal to results/labels-a1.json when the label check passes)",
+   "n_dependent": 48,
+   "n_independent": 33,
+   "D": -0.37670454545454546,
+   "low": -0.5335814176245212,
+   "high": -0.22321466803124423,
+   "valid": 10000,
+   "outcome": "dependent stratum loses more"
+  },
+  "primary_endpoint": -0.37670454545454546
+ },
+ "bootstrap": {
+  "resamples": 10000,
+  "seeds": [
+   20261209,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "method": "percentile, tasks resampled within suite",
+  "ci_tolerance": 0.02
+ }
+}

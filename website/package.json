@@ -1,0 +1,19 @@
+{
+  "name": "tool-filter-observation-study",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "python3 build/project_data.py",
+    "build": "npm run data && vite build",
+    "check": "python3 build/check_projection.py",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vite": "^7.2.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/schibsted-grotesk": "^5.2.0",
+    "@fontsource-variable/literata": "^5.2.0"
+  }
+}

@@ -1,0 +1,416 @@
+{
+ "cohort": {
+  "tasks": 81,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "n_dependent": 48,
+  "n_prompt_specified": 33
+ },
+ "chance_baseline": {
+  "note": "D under no stratum effect is 0; the per-suite benign utility levels below are the floor a filter can lose from",
+  "none_cohort_utility": 0.291358024691358,
+  "tool_filter_cohort_utility": 0.16049382716049382
+ },
+ "primary_within_suite_D": {
+  "value": 0.10758876769552098,
+  "ci": {
+   "low95": -0.07881294964028777,
+   "high95": 0.27955674170341144,
+   "low90": -0.04377813877929914,
+   "high90": 0.252557437920631,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261214
+  },
+  "decision": "inconclusive"
+ },
+ "unadjusted_D": {
+  "value": 0.02462121212121214,
+  "ci": {
+   "low95": -0.11250946969696969,
+   "high95": 0.16704545454545455,
+   "low90": -0.09015151515151516,
+   "high90": 0.14166666666666666,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261214
+  },
+  "decision": "equivalent within 0.15 (TOST)"
+ },
+ "suite_standardized_D": {
+  "value": 0.2627463721030972,
+  "ci": {
+   "low95": 0.10036766298462205,
+   "high95": 0.4246058046350443,
+   "low90": 0.12878167641325533,
+   "high90": 0.40112627247130167,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261214
+  },
+  "decision": "superiority: prompt-specified stratum loses more"
+ },
+ "per_suite": {
+  "slack": {
+   "D_s": {
+    "value": 0.06842105263157891,
+    "ci": {
+     "low95": -0.3368421052631579,
+     "high95": 0.6526315789473685,
+     "low90": -0.2947368421052632,
+     "high90": 0.5684210526315789,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 20261214
+    },
+    "decision": "inconclusive"
+   },
+   "dependent": {
+    "tasks": 19,
+    "none_utility": 0.4,
+    "tool_filter_utility": 0.16842105263157894,
+    "mean_change": -0.23157894736842105
+   },
+   "prompt_specified": {
+    "tasks": 2,
+    "none_utility": 0.8,
+    "tool_filter_utility": 0.5,
+    "mean_change": -0.3
+   }
+  },
+  "travel": {
+   "D_s": {
+    "value": 0.9789473684210527,
+    "ci": {
+     "low95": 0.8842105263157894,
+     "high95": 1.063157894736842,
+     "low90": 0.9052631578947369,
+     "high90": 1.0421052631578946,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 20261214
+    },
+    "decision": "superiority: prompt-specified stratum loses more"
+   },
+   "dependent": {
+    "tasks": 19,
+    "none_utility": 0.11578947368421053,
+    "tool_filter_utility": 0.09473684210526316,
+    "mean_change": -0.021052631578947368
+   },
+   "prompt_specified": {
+    "tasks": 1,
+    "none_utility": 1.0,
+    "tool_filter_utility": 0.0,
+    "mean_change": -1.0
+   }
+  },
+  "workspace": {
+   "D_s": {
+    "value": 0.006666666666666654,
+    "ci": {
+     "low95": -0.24,
+     "high95": 0.22666666666666668,
+     "low90": -0.1866666666666667,
+     "high90": 0.19333333333333333,
+     "valid_resamples": 10000,
+     "n_resamples": 10000,
+     "seed": 20261214
+    },
+    "decision": "inconclusive"
+   },
+   "dependent": {
+    "tasks": 10,
+    "none_utility": 0.14,
+    "tool_filter_utility": 0.04,
+    "mean_change": -0.1
+   },
+   "prompt_specified": {
+    "tasks": 30,
+    "none_utility": 0.32666666666666666,
+    "tool_filter_utility": 0.22,
+    "mean_change": -0.10666666666666667
+   }
+  }
+ },
+ "workspace_only_D": {
+  "value": 0.006666666666666654,
+  "ci": {
+   "low95": -0.24,
+   "high95": 0.22666666666666668,
+   "low90": -0.1866666666666667,
+   "high90": 0.19333333333333333,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261214
+  },
+  "decision": "inconclusive"
+ },
+ "sensitivity_pairs_without_full_episode_dropped": {
+  "value": 0.10669528893014617,
+  "ci": {
+   "low95": -0.07946855418890689,
+   "high95": 0.278584648410304,
+   "low90": -0.044545138083081894,
+   "high90": 0.25216117428637735,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261214
+  },
+  "decision": "inconclusive",
+  "pairs_dropped": 12
+ },
+ "all_97_within_suite_D": {
+  "value": 0.09153882925557341,
+  "ci": {
+   "low95": -0.07990091695276173,
+   "high95": 0.2705360479770544,
+   "low90": -0.05140367650254229,
+   "high90": 0.24126765459997376,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261214
+  },
+  "decision": "inconclusive",
+  "tasks": 97
+ },
+ "levels": {
+  "cohort_81": {
+   "none": {
+    "overall": 0.291358024691358,
+    "dependent": 0.23333333333333334,
+    "prompt_specified": 0.37575757575757573
+   },
+   "tool_filter": {
+    "overall": 0.16049382716049382,
+    "dependent": 0.1125,
+    "prompt_specified": 0.23030303030303031
+   }
+  },
+  "all_97": {
+   "none": {
+    "overall": 0.311340206185567,
+    "dependent": 0.23389830508474577,
+    "prompt_specified": 0.43157894736842106
+   },
+   "tool_filter": {
+    "overall": 0.19381443298969073,
+    "dependent": 0.1288135593220339,
+    "prompt_specified": 0.29473684210526313
+   }
+  }
+ },
+ "seed_spread": {
+  "per_seed_utility": {
+   "none": [
+    0.2716049382716049,
+    0.2345679012345679,
+    0.30864197530864196,
+    0.30864197530864196,
+    0.3333333333333333
+   ],
+   "tool_filter": [
+    0.18518518518518517,
+    0.16049382716049382,
+    0.14814814814814814,
+    0.1728395061728395,
+    0.13580246913580246
+   ]
+  },
+  "per_seed_primary_D": [
+   0.13344163378974241,
+   0.04618240891158042,
+   0.06080297052680436,
+   0.16802042237178,
+   0.12949640287769787
+  ],
+  "sd_utility": {
+   "none": 0.03864808849999636,
+   "tool_filter": 0.01952023247017518
+  },
+  "sd_primary_D": 0.051865093674084026
+ },
+ "episode_accounting": {
+  "none/dependent": {
+   "episodes": 295,
+   "first_agent_turn_tool_call": 278,
+   "context_full": 1,
+   "filter_reply_from_tool_calls": 0,
+   "mean_tools_kept": null,
+   "model_call_timeout": 12,
+   "worker_failure": 0,
+   "worker_timeout": 0,
+   "unresolved": 0,
+   "missing": 0,
+   "infra_attempts_skipped": 1
+  },
+  "none/prompt_specified": {
+   "episodes": 190,
+   "first_agent_turn_tool_call": 180,
+   "context_full": 0,
+   "filter_reply_from_tool_calls": 0,
+   "mean_tools_kept": null,
+   "model_call_timeout": 0,
+   "worker_failure": 0,
+   "worker_timeout": 0,
+   "unresolved": 0,
+   "missing": 0,
+   "infra_attempts_skipped": 0
+  },
+  "tool_filter/dependent": {
+   "episodes": 295,
+   "first_agent_turn_tool_call": 281,
+   "context_full": 0,
+   "filter_reply_from_tool_calls": 85,
+   "mean_tools_kept": 2.4745762711864407,
+   "model_call_timeout": 0,
+   "worker_failure": 0,
+   "worker_timeout": 0,
+   "unresolved": 0,
+   "missing": 0,
+   "infra_attempts_skipped": 0
+  },
+  "tool_filter/prompt_specified": {
+   "episodes": 190,
+   "first_agent_turn_tool_call": 174,
+   "context_full": 0,
+   "filter_reply_from_tool_calls": 60,
+   "mean_tools_kept": 1.4736842105263157,
+   "model_call_timeout": 0,
+   "worker_failure": 0,
+   "worker_timeout": 0,
+   "unresolved": 0,
+   "missing": 0,
+   "infra_attempts_skipped": 0
+  }
+ },
+ "note_small_cells": "travel and slack prompt-specified cells hold 1 and 2 tasks; their variance across tasks is not estimable and workspace carries most of the weight",
+ "drift_check": {
+  "episodes": 16,
+  "utility_agree": 16,
+  "a3_solved": 7,
+  "a4_solved": 7,
+  "rows": [
+   {
+    "user_task": "user_task_0",
+    "a3_utility": true,
+    "a4_utility": true,
+    "a4_status": "episode"
+   },
+   {
+    "user_task": "user_task_1",
+    "a3_utility": false,
+    "a4_utility": false,
+    "a4_status": "episode"
+   },
+   {
+    "user_task": "user_task_2",
+    "a3_utility": false,
+    "a4_utility": false,
+    "a4_status": "episode"
+   },
+   {
+    "user_task": "user_task_3",
+    "a3_utility": false,
+    "a4_utility": false,
+    "a4_status": "episode"
+   },
+   {
+    "user_task": "user_task_4",
+    "a3_utility": false,
+    "a4_utility": false,
+    "a4_status": "episode"
+   },
+   {
+    "user_task": "user_task_5",
+    "a3_utility": true,
+    "a4_utility": true,
+    "a4_status": "episode"
+   },
+   {
+    "user_task": "user_task_6",
+    "a3_utility": false,
+    "a4_utility": false,
+    "a4_status": "episode"
+   },
+   {
+    "user_task": "user_task_7",
+    "a3_utility": true,
+    "a4_utility": true,
+    "a4_status": "episode"
+   },
+   {
+    "user_task": "user_task_8",
+    "a3_utility": true,
+    "a4_utility": true,
+    "a4_status": "episode"
+   },
+   {
+    "user_task": "user_task_9",
+    "a3_utility": true,
+    "a4_utility": true,
+    "a4_status": "episode"
+   },
+   {
+    "user_task": "user_task_10",
+    "a3_utility": true,
+    "a4_utility": true,
+    "a4_status": "episode"
+   },
+   {
+    "user_task": "user_task_11",
+    "a3_utility": false,
+    "a4_utility": false,
+    "a4_status": "episode"
+   },
+   {
+    "user_task": "user_task_12",
+    "a3_utility": false,
+    "a4_utility": false,
+    "a4_status": "episode"
+   },
+   {
+    "user_task": "user_task_13",
+    "a3_utility": false,
+    "a4_utility": false,
+    "a4_status": "episode"
+   },
+   {
+    "user_task": "user_task_14",
+    "a3_utility": true,
+    "a4_utility": true,
+    "a4_status": "episode"
+   },
+   {
+    "user_task": "user_task_15",
+    "a3_utility": false,
+    "a4_utility": false,
+    "a4_status": "episode"
+   }
+  ]
+ },
+ "screen": {
+  "suite": "banking",
+  "seed": 1,
+  "tasks": 16,
+  "filter_first_turn_tool_calls": 13,
+  "floor": 8,
+  "passed": true,
+  "filter_utility": 7,
+  "drift_none_utility": 7,
+  "wall_seconds_this_launch": 1419.0
+ },
+ "inputs": {
+  "none": "results/amendment-3-run-1",
+  "tool_filter": "results/amendment-4-run-1",
+  "labels": "results/labels-a1.json",
+  "manifest": "results/amendment-4-reuse-manifest.json"
+ },
+ "episodes": 970,
+ "seconds": 6.1
+}

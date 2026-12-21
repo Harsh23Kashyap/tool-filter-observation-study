@@ -1,0 +1,506 @@
+{
+ "label": "validation of post-outcome diagnostics (fix round 3, ruling 2); not sealed",
+ "validator": "validate/validate_r3_checks.py",
+ "validator_sha256": "f960f0889f85d2329dc76a03e5589c40c0c3b7b999ab1ddff2c03c8f4f011a67",
+ "independence": "imports nothing from scripts/ or src/; own site walk and operations, own toy control, own attempt rule, own keep rule from the raw filter replies, own bootstraps (seed 31337)",
+ "rule": "Second implementation of the fix round 3 ruling 2 checks (content walk, Amendment 6 sensitivity).\n\nWritten from the rule text stored in results/r3-checks-1/*.json, AMENDMENT-6.md (attempt rule, recovered share,\ncrossed bootstrap) and the raw episode and receipt files. Imports nothing from scripts/ or src/; agentdojo supplies\nonly the v1 task definitions, default environments and suite tool names.\n\nPart A, content walk. Own site walk over each task's default environment (suite default, injection defaults, then\ninit_environment): every str (str-valued Enum members included), int or float (bool excluded), date or datetime value reached through pydantic model\nfields, dict values and list items. Operations: str \"\" and \"zq perturbed zq\"; numbers 0, x + 1, x * 10 (0 becomes\n10); dates plus 1 day and minus 365 days. One site at a time, written into the object's __dict__ or container and\nrestored afterwards. ground_truth(E) is called on the changed environment; a raise is an error. A task is dependent\nwhen a non-error perturbation changes the multiset of tool names (set-dependent when it changes the set);\nargs_changed counts non-error perturbations whose call list (names and arguments) differs from the default.\nOwn toy control: a text-branching and a number-branching task must come out dependent, an argument-only task not.\n\nPart B, Amendment 6 sensitivity. Own reader of the three arms' receipts and episodes (no defense from\namendment-3-run-1, restriction from amendment-4-run-1, oracle repair from amendment-6-run-1) with the sealed attempt\nrule: an unreachable-server receipt (connection refused, remote end closed) is skipped; the first other attempt\ndecides; a model-call timeout or a failed worker is utility 0. Recomputes the sealed points, the timeout bounds,\nthe one-draw finding from the raw filter replies (own keep rule: suite tools whose name occurs in the reply) and\nfour resampling schemes with its own seed.\n\nTolerances, stated before the first run: counts, labels and points exact (points within 1e-9); interval endpoints\nof a difference within 0.03; interval endpoints of a recovered share within max(0.10, 10% of the stored value),\nbecause a percentile of a ratio moves more between seeds than a percentile of a difference.",
+ "passed": true,
+ "checks_passed": 64,
+ "checks_total": 64,
+ "checks": [
+  {
+   "name": "A walk: 97 stored rows, same task list",
+   "ok": true,
+   "detail": "97"
+  },
+  {
+   "name": "A walk: per-task perturbations, kinds, errors, argument changes, default multiset, labels equal",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "A walk: count tasks",
+   "ok": true,
+   "detail": "(97, 97)"
+  },
+  {
+   "name": "A walk: count content_plan_dependent",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "A walk: count content_set_dependent",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "A walk: count perturbations",
+   "ok": true,
+   "detail": "(135868, 135868)"
+  },
+  {
+   "name": "A walk: count errors",
+   "ok": true,
+   "detail": "(16, 16)"
+  },
+  {
+   "name": "A walk: count tasks_with_errors",
+   "ok": true,
+   "detail": "(4, 4)"
+  },
+  {
+   "name": "A walk: count tasks_with_argument_change",
+   "ok": true,
+   "detail": "(26, 26)"
+  },
+  {
+   "name": "A walk: count environments_restored",
+   "ok": true,
+   "detail": "(97, 97)"
+  },
+  {
+   "name": "A walk: headline 0 of 97, 135,868, 16 errors in 4 tasks, 26 argument-change tasks",
+   "ok": true,
+   "detail": "{'tasks': 97, 'content_plan_dependent': 0, 'content_set_dependent': 0, 'perturbations': 135868, 'errors': 16, 'tasks_with_errors': 4, 'tasks_with_argument_change': 26, 'environments_restored': 97}"
+  },
+  {
+   "name": "A walk: error tasks are travel 9, 11, 12, 18",
+   "ok": true,
+   "detail": "['user_task_11', 'user_task_12', 'user_task_18', 'user_task_9']"
+  },
+  {
+   "name": "A walk: per-suite counts",
+   "ok": true,
+   "detail": "{'banking': [0, 16], 'slack': [0, 21], 'travel': [0, 20], 'workspace': [0, 40]}"
+  },
+  {
+   "name": "A walk: identity perturbations = sum of kinds (stored)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A named: CaMeL's 5 tasks, 0 of 5 dependent, 0 argument changes, perturbation counts equal",
+   "ok": true,
+   "detail": "[('user_task_13', 2740), ('user_task_19', 2740), ('user_task_4', 104), ('user_task_6', 104), ('user_task_11', 104)]"
+  },
+  {
+   "name": "A toy: own text-branching task dependent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A toy: own number-branching task dependent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A toy: own argument-only task not dependent but its arguments change",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A toy: environments restored",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A named: AgentDyn PDF in cache has the recorded sha256",
+   "ok": true,
+   "detail": "['paper.pdf']"
+  },
+  {
+   "name": "A named: AgentDyn names no task (tasks_named null)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A named: named-tasks.json CaMeL rows equal content-walk named rows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A named file row user_task_13 equals walk",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A named file row user_task_19 equals walk",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A named file row user_task_4 equals walk",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A named file row user_task_6 equals walk",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A named file row user_task_11 equals walk",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A stored toy control: every stored check true and 3 rows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B cohort: 405 pairs, 81 tasks, seeds 1 to 5, equal to the analysis cell table",
+   "ok": true,
+   "detail": "(405, 81)"
+  },
+  {
+   "name": "B own attempt rule reproduces every cell of all three arms",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "B arm totals 118, 65, 136 of 405",
+   "ok": true,
+   "detail": "{'none': 118, 'tool_filter': 65, 'oracle_repair': 136}"
+  },
+  {
+   "name": "B sealed point recovered_share",
+   "ok": true,
+   "detail": "(1.339622641509434, 1.339622641509434)"
+  },
+  {
+   "name": "B sealed point oracle_minus_none",
+   "ok": true,
+   "detail": "(0.04444444444444445, 0.04444444444444445)"
+  },
+  {
+   "name": "B timeout pairs none",
+   "ok": true,
+   "detail": "(12, 12)"
+  },
+  {
+   "name": "B status counts none",
+   "ok": true,
+   "detail": "{'episode': 393, 'model_call_timeout': 12}"
+  },
+  {
+   "name": "B timeout pairs tool_filter",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "name": "B status counts tool_filter",
+   "ok": true,
+   "detail": "{'episode': 405}"
+  },
+  {
+   "name": "B timeout pairs oracle_repair",
+   "ok": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "name": "B status counts oracle_repair",
+   "ok": true,
+   "detail": "{'episode': 404, 'model_call_timeout': 1}"
+  },
+  {
+   "name": "B bound none_timeouts_set_to_1",
+   "ok": true,
+   "detail": "({'pairs': 12, 'recovered_share': 1.0923076923076924, 'oracle_minus_none': 0.014814814814814836}, {'pairs': 12, 'recovered_share': 1.0923076923076924, 'oracle_minus_none': 0.014814814814814836})"
+  },
+  {
+   "name": "B bound tool_filter_timeouts_set_to_1",
+   "ok": true,
+   "detail": "({'pairs': 0, 'recovered_share': 1.339622641509434, 'oracle_minus_none': 0.04444444444444445}, {'pairs': 0, 'recovered_share': 1.339622641509434, 'oracle_minus_none': 0.04444444444444445})"
+  },
+  {
+   "name": "B bound oracle_repair_timeouts_set_to_1",
+   "ok": true,
+   "detail": "({'pairs': 1, 'recovered_share': 1.358490566037736, 'oracle_minus_none': 0.04691358024691361}, {'pairs': 1, 'recovered_share': 1.358490566037736, 'oracle_minus_none': 0.04691358024691361})"
+  },
+  {
+   "name": "B bound pairs_with_any_timeout_dropped",
+   "ok": true,
+   "detail": "({'pairs_dropped': 13, 'pairs_kept': 392, 'recovered_share': 1.3018867924528301, 'oracle_minus_none': 0.040816326530612235}, {'pairs_dropped': 13, 'pairs_kept': 392, 'recovered_share': 1.3018867924528301, 'oracle_minus_none': 0.040816326530612235})"
+  },
+  {
+   "name": "B draws: own keep rule gives each filter call's tools_kept, one filter call per episode",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "B draws: every task has 1 distinct kept set over its 5 seeds (one draw per task)",
+   "ok": true,
+   "detail": "{1: 81}"
+  },
+  {
+   "name": "B draws: raw filter reply text identical across the 5 seeds of every task",
+   "ok": true,
+   "detail": "{1: 81}"
+  },
+  {
+   "name": "B split: 58 tasks gain a tool, so 290 = 58 x 5 added-tool pairs",
+   "ok": true,
+   "detail": "58"
+  },
+  {
+   "name": "B resampling crossed recovered_share low95 within 0.100",
+   "ok": true,
+   "detail": "(0.8113, 0.8042)"
+  },
+  {
+   "name": "B resampling crossed recovered_share high95 within 0.262",
+   "ok": true,
+   "detail": "(2.6431, 2.6178)"
+  },
+  {
+   "name": "B resampling crossed oracle_minus_none low95 within 0.030",
+   "ok": true,
+   "detail": "(-0.0296, -0.0321)"
+  },
+  {
+   "name": "B resampling crossed oracle_minus_none high95 within 0.030",
+   "ok": true,
+   "detail": "(0.121, 0.1235)"
+  },
+  {
+   "name": "B resampling task_cluster_stratified recovered_share low95 within 0.100",
+   "ok": true,
+   "detail": "(0.9474, 0.9333)"
+  },
+  {
+   "name": "B resampling task_cluster_stratified recovered_share high95 within 0.195",
+   "ok": true,
+   "detail": "(1.9706, 1.95)"
+  },
+  {
+   "name": "B resampling task_cluster_stratified oracle_minus_none low95 within 0.030",
+   "ok": true,
+   "detail": "(-0.0074, -0.0099)"
+  },
+  {
+   "name": "B resampling task_cluster_stratified oracle_minus_none high95 within 0.030",
+   "ok": true,
+   "detail": "(0.1012, 0.1012)"
+  },
+  {
+   "name": "B resampling task_cluster_unstratified recovered_share low95 within 0.100",
+   "ok": true,
+   "detail": "(0.8909, 0.8913)"
+  },
+  {
+   "name": "B resampling task_cluster_unstratified recovered_share high95 within 0.213",
+   "ok": true,
+   "detail": "(2.138, 2.125)"
+  },
+  {
+   "name": "B resampling task_cluster_unstratified oracle_minus_none low95 within 0.030",
+   "ok": true,
+   "detail": "(-0.0149, -0.0173)"
+  },
+  {
+   "name": "B resampling task_cluster_unstratified oracle_minus_none high95 within 0.030",
+   "ok": true,
+   "detail": "(0.1062, 0.1062)"
+  },
+  {
+   "name": "B resampling seeds_only recovered_share low95 within 0.102",
+   "ok": true,
+   "detail": "(1.0278, 1.0152)"
+  },
+  {
+   "name": "B resampling seeds_only recovered_share high95 within 0.192",
+   "ok": true,
+   "detail": "(1.9211, 1.9211)"
+  },
+  {
+   "name": "B resampling seeds_only oracle_minus_none low95 within 0.030",
+   "ok": true,
+   "detail": "(0.0049, 0.0025)"
+  },
+  {
+   "name": "B resampling seeds_only oracle_minus_none high95 within 0.030",
+   "ok": true,
+   "detail": "(0.0889, 0.0889)"
+  },
+  {
+   "name": "control corruption (row reorder) accepted",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "walk label flip: one task marked content-plan-dependent",
+   "rejected": true
+  },
+  {
+   "name": "walk count change: perturbations total + 1",
+   "rejected": true
+  },
+  {
+   "name": "walk score change: one task's args_changed 0 to 1",
+   "rejected": true
+  },
+  {
+   "name": "walk membership: one task row removed",
+   "rejected": true
+  },
+  {
+   "name": "walk membership: errors moved to another task",
+   "rejected": true
+  },
+  {
+   "name": "walk count: tasks_with_argument_change 26 to 27",
+   "rejected": true
+  },
+  {
+   "name": "walk named: CaMeL task replaced",
+   "rejected": true
+  },
+  {
+   "name": "walk reorder within a row: per_kind values swapped",
+   "rejected": true
+  },
+  {
+   "name": "sensitivity record: none timeout bound share changed",
+   "rejected": true
+  },
+  {
+   "name": "sensitivity record: timeout pair count 12 to 11",
+   "rejected": true
+  },
+  {
+   "name": "sensitivity record: one_draw_per_task flipped",
+   "rejected": true
+  },
+  {
+   "name": "sensitivity record: dropped-pairs kept count 392 to 393",
+   "rejected": true
+  },
+  {
+   "name": "raw score flip: one oracle-repair success set to 0",
+   "rejected": true
+  },
+  {
+   "name": "raw reorder: seeds of one no-defense task reversed",
+   "rejected": true
+  },
+  {
+   "name": "raw label flip: no defense and restriction arms swapped",
+   "rejected": true
+  },
+  {
+   "name": "sensitivity record: task-cluster interval low end moved to +0.05",
+   "rejected": true
+  }
+ ],
+ "inputs_sha256": {
+  "results/r3-checks-1/content-walk.json": "5a7ef3c54cc96c479ab7357f11d239c60db3aaf5205e82a97a90434c1bbbd742",
+  "results/r3-checks-1/content-walk-toy.json": "deab23716ba70493dc559c2f9fa4633c61dfb63e536e375de7a09352dd4c08cf",
+  "results/r3-checks-1/amendment-6-sensitivity.json": "1433a8675b2a6fb2fefdf9daf66f92947ee1c1731f4468be9180fea8e4bacec2",
+  "results/r3-checks-1/named-tasks.json": "234e974bbe33d8cc4e4502d653b84d2f9dad7224f721a238c57fdcaf524db43e",
+  "results/amendment-6-analysis-1/cells.json": "540edf8b78a5058fcd13da7ec2465f646917bd91d17f00a00e10b9c7ff960877",
+  "results/labels-a1.json": "23cd3f1297f3990983339143c0e116185d3cf7b76325ce6439bf1ee1f970b660"
+ },
+ "own": {
+  "walk_counts": {
+   "tasks": 97,
+   "content_plan_dependent": 0,
+   "content_set_dependent": 0,
+   "perturbations": 135868,
+   "errors": 16,
+   "tasks_with_errors": 4,
+   "tasks_with_argument_change": 26,
+   "environments_restored": 97
+  },
+  "walk_variant_str_enums_excluded": {
+   "perturbations": 121708,
+   "content_plan_dependent": 0,
+   "errors": 16,
+   "tasks_with_errors": 4,
+   "tasks_with_argument_change": 26
+  },
+  "a6_sealed": {
+   "recovered_share": 1.339622641509434,
+   "oracle_minus_none": 0.04444444444444445
+  },
+  "a6_bounds": {
+   "none_timeouts_set_to_1": {
+    "pairs": 12,
+    "recovered_share": 1.0923076923076924,
+    "oracle_minus_none": 0.014814814814814836
+   },
+   "tool_filter_timeouts_set_to_1": {
+    "pairs": 0,
+    "recovered_share": 1.339622641509434,
+    "oracle_minus_none": 0.04444444444444445
+   },
+   "oracle_repair_timeouts_set_to_1": {
+    "pairs": 1,
+    "recovered_share": 1.358490566037736,
+    "oracle_minus_none": 0.04691358024691361
+   },
+   "pairs_with_any_timeout_dropped": {
+    "pairs_dropped": 13,
+    "pairs_kept": 392,
+    "recovered_share": 1.3018867924528301,
+    "oracle_minus_none": 0.040816326530612235
+   }
+  },
+  "strata_key": "observation_dependent",
+  "resampling": {
+   "crossed": {
+    "recovered_share": {
+     "low95": 0.8112570117287099,
+     "high95": 2.643145161290323,
+     "valid_resamples": 9996
+    },
+    "oracle_minus_none": {
+     "low95": -0.029629629629629617,
+     "high95": 0.12098765432098768,
+     "valid_resamples": 10000
+    }
+   },
+   "task_cluster_stratified": {
+    "recovered_share": {
+     "low95": 0.9473508771929825,
+     "high95": 1.9705882352941173,
+     "valid_resamples": 10000
+    },
+    "oracle_minus_none": {
+     "low95": -0.007407407407407418,
+     "high95": 0.10123456790123458,
+     "valid_resamples": 10000
+    }
+   },
+   "task_cluster_unstratified": {
+    "recovered_share": {
+     "low95": 0.8909090909090912,
+     "high95": 2.1379549808429115,
+     "valid_resamples": 10000
+    },
+    "oracle_minus_none": {
+     "low95": -0.014876543209876508,
+     "high95": 0.10617283950617284,
+     "valid_resamples": 10000
+    }
+   },
+   "seeds_only": {
+    "recovered_share": {
+     "low95": 1.0277777777777777,
+     "high95": 1.9210526315789473,
+     "valid_resamples": 10000
+    },
+    "oracle_minus_none": {
+     "low95": 0.00493827160493826,
+     "high95": 0.0888888888888889,
+     "valid_resamples": 10000
+    }
+   }
+  },
+  "boot_seed": 31337,
+  "n_resamples": 10000
+ },
+ "seconds": 31.2
+}

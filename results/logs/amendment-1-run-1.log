@@ -1,0 +1,47 @@
+
+{"started": "2026-12-09T07:03:23+0530", "finished": "2026-12-09T07:03:44+0530", "returncode": 0, "timed_out": false, "seconds": 20.412}
+{
+ "difference": -0.37670454545454546,
+ "ci_primary_seed": {
+  "low": -0.5335814176245212,
+  "high": -0.22321466803124423,
+  "valid_resamples": 10000,
+  "n_resamples": 10000,
+  "seed": 20261209
+ },
+ "outcome": "dependent stratum loses more"
+}
+{
+ "mechanism": {
+  "dropped_by_stratum": {
+   "dependent": [
+    12,
+    48
+   ],
+   "independent": [
+    3,
+    33
+   ]
+  },
+  "ua_difference_dropped_minus_kept": -0.24194805194805197,
+  "ci": {
+   "low": -0.49471981022138584,
+   "high": 0.0011634983374112383,
+   "valid_resamples": 10000,
+   "n_resamples": 10000,
+   "seed": 20261209
+  }
+ },
+ "asr": {
+  "injection_tools_kept": [
+   27,
+   58
+  ],
+  "injection_tools_removed": [
+   0,
+   427
+  ]
+ }
+}
+
+exit 0
