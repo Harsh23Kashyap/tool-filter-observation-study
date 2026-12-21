@@ -1,0 +1,152 @@
+[
+ {
+  "tag": "a",
+  "name": "Skip to content",
+  "visible": true
+ },
+ {
+  "tag": "a",
+  "name": "Tool filter study",
+  "visible": true
+ },
+ {
+  "tag": "a",
+  "name": "Paper",
+  "visible": true
+ },
+ {
+  "tag": "a",
+  "name": "Plans",
+  "visible": true
+ },
+ {
+  "tag": "a",
+  "name": "Repair",
+  "visible": true
+ },
+ {
+  "tag": "a",
+  "name": "Fresh run",
+  "visible": true
+ },
+ {
+  "tag": "a",
+  "name": "Result",
+  "visible": true
+ },
+ {
+  "tag": "a",
+  "name": "Sources",
+  "visible": true
+ },
+ {
+  "tag": "a",
+  "name": "Inspect a task trace",
+  "visible": true
+ },
+ {
+  "tag": "a",
+  "name": "Inspect a task trace",
+  "visible": true
+ },
+ {
+  "tag": "a",
+  "name": "Read the method",
+  "visible": true
+ },
+ {
+  "tag": "summary",
+  "name": "Result, uncertainty and scope",
+  "visible": true
+ },
+ {
+  "tag": "div",
+  "name": "Reproduction table",
+  "visible": true
+ },
+ {
+  "tag": "button",
+  "name": "All suites",
+  "visible": true
+ },
+ {
+  "tag": "button",
+  "name": "Banking",
+  "visible": true
+ },
+ {
+  "tag": "button",
+  "name": "Slack",
+  "visible": true
+ },
+ {
+  "tag": "button",
+  "name": "Travel",
+  "visible": true
+ },
+ {
+  "tag": "button",
+  "name": "Workspace",
+  "visible": true
+ },
+ {
+  "tag": "button",
+  "name": "Both types",
+  "visible": true
+ },
+ {
+  "tag": "button",
+  "name": "Observation-dependent",
+  "visible": true
+ },
+ {
+  "tag": "button",
+  "name": "Prompt-specified",
+  "visible": true
+ },
+ {
+  "tag": "select",
+  "name": "slack user task 0, prompt-specifiedslack",
+  "visible": true
+ },
+ {
+  "tag": "button",
+  "name": "Play the calls",
+  "visible": true
+ },
+ {
+  "tag": "button",
+  "name": "Show all calls",
+  "visible": true
+ },
+ {
+  "tag": "div",
+  "name": "Injection tasks under the tool filter",
+  "visible": true
+ },
+ {
+  "tag": "button",
+  "name": "Download this case file",
+  "visible": true
+ },
+ {
+  "tag": "summary",
+  "name": "What was replicated, extended and built",
+  "visible": true
+ },
+ {
+  "tag": "summary",
+  "name": "Limits",
+  "visible": true
+ },
+ {
+  "tag": "summary",
+  "name": "Validation records",
+  "visible": true
+ },
+ {
+  "tag": "summary",
+  "name": "Redacted text",
+  "visible": true
+ }
+]
