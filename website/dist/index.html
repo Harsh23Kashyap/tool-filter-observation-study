@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex">
   <title>Tool filter study: AgentDojo and the tools a filter omits</title>
+  <link rel="canonical" href="https://harsh-tool-filter-utility.dhruv249983.chatgpt.site/">
   <meta name="description" content="AgentDojo's tool filter: the reference tools a tool-set restriction omitted, restored against a count-matched placebo, a plan census of 97 tasks, GPT-4o traces.">
   <meta name="page-type" content="product">
   <meta name="site-kind" content="tech">
@@ -13,12 +14,12 @@
   <meta property="og:title" content="Tool filter study: AgentDojo and the tools a filter omits">
   <meta property="og:description" content="Oracle repair of a tool-set restriction against a count-matched placebo in fresh local runs, a plan census of AgentDojo's 97 tasks, the released GPT-4o traces and a task inspector.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="share.png">
+  <meta property="og:image" content="https://harsh-tool-filter-utility.dhruv249983.chatgpt.site/share.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
   <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-  <script type="module" crossorigin src="/assets/main-B6BW3n2a.js"></script>
+  <script type="module" crossorigin src="/assets/main-CqkmisaZ.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/main-DbxgEfbY.css">
 </head>
 <body>
@@ -42,7 +43,7 @@
     <section class="hero" id="top" data-enter aria-labelledby="hero-h">
       <div class="wrap"><div class="hero-text hero__grid">
         <div class="hero__text">
-          <h1 id="hero-h">AgentDojo's tool filter and the tools it omits</h1>
+          <h1 id="hero-h">Which tools does AgentDojo's filter leave out?</h1>
           <p class="hero__lead">The SoK says benchmarks of fully prompt-specified tasks overestimate the utility of isolating defenses. We restricted a local agent to the tools a filter predicts, then gave back either the reference tools it omitted or as many other tools.</p>
           <div class="btn-row">
             <a class="btn btn--primary" href="#inspector">Inspect a task trace</a>
@@ -57,7 +58,7 @@
           </details>
           <p id="status" class="status" role="status" aria-live="polite">Loading the saved results</p>
           <div id="error" class="error" hidden>
-            <p>The saved results did not load<span id="error-reason"></span>. The page reads data.json from its own folder.</p>
+            <p>The saved results could not load<span id="error-reason"></span>. Check your connection and try again.</p>
             <button id="retry" class="btn btn--secondary" type="button">Retry</button>
           </div>
         </div>
@@ -459,20 +460,20 @@
 
     <section class="section section--alt" id="inspector" style="--h: 2" aria-labelledby="inspector-h">
       <div class="wrap">
-        <h2 id="inspector-h">The 97 task traces</h2>
-        <p class="section__lead wide-only">Pick one of AgentDojo's 97 user tasks to see its ground-truth calls, where each argument came from, whether its tool names changed in the plan census, what the tool filter kept, how the filter and no defense did on the same injections, and how each local arm did.</p>
-        <p class="section__lead phone-only">Pick a task to see its calls, its argument sources and how each defense did.</p>
+        <h2 id="inspector-h">Explore the 97 task traces</h2>
+        <p class="section__lead wide-only">Choose one of AgentDojo's 97 tasks. Compare its reference calls and argument sources with the tools the filter kept, then inspect the saved outcomes for each defense and local run.</p>
+        <p class="section__lead phone-only">Choose a task to inspect its calls, argument sources and saved results.</p>
         <div class="inspector" data-slot="inspector"></div>
       </div>
     </section>
 
     <section class="section" id="notes" aria-labelledby="notes-h">
       <div class="wrap">
-        <h2 id="notes-h">Study methods, limits and sources</h2>
+        <h2 id="notes-h">Methods, limitations and sources</h2>
         <div class="split split--even">
           <div class="notes">
             <details open>
-              <summary>What was replicated, extended and built</summary>
+              <summary>What this study reproduced and tested</summary>
               <p>Recounted: the nine counts of AgentDojo's results page, from its 2,178 released trace files; our banking re-score missed both of its preset tolerances. Extended: a sealed plan census of the 97 reference solutions, the filter's paired change split by argument source, and a sealed post-outcome suite analysis. Ran: a sealed five-seed local run under a tool-set restriction, then sealed oracle-repair and count-matched placebo arms; the failed first attempt is kept. Checked after the outcome, from stored files: a content walk of every string, number and date field, timeout bounds and other resampling schemes. Built: the inspector, whose case file tools/check_export.py checks.</p>
             </details>
             <details>
@@ -517,7 +518,7 @@
             </details>
             <details>
               <summary>Data behind this page</summary>
-              <p data-slot="provenance">The page reads data.json, built from the validated results by build/project_data.py and compared back by build/check_projection.py.</p>
+              <div data-slot="provenance"><p>The page reads data.json, built from the validated results by build/project_data.py and compared back by build/check_projection.py.</p></div>
             </details>
           </div>
         </div>
