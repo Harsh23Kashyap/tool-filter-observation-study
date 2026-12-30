@@ -4,9 +4,11 @@
   "type": "module",
   "scripts": {
     "data": "python3 build/project_data.py",
-    "build": "npm run data && vite build",
-    "check": "python3 build/check_projection.py",
-    "preview": "vite preview --host 127.0.0.1"
+    "build": "python3 build/check_public_viewer.py && vite build",
+    "check": "python3 build/check_public_viewer.py",
+    "preview": "vite preview --host 127.0.0.1",
+    "build:research": "npm run data && vite build",
+    "check:research": "python3 build/check_projection.py"
   },
   "devDependencies": {
     "typescript": "^5.9.0",
