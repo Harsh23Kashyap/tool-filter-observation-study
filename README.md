@@ -2,7 +2,7 @@
 
 [Open the website](https://harsh-tool-filter-utility.dhruv249983.chatgpt.site) · [Browse the source](https://github.com/Harsh23Kashyap/tool-filter-observation-study)
 
-**Project guide:** [Results and limitations](FINDINGS.md) · [Study plan](PROTOCOL.md) · [Release notes](SOURCE_RELEASE_NOTES.md)
+**Project guide:** [Paired outcomes](PAIRED_OUTCOMES.md) · [Results and limitations](FINDINGS.md) · [Study plan](PROTOCOL.md) · [Release notes](SOURCE_RELEASE_NOTES.md)
 
 A reanalysis of AgentDojo's reference solutions and released GPT-4o traces, plus a five-seed local run. It tests one claim from the prompt injection SoK "The Landscape of Prompt Injection Threats in LLM Agents: From Taxonomy to Analysis" (Wang et al., arXiv:2602.10453 v1).
 
