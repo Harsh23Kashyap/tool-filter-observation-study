@@ -1,0 +1,10 @@
+{
+  "scope": "Evidence pointer correction only. Sealed claims and results remain unchanged.",
+  "claim": "C25",
+  "replace": "results/amendment-4-chance-1/chance.json#/",
+  "with": [
+    "results/amendment-4-chance-1/chance.json#/null_low95",
+    "results/amendment-4-chance-1/chance.json#/null_high95"
+  ],
+  "reason": "The original pointer addresses an empty key. The two fields identify the stated chance interval."
+}

@@ -116,3 +116,7 @@ This project is not affiliated with, reviewed by or endorsed by UCLA, the SoK's 
 ## Running the scripts from this repository
 
 The scripts import one helper module, prt.integrity (file hashes and run receipts), which is included in vendor/prt/. Run them from the repository root with PYTHONPATH=vendor, for example `PYTHONPATH=vendor python3 -B scripts/<script>.py`. Where a command above sets PYTHONPATH=../../toolkit, use PYTHONPATH=vendor instead.
+
+## Evidence pointer correction
+
+[CLAIMS_POINTER_ERRATA.json](CLAIMS_POINTER_ERRATA.json) gives the corrected C25 interval pointers. The original claims and scientific results remain sealed and unchanged.
