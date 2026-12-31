@@ -355,3 +355,10 @@ body, p, li, dd, td, th, summary { hyphens: manual; overflow-wrap: anywhere; }
 .hero__result-details { margin-top: 16px; max-width: 62ch; font-size: 1rem; }
 .hero__result-details summary { min-height: 44px; display: list-item; cursor: pointer; padding: 8px 0; }
 .hero__result-details p { margin-top: 16px; }
+
+@media (max-width: 639px) {
+  .thread__call { min-width: 0; }
+  .thread__fn, .arg { min-width: 0; max-width: 100%; }
+  .arg { overflow-wrap: anywhere; }
+  .arg > * { min-width: 0; max-width: 100%; }
+}
