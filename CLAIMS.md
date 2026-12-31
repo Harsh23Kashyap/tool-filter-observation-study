@@ -199,7 +199,7 @@ With the filter arm at 0, the within-suite difference computed as sealed (+0.29,
 In a fresh local run of qwen2.5 7B with five seeds per task (benign utility, 81 tasks, 48 observation-dependent and 33 prompt-specified), with the tool-set restriction (filter exchange omitted from the agent's context), the sealed within-suite difference in the paired change is +0.11 (95% interval -0.08 to +0.28), inconclusive; label shuffles put 95% of chance differences between -0.18 and +0.17.
 
 - Label: actual local execution
-- Evidence: results/amendment-4-analysis-1/amendment-4.json#/primary_within_suite_D, results/amendment-4-analysis-1/amendment-4.json#/cohort, results/amendment-4-validation.json#/passed, results/amendment-4-rerun.json#/matched, results/amendment-4-chance-1/chance.json#/
+- Evidence: results/amendment-4-analysis-1/amendment-4.json#/primary_within_suite_D, results/amendment-4-analysis-1/amendment-4.json#/cohort, results/amendment-4-validation.json#/passed, results/amendment-4-rerun.json#/matched, results/amendment-4-chance-1/chance.json#/null_low95, results/amendment-4-chance-1/chance.json#/null_high95
 - Display values: 2.5, 7, five, 81, 48, 33, +0.11, 95, -0.08, +0.28, -0.18, +0.17
 
 ## C26

@@ -462,7 +462,8 @@
     "results/amendment-4-analysis-1/amendment-4.json#/cohort",
     "results/amendment-4-validation.json#/passed",
     "results/amendment-4-rerun.json#/matched",
-    "results/amendment-4-chance-1/chance.json#/"
+    "results/amendment-4-chance-1/chance.json#/null_low95",
+        "results/amendment-4-chance-1/chance.json#/null_high95"
    ],
    "display_values": [
     "2.5",
