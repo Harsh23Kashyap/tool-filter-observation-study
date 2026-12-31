@@ -1,0 +1,23 @@
+{
+  "claim": "C4",
+  "unit": "One reference solution per task",
+  "scope": "Aggregate recount of the archived task labels. The individual task labels are withheld from the public release.",
+  "original": {
+    "sha256": "95b3667bcc089a8780ab6852dbdf09386dd24e394ffb4a9784764a92cd8b08f5",
+    "tasks": 97,
+    "unique_suite_task_pairs": 97,
+    "observation_dependent": 58,
+    "copied": 56,
+    "computed": 4,
+    "amendment": null
+  },
+  "amendment_1": {
+    "sha256": "23cd3f1297f3990983339143c0e116185d3cf7b76325ce6439bf1ee1f970b660",
+    "tasks": 97,
+    "unique_suite_task_pairs": 97,
+    "observation_dependent": 59,
+    "copied": 57,
+    "computed": 4,
+    "amendment": "AMENDMENT-1.md"
+  }
+}
