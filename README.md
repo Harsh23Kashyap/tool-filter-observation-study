@@ -122,3 +122,5 @@ The scripts import one helper module, prt.integrity (file hashes and run receipt
 [CLAIMS_POINTER_ERRATA.json](CLAIMS_POINTER_ERRATA.json) gives the corrected C25 interval pointers. The original claims and scientific results remain sealed and unchanged.
 
 [C4 aggregate recount](results/c4-argument-provenance-counts.json) records the original and Amendment 1 task totals and counts for argument provenance. The individual task labels are withheld.
+
+[Numeric source check](CLAIMS_RECONCILIATION.md) documents the short-response count discrepancy and verifies the benchmark count attributed to Xiang et al.
